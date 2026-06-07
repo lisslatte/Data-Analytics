@@ -1,0 +1,2000 @@
+﻿Campaign_ID,Store_ID,Campaign_Name,Marketing_Channel,Investment,Sales_Generated,Start_Date,End_Date
+1,90,Clássica Impacto Desportiva,TV,436.87,0,2/18/2014 11:31,7/22/2014 10:53
+2,123,Clássica Impacto Inovação,TV,429.61,0,12/16/2019 13:09,9/22/2020 13:15
+3,564,Direta Campanha Cultural,Email Marketing,267.25,0,3/27/2016 10:53,8/23/2016 13:33
+4,750,Direta Campanha Inovação,Email Marketing,837.57,0,5/11/2020 16:14,11/21/2020 17:25
+5,620,Direta Impacto Nacional,Email Marketing,985.03,0,3/22/2014 2:17,9/18/2014 3:13
+6,169,Direta Campanha Retro,Email Marketing,443.76,0,10/20/2024 20:47,11/23/2024 8:18
+7,804,Clássica Impacto Artística,TV,793.84,0,4/7/2017 2:17,9/11/2017 11:00
+8,506,Clássica Impacto Desportiva,TV,288.74,0,11/22/2023 17:14,4/21/2024 23:16
+9,161,Clássica Promoção Clássica,TV,263.57,0,9/1/2022 15:11,5/26/2023 2:15
+10,890,Viral Promoção Vintage,Influenciadores,585.72,0,4/29/2020 23:18,7/11/2020 23:24
+11,670,Conectada Promoção Global,Redes Sociais,231.5,0,6/15/2016 7:04,10/30/2016 22:38
+12,846,Clássica Campanha Cultural,TV,872.04,0,12/1/2017 23:25,11/18/2018 11:20
+13,721,Viral Promoção Online,Influenciadores,371.79,0,8/21/2016 0:10,7/29/2017 3:58
+14,581,Alvo Impacto Vintage,Google Ads,642.38,0,9/10/2015 14:20,12/20/2015 7:42
+15,944,Direta Campanha Familiar,Email Marketing,382.23,0,4/19/2022 0:58,1/25/2023 5:47
+16,495,Clássica Promoção Urbana,TV,870.14,0,8/16/2023 1:29,7/30/2024 10:38
+17,630,Alvo Campanha Fitness,Google Ads,950.47,0,7/13/2017 8:14,4/14/2018 4:59
+18,632,Direta Campanha Familiar,Email Marketing,871.32,0,3/2/2017 0:12,1/12/2018 20:13
+19,984,Direta Promoção Vintage,Email Marketing,878.94,0,6/23/2014 23:04,6/18/2015 13:21
+20,475,Alvo Impacto Desportiva,Google Ads,474.8,0,2/27/2016 6:30,4/23/2016 3:22
+21,708,Alvo Impacto Cultural,Google Ads,739.26,0,9/21/2023 7:54,8/22/2024 0:07
+22,971,Clássica Promoção Gourmet,TV,922.92,0,4/30/2017 6:42,11/13/2017 13:56
+23,953,Clássica Impacto Sustentável,TV,874.23,0,1/3/2020 8:46,7/5/2020 14:38
+24,571,Clássica Promoção Global,TV,695.13,0,6/30/2020 21:24,6/22/2021 3:14
+25,789,Viral Impacto Gourmet,Influenciadores,782.15,0,6/3/2021 10:18,7/16/2021 7:47
+26,478,Clássica Campanha Digital,TV,283.85,0,11/23/2016 9:22,5/8/2017 1:18
+27,19,Alvo Impacto Local,Google Ads,201.2,0,10/25/2014 12:01,6/27/2015 19:38
+28,934,Conectada Promoção Urbana,Redes Sociais,223.1,0,4/12/2017 23:31,7/1/2017 17:18
+29,198,Clássica Impacto Vintage,TV,324.36,0,3/7/2017 1:31,12/1/2017 22:28
+30,164,Clássica Impacto Local,TV,742.93,0,5/29/2015 15:34,9/19/2015 20:01
+31,319,Viral Impacto Nacional,Influenciadores,329.72,0,3/17/2015 11:03,10/27/2015 16:35
+32,162,Conectada Campanha Urbana,Redes Sociais,932.31,0,5/11/2019 13:12,11/20/2019 22:13
+33,144,Viral Impacto Retro,Influenciadores,555.25,0,10/16/2023 17:17,6/16/2024 10:02
+34,652,Conectada Promoção Vintage,Redes Sociais,359.55,0,7/24/2014 19:07,2/18/2015 20:15
+35,396,Viral Impacto Fitness,Influenciadores,900.26,0,8/4/2014 23:08,4/2/2015 8:44
+36,43,Alvo Campanha Rural,Google Ads,346.37,0,3/22/2017 23:05,7/20/2017 14:31
+37,187,Direta Impacto Desportiva,Email Marketing,685.22,0,6/17/2019 21:06,12/1/2019 11:44
+38,439,Clássica Promoção Local,TV,642.22,0,12/11/2020 16:08,5/17/2021 18:04
+39,98,Clássica Campanha Rural,TV,639.59,0,7/8/2021 2:59,1/24/2022 4:48
+40,733,Viral Promoção Familiar,Influenciadores,881.02,0,5/13/2014 1:03,3/5/2015 4:42
+41,143,Clássica Impacto Ecológica,TV,400.57,0,12/3/2015 2:45,8/3/2016 12:04
+42,264,Direta Campanha Online,Email Marketing,491.19,0,3/13/2021 1:09,3/12/2022 3:49
+43,278,Direta Promoção Nacional,Email Marketing,214.7,0,8/31/2016 16:23,9/23/2016 6:52
+44,337,Clássica Campanha Rural,TV,771.94,0,3/17/2023 20:53,10/14/2023 7:26
+45,585,Direta Promoção Inovação,Email Marketing,986.66,0,12/5/2019 0:14,1/31/2020 18:45
+46,233,Clássica Promoção Online,TV,662.25,0,1/22/2014 17:32,12/21/2014 12:16
+47,668,Clássica Impacto Retro,TV,832.86,0,9/21/2024 13:41,10/17/2024 20:29
+48,754,Clássica Impacto Familiar,TV,949.16,0,11/9/2019 7:46,12/31/2019 4:25
+49,935,Direta Campanha Global,Email Marketing,387.84,0,4/19/2023 22:04,8/17/2023 1:57
+50,886,Direta Campanha Nacional,Email Marketing,904.82,0,9/7/2021 11:01,7/31/2022 16:18
+51,69,Direta Campanha Nacional,Email Marketing,702.25,0,12/27/2016 16:07,8/3/2017 3:17
+52,829,Clássica Impacto Vintage,TV,440.42,0,10/12/2021 5:01,12/28/2021 22:27
+53,639,Direta Promoção Gourmet,Email Marketing,803.98,0,10/6/2023 22:50,5/14/2024 8:00
+54,882,Direta Campanha Sustentável,Email Marketing,602.75,0,8/4/2015 15:58,12/12/2015 6:03
+55,55,Clássica Campanha Digital,TV,228.09,0,8/1/2023 16:02,9/7/2023 22:04
+56,18,Direta Impacto Cultural,Email Marketing,876.32,0,5/20/2022 3:45,8/10/2022 13:46
+57,928,Clássica Campanha Fitness,TV,619.49,0,5/17/2018 3:37,9/1/2018 13:18
+58,257,Clássica Promoção Vintage,TV,416.3,0,10/23/2018 22:12,11/10/2018 3:33
+59,1000,Clássica Impacto Global,TV,503.94,0,10/16/2014 2:01,4/17/2015 1:50
+60,420,Direta Campanha Nacional,Email Marketing,336.37,0,5/27/2020 19:30,4/29/2021 14:10
+61,368,Conectada Promoção Online,Redes Sociais,520.01,0,2/22/2024 0:07,3/31/2024 4:29
+62,897,Viral Impacto Global,Influenciadores,613.69,0,9/13/2024 1:53,7/29/2025 19:58
+63,337,Direta Campanha Retro,Email Marketing,896.78,0,9/27/2024 3:25,8/6/2025 4:35
+64,239,Viral Promoção Tradicional,Influenciadores,855.59,0,11/4/2024 10:51,7/22/2025 16:18
+65,635,Direta Impacto Tecnológica,Email Marketing,724,0,12/21/2014 5:52,7/1/2015 5:52
+66,691,Alvo Campanha Digital,Google Ads,668.36,0,11/6/2022 13:10,10/21/2023 13:19
+67,971,Clássica Campanha Digital,TV,235.33,0,11/28/2021 7:12,9/22/2022 11:02
+68,860,Viral Promoção Tecnológica,Influenciadores,381.01,0,11/19/2023 9:25,3/23/2024 3:41
+69,158,Direta Impacto Artística,Email Marketing,508.35,0,9/13/2024 2:50,12/9/2024 14:30
+70,291,Conectada Impacto Tradicional,Redes Sociais,993.13,0,10/20/2020 22:19,1/5/2021 6:26
+71,517,Clássica Campanha Retro,TV,363.85,0,3/18/2022 3:44,7/21/2022 14:28
+72,82,Clássica Promoção Familiar,TV,553.26,0,6/17/2019 6:40,1/23/2020 23:28
+73,500,Alvo Campanha Artística,Google Ads,215.53,0,3/31/2023 14:33,12/22/2023 8:33
+74,447,Clássica Impacto Nacional,TV,452.59,0,12/6/2014 6:08,11/26/2015 13:08
+75,82,Alvo Campanha Tradicional,Google Ads,348.07,0,5/18/2021 2:55,11/15/2021 22:43
+76,130,Viral Promoção Artística,Influenciadores,295.03,0,10/28/2023 14:31,1/3/2024 21:11
+77,690,Clássica Impacto Tradicional,TV,888.5,0,8/15/2020 3:00,6/26/2021 15:06
+78,994,Conectada Promoção Fitness,Redes Sociais,359.02,0,7/7/2015 17:13,5/16/2016 8:56
+79,699,Conectada Impacto Cultural,Redes Sociais,536.77,0,11/20/2014 3:44,10/23/2015 5:40
+80,738,Conectada Impacto Desportiva,Redes Sociais,598.69,0,4/24/2023 2:21,12/11/2023 23:35
+81,157,Direta Promoção Clássica,Email Marketing,393.28,0,1/26/2022 4:01,12/19/2022 6:41
+82,409,Clássica Promoção Rural,TV,448.77,0,9/4/2024 22:39,5/14/2025 20:36
+83,278,Direta Promoção Rural,Email Marketing,376.54,0,9/7/2020 3:59,6/9/2021 10:06
+84,45,Clássica Promoção Global,TV,357.13,0,9/15/2016 8:30,5/24/2017 10:13
+85,141,Direta Impacto Desportiva,Email Marketing,814.49,0,2/28/2017 20:49,12/24/2017 20:11
+86,101,Direta Impacto Online,Email Marketing,900.19,0,3/25/2015 22:56,7/2/2015 5:07
+87,251,Viral Campanha Ecológica,Influenciadores,419.41,0,10/16/2019 13:56,5/16/2020 12:26
+88,3,Conectada Promoção Familiar,Redes Sociais,226.24,5452,9/14/2024 9:08,6/7/2025 11:49
+89,956,Direta Promoção Desportiva,Email Marketing,975.72,0,3/24/2019 9:41,9/11/2019 15:39
+90,530,Clássica Impacto Fitness,TV,910.59,0,5/10/2024 21:30,8/22/2024 4:02
+91,759,Conectada Impacto Local,Redes Sociais,522.4,0,9/8/2018 15:53,6/22/2019 2:03
+92,867,Clássica Campanha Rural,TV,664.05,0,11/4/2014 20:03,8/9/2015 17:34
+93,194,Clássica Impacto Contemporânea,TV,627.68,0,3/2/2017 1:57,10/18/2017 18:42
+94,806,Viral Campanha Retro,Influenciadores,556.46,0,7/22/2021 0:04,3/30/2022 3:55
+95,415,Alvo Impacto Urbana,Google Ads,504.3,0,5/17/2014 10:32,10/5/2014 22:45
+96,485,Conectada Promoção Tecnológica,Redes Sociais,588.54,0,4/21/2018 18:21,2/8/2019 4:26
+97,488,Direta Promoção Nacional,Email Marketing,444.22,0,7/14/2019 7:24,7/31/2019 10:11
+98,785,Viral Promoção Online,Influenciadores,746.27,0,11/11/2016 11:34,2/13/2017 11:00
+99,708,Conectada Impacto Retro,Redes Sociais,705.23,0,1/22/2024 17:16,1/10/2025 12:06
+100,792,Viral Promoção Fitness,Influenciadores,704.5,0,5/28/2023 16:17,8/1/2023 9:32
+101,121,Viral Impacto Sustentável,Influenciadores,248.28,0,11/26/2021 17:35,4/2/2022 4:48
+102,347,Direta Impacto Fitness,Email Marketing,668.98,0,6/5/2014 15:42,3/21/2015 6:23
+103,931,Viral Campanha Tradicional,Influenciadores,777.59,0,5/14/2023 6:51,12/6/2023 16:53
+104,131,Clássica Impacto Inovação,TV,320.37,0,8/24/2019 17:02,7/29/2020 22:33
+105,156,Direta Impacto Tecnológica,Email Marketing,550.43,0,5/13/2024 20:15,9/20/2024 1:26
+106,989,Alvo Impacto Digital,Google Ads,365.75,0,7/13/2020 10:59,11/15/2020 17:03
+107,227,Alvo Campanha Inovação,Google Ads,451.61,0,9/29/2022 14:37,5/20/2023 6:20
+108,874,Alvo Campanha Tradicional,Google Ads,425.1,0,7/26/2024 4:55,12/26/2024 3:34
+109,380,Alvo Campanha Familiar,Google Ads,799.47,0,2/16/2020 14:50,5/31/2020 13:13
+110,138,Conectada Campanha Fitness,Redes Sociais,561.06,0,5/19/2020 11:10,5/6/2021 12:59
+111,149,Direta Impacto Cultural,Email Marketing,221.92,0,8/13/2021 16:01,1/2/2022 17:59
+112,738,Clássica Impacto Rural,TV,231.98,0,1/24/2020 9:20,5/13/2020 20:08
+113,823,Conectada Impacto Gourmet,Redes Sociais,387.64,0,1/13/2021 20:31,9/22/2021 12:52
+114,840,Viral Impacto Nacional,Influenciadores,429.55,0,1/8/2023 16:33,7/19/2023 15:59
+115,275,Direta Promoção Sustentável,Email Marketing,812.17,0,2/18/2020 2:46,7/5/2020 6:24
+116,919,Clássica Impacto Gourmet,TV,359.94,0,10/4/2022 0:04,9/8/2023 4:06
+117,345,Conectada Promoção Tecnológica,Redes Sociais,858.11,0,3/21/2023 7:57,11/28/2023 10:24
+118,244,Conectada Promoção Digital,Redes Sociais,297.1,0,8/20/2017 23:53,9/20/2017 6:32
+119,159,Conectada Impacto Local,Redes Sociais,772.07,0,10/15/2017 5:36,4/27/2018 7:13
+120,727,Conectada Promoção Cultural,Redes Sociais,462.23,0,12/21/2015 9:24,2/27/2016 10:25
+121,658,Viral Campanha Desportiva,Influenciadores,872.57,0,4/5/2015 14:26,7/30/2015 1:27
+122,186,Conectada Impacto Local,Redes Sociais,600.52,0,11/11/2021 12:17,8/10/2022 5:03
+123,70,Clássica Campanha Inovação,TV,858.78,0,10/7/2024 21:17,10/7/2025 16:36
+124,229,Alvo Campanha Familiar,Google Ads,837.24,0,3/17/2024 19:24,12/8/2024 13:58
+125,255,Conectada Promoção Nacional,Redes Sociais,498.45,0,11/20/2014 5:54,10/19/2015 13:49
+126,561,Viral Campanha Sustentável,Influenciadores,482.6,0,2/10/2023 3:55,9/8/2023 6:07
+127,487,Clássica Promoção Digital,TV,612.91,0,3/1/2018 21:05,7/17/2018 13:01
+128,93,Direta Impacto Local,Email Marketing,976.27,0,9/30/2021 5:16,12/12/2021 7:00
+129,240,Alvo Promoção Cultural,Google Ads,622.52,0,12/8/2019 1:52,9/29/2020 6:26
+130,263,Clássica Impacto Global,TV,922.94,0,9/16/2024 9:49,5/27/2025 18:38
+131,729,Clássica Impacto Familiar,TV,362.43,0,7/25/2023 7:59,5/31/2024 17:35
+132,624,Conectada Promoção Digital,Redes Sociais,632.69,0,6/2/2016 3:15,9/12/2016 12:18
+133,271,Viral Promoção De Luxo,Influenciadores,418.64,0,1/24/2023 20:09,4/5/2023 17:53
+134,262,Clássica Promoção Vintage,TV,290.65,0,10/18/2016 0:44,11/23/2016 3:59
+135,787,Viral Promoção Sustentável,Influenciadores,662.91,0,10/21/2022 17:44,1/1/2023 15:05
+136,626,Conectada Promoção Urbana,Redes Sociais,664.12,0,8/14/2022 10:51,5/18/2023 8:17
+137,728,Alvo Campanha Urbana,Google Ads,779.82,0,3/23/2019 22:46,10/22/2019 10:19
+138,868,Direta Campanha Nacional,Email Marketing,639.16,0,3/22/2015 7:35,4/15/2015 16:18
+139,343,Alvo Campanha Vintage,Google Ads,349.71,0,4/20/2016 3:40,9/7/2016 14:23
+140,769,Direta Campanha Vintage,Email Marketing,922.96,0,7/24/2024 20:11,11/24/2024 10:06
+141,646,Clássica Promoção Retro,TV,493.98,0,12/8/2018 11:37,10/2/2019 16:50
+142,579,Viral Promoção Vintage,Influenciadores,869.72,0,10/2/2022 7:29,12/17/2022 21:36
+143,770,Clássica Promoção Online,TV,304.38,0,4/4/2014 9:21,11/24/2014 11:58
+144,492,Clássica Campanha Contemporânea,TV,581.17,0,8/29/2024 1:51,2/12/2025 3:59
+145,404,Conectada Campanha Sustentável,Redes Sociais,354.38,0,3/24/2020 7:58,11/23/2020 15:15
+146,922,Viral Promoção Nacional,Influenciadores,745.21,0,3/16/2017 12:40,4/8/2017 22:44
+147,935,Direta Impacto Online,Email Marketing,942.95,0,2/1/2019 18:12,6/23/2019 1:47
+148,594,Clássica Promoção Familiar,TV,324.39,0,10/19/2023 19:53,8/29/2024 12:56
+149,518,Conectada Campanha Retro,Redes Sociais,943.95,0,8/11/2023 0:39,6/10/2024 18:32
+150,574,Viral Campanha Online,Influenciadores,313.84,0,7/11/2015 17:36,5/8/2016 0:25
+151,235,Direta Promoção Cultural,Email Marketing,458.01,0,11/26/2017 11:31,11/3/2018 1:57
+152,994,Clássica Promoção Global,TV,608.12,0,8/6/2016 23:35,11/6/2016 0:16
+153,700,Clássica Campanha Fitness,TV,511.87,0,1/19/2023 3:06,6/30/2023 21:39
+154,348,Alvo Impacto Tradicional,Google Ads,232.25,0,8/8/2021 0:46,11/9/2021 1:41
+155,822,Clássica Impacto Inovação,TV,744.55,0,8/22/2021 11:38,3/7/2022 14:03
+156,701,Alvo Campanha Urbana,Google Ads,659.55,0,9/16/2022 15:29,8/25/2023 18:51
+157,992,Conectada Campanha Tradicional,Redes Sociais,305.38,0,2/1/2017 8:19,7/16/2017 11:30
+158,546,Conectada Impacto Gourmet,Redes Sociais,243.18,0,7/3/2019 6:14,9/17/2019 19:06
+159,106,Direta Promoção Fitness,Email Marketing,635.19,0,12/2/2020 4:21,11/13/2021 0:31
+160,440,Direta Impacto Urbana,Email Marketing,502.07,0,1/25/2023 12:16,12/1/2023 0:18
+161,904,Alvo Promoção Desportiva,Google Ads,319.76,0,10/16/2019 8:13,7/22/2020 17:48
+162,9,Direta Impacto Contemporânea,Email Marketing,619.43,0,3/27/2020 0:30,12/16/2020 6:50
+163,981,Clássica Promoção Retro,TV,408.85,0,12/11/2018 18:36,3/27/2019 8:06
+164,366,Viral Impacto Rural,Influenciadores,659.19,0,8/21/2022 5:00,7/4/2023 18:27
+165,197,Conectada Promoção Clássica,Redes Sociais,946.5,0,1/28/2021 2:31,12/19/2021 5:03
+166,720,Viral Campanha Global,Influenciadores,793.71,0,7/11/2016 21:14,2/18/2017 5:05
+167,528,Clássica Campanha Contemporânea,TV,762.68,0,11/17/2018 5:01,9/4/2019 12:36
+168,724,Direta Promoção Cultural,Email Marketing,802.28,0,10/29/2020 21:50,5/21/2021 4:40
+169,18,Clássica Impacto Online,TV,906.74,0,1/4/2024 2:53,10/22/2024 3:22
+170,812,Clássica Promoção Ecológica,TV,977.11,0,2/12/2015 20:21,12/7/2015 22:45
+171,496,Viral Impacto Artística,Influenciadores,712.99,0,8/17/2014 13:11,1/29/2015 4:06
+172,392,Direta Impacto Nacional,Email Marketing,311.31,0,3/1/2020 11:08,5/2/2020 10:07
+173,105,Viral Campanha Online,Influenciadores,497.27,0,6/30/2021 1:51,9/22/2021 5:08
+174,145,Alvo Promoção Tradicional,Google Ads,791.04,0,1/9/2024 22:29,8/23/2024 16:20
+175,192,Viral Campanha Familiar,Influenciadores,660.15,0,9/13/2014 4:47,11/30/2014 1:27
+176,417,Viral Promoção Local,Influenciadores,358.6,0,2/5/2018 20:12,4/22/2018 20:59
+177,167,Conectada Promoção Artística,Redes Sociais,912.28,0,5/13/2016 1:35,1/18/2017 1:35
+178,555,Viral Impacto Urbana,Influenciadores,558.97,0,3/5/2022 13:25,10/3/2022 16:46
+179,959,Alvo Promoção Tradicional,Google Ads,783.87,0,8/1/2018 14:46,6/9/2019 8:31
+180,387,Conectada Impacto Clássica,Redes Sociais,342.37,0,11/13/2023 1:40,5/30/2024 2:25
+181,134,Viral Impacto Ecológica,Influenciadores,468.04,0,3/26/2024 6:46,7/30/2024 6:01
+182,735,Alvo Impacto Tradicional,Google Ads,255.97,0,3/29/2020 13:57,2/10/2021 8:22
+183,219,Clássica Impacto Artística,TV,460.7,0,1/7/2015 20:46,12/18/2015 1:21
+184,386,Direta Campanha Tradicional,Email Marketing,768.55,0,2/11/2020 12:16,4/17/2020 1:34
+185,949,Conectada Campanha Tradicional,Redes Sociais,504.45,0,2/24/2021 13:52,6/24/2021 16:45
+186,619,Alvo Campanha Ecológica,Google Ads,980.22,0,10/28/2024 7:08,5/2/2025 0:24
+187,122,Clássica Promoção Urbana,TV,768.22,0,1/28/2018 21:36,11/3/2018 3:26
+188,370,Alvo Promoção Global,Google Ads,553.41,0,5/17/2024 22:11,10/30/2024 23:03
+189,363,Conectada Campanha Nacional,Redes Sociais,445.66,0,10/10/2023 1:37,8/26/2024 19:27
+190,721,Viral Campanha Tecnológica,Influenciadores,858.09,0,10/23/2020 5:12,10/4/2021 11:52
+191,788,Alvo Campanha Rural,Google Ads,411.1,0,4/22/2017 18:32,1/29/2018 10:25
+192,517,Direta Campanha Global,Email Marketing,539.86,0,1/30/2017 11:34,10/16/2017 17:49
+193,20,Clássica Campanha Digital,TV,777.77,0,9/22/2016 7:24,8/31/2017 1:05
+194,436,Clássica Campanha Desportiva,TV,258.91,0,5/10/2015 15:07,9/11/2015 8:15
+195,804,Alvo Campanha Familiar,Google Ads,499.9,0,11/24/2021 2:24,1/16/2022 12:47
+196,765,Direta Impacto Global,Email Marketing,372.59,0,7/1/2017 11:45,9/3/2017 15:56
+197,942,Clássica Campanha Inovação,TV,696.3,0,4/24/2024 20:33,10/26/2024 4:11
+198,466,Clássica Impacto Rural,TV,607.35,0,6/15/2018 7:03,1/22/2019 14:48
+199,607,Alvo Promoção Retro,Google Ads,613.28,0,3/8/2014 8:57,6/20/2014 0:01
+200,488,Conectada Campanha Gourmet,Redes Sociais,873.84,0,3/3/2024 0:26,6/19/2024 10:10
+201,40,Conectada Promoção Digital,Redes Sociais,986.92,0,11/8/2024 20:51,10/24/2025 21:31
+202,407,Conectada Impacto Tradicional,Redes Sociais,603.96,0,8/27/2014 15:35,11/30/2014 6:20
+203,735,Direta Impacto Tradicional,Email Marketing,602.73,0,11/15/2019 1:11,1/30/2020 10:34
+204,500,Direta Campanha Vintage,Email Marketing,650.62,0,7/19/2022 4:54,3/23/2023 21:08
+205,591,Conectada Campanha Clássica,Redes Sociais,607.81,0,2/27/2021 3:41,9/18/2021 6:07
+206,126,Alvo Promoção Digital,Google Ads,982.86,0,7/10/2019 16:46,8/6/2019 20:34
+207,655,Clássica Campanha Nacional,TV,294.93,0,1/24/2017 10:56,5/31/2017 9:40
+208,935,Conectada Promoção Global,Redes Sociais,872.53,0,8/1/2018 7:03,6/18/2019 3:41
+209,493,Alvo Campanha Cultural,Google Ads,223.08,0,2/22/2023 13:17,7/21/2023 21:36
+210,106,Viral Promoção Global,Influenciadores,269.32,0,12/11/2014 3:59,2/27/2015 10:43
+211,318,Direta Impacto Cultural,Email Marketing,864.17,0,3/20/2019 13:43,12/20/2019 12:10
+212,663,Alvo Promoção Digital,Google Ads,452.26,0,4/4/2022 4:58,5/1/2022 13:22
+213,535,Clássica Campanha Cultural,TV,798.34,0,9/10/2018 1:21,8/28/2019 20:20
+214,77,Alvo Impacto Fitness,Google Ads,580.9,0,1/12/2018 6:31,1/8/2019 19:26
+215,140,Clássica Promoção Clássica,TV,341.01,0,12/9/2018 0:24,6/26/2019 14:58
+216,606,Direta Promoção Artística,Email Marketing,459.88,0,2/5/2020 9:16,8/19/2020 12:11
+217,688,Alvo Promoção Urbana,Google Ads,303.62,0,11/8/2023 21:39,1/19/2024 12:37
+218,113,Clássica Impacto Global,TV,424.29,0,9/11/2024 7:29,9/2/2025 22:11
+219,402,Alvo Campanha Urbana,Google Ads,816.64,0,5/16/2019 16:57,1/27/2020 11:22
+220,773,Direta Impacto Urbana,Email Marketing,396.22,0,4/28/2015 15:39,2/27/2016 16:55
+221,914,Direta Impacto Online,Email Marketing,636.82,0,11/25/2024 12:46,1/4/2025 5:16
+222,148,Viral Campanha Vintage,Influenciadores,209.43,0,1/4/2016 13:05,1/25/2016 4:33
+223,816,Viral Impacto Gourmet,Influenciadores,959.23,0,6/30/2016 17:11,1/10/2017 8:37
+224,978,Direta Campanha Artística,Email Marketing,641.54,0,10/13/2014 20:30,2/26/2015 4:05
+225,762,Conectada Campanha Rural,Redes Sociais,436.18,0,12/10/2017 23:49,10/28/2018 11:55
+226,288,Direta Campanha Nacional,Email Marketing,799.38,0,12/12/2015 16:24,12/4/2016 14:12
+227,636,Clássica Promoção Clássica,TV,353.61,0,12/7/2023 7:07,2/26/2024 6:13
+228,503,Conectada Impacto Fitness,Redes Sociais,767.69,0,9/19/2019 21:48,2/28/2020 18:46
+229,733,Clássica Campanha Cultural,TV,388.1,0,12/12/2020 3:10,7/17/2021 15:31
+230,409,Viral Impacto Online,Influenciadores,965.46,0,7/1/2017 7:22,9/16/2017 15:20
+231,528,Conectada Campanha Gourmet,Redes Sociais,335.11,0,8/20/2020 11:01,6/28/2021 22:06
+232,211,Clássica Impacto Ecológica,TV,470.12,0,7/31/2015 2:53,12/22/2015 3:39
+233,681,Direta Impacto Online,Email Marketing,562.49,0,11/5/2022 11:30,1/29/2023 21:53
+234,376,Direta Campanha Local,Email Marketing,336.82,0,5/20/2022 11:04,8/21/2022 12:39
+235,880,Direta Impacto Familiar,Email Marketing,354.32,0,12/8/2018 23:40,3/3/2019 5:11
+236,712,Viral Promoção Gourmet,Influenciadores,442.12,0,9/5/2022 3:22,3/16/2023 8:44
+237,621,Direta Campanha Urbana,Email Marketing,321.78,0,7/18/2016 1:21,11/2/2016 1:26
+238,568,Conectada Campanha Cultural,Redes Sociais,991.76,0,8/8/2021 14:11,10/24/2021 16:40
+239,612,Viral Campanha Gourmet,Influenciadores,828.46,0,6/27/2014 10:08,6/27/2015 22:27
+240,359,Alvo Impacto Inovação,Google Ads,856.38,0,1/13/2016 22:56,7/31/2016 12:07
+241,14,Conectada Campanha Ecológica,Redes Sociais,746.02,0,11/7/2020 10:09,12/20/2020 23:14
+242,544,Alvo Promoção Retro,Google Ads,924.17,0,8/17/2023 3:34,7/20/2024 14:33
+243,770,Viral Impacto Digital,Influenciadores,267.48,0,10/3/2017 2:28,2/3/2018 5:09
+244,799,Conectada Impacto Fitness,Redes Sociais,203.16,0,12/19/2020 17:49,1/29/2021 11:03
+245,319,Alvo Campanha Digital,Google Ads,543.4,0,2/16/2021 0:30,11/27/2021 15:03
+246,779,Conectada Impacto Global,Redes Sociais,628.56,0,11/10/2016 19:59,8/4/2017 17:56
+247,41,Clássica Impacto Local,TV,257.33,0,3/10/2016 6:16,6/9/2016 4:51
+248,814,Clássica Campanha Digital,TV,938.8,0,7/15/2024 10:43,2/6/2025 0:41
+249,261,Alvo Impacto Rural,Google Ads,444.81,0,1/7/2020 1:25,5/27/2020 13:21
+250,310,Conectada Impacto Clássica,Redes Sociais,591.11,0,10/3/2022 4:04,8/29/2023 1:22
+251,543,Conectada Impacto Retro,Redes Sociais,533.82,0,10/7/2020 16:32,1/1/2021 22:08
+252,97,Clássica Promoção Vintage,TV,813.69,0,10/10/2016 7:51,9/21/2017 18:27
+253,602,Conectada Impacto Tecnológica,Redes Sociais,523.88,0,10/19/2021 1:14,1/15/2022 9:24
+254,685,Conectada Impacto Urbana,Redes Sociais,695.96,0,6/7/2015 9:55,5/25/2016 21:57
+255,934,Viral Impacto Global,Influenciadores,481.79,0,10/22/2016 4:03,8/5/2017 15:46
+256,10,Conectada Campanha Online,Redes Sociais,390.82,0,10/2/2023 8:57,12/24/2023 4:35
+257,783,Alvo Campanha Familiar,Google Ads,565.16,0,4/23/2023 7:04,6/4/2023 18:12
+258,127,Conectada Promoção Vintage,Redes Sociais,613.57,0,10/27/2019 11:36,5/22/2020 14:35
+259,904,Viral Campanha Desportiva,Influenciadores,817.87,0,10/13/2022 20:08,7/6/2023 10:42
+260,822,Alvo Campanha Inovação,Google Ads,643.77,0,3/5/2019 6:42,7/12/2019 9:49
+261,336,Direta Impacto Fitness,Email Marketing,474.98,0,5/1/2023 13:30,2/12/2024 14:24
+262,895,Clássica Promoção Contemporânea,TV,344.08,0,5/16/2014 12:15,7/14/2014 14:09
+263,288,Viral Campanha Gourmet,Influenciadores,305.07,0,1/16/2019 11:59,3/27/2019 18:32
+264,191,Viral Impacto Local,Influenciadores,486.64,0,7/9/2017 8:30,6/29/2018 11:18
+265,16,Alvo Campanha De Luxo,Google Ads,645.11,0,7/16/2020 19:23,2/17/2021 16:34
+266,614,Conectada Promoção Familiar,Redes Sociais,614.95,0,7/4/2014 16:14,1/19/2015 2:56
+267,241,Conectada Promoção Inovação,Redes Sociais,585.89,0,2/8/2019 17:54,1/25/2020 6:48
+268,179,Alvo Promoção Cultural,Google Ads,208.14,0,9/25/2022 0:57,6/25/2023 15:50
+269,692,Viral Impacto Tecnológica,Influenciadores,592.73,0,6/6/2017 19:47,3/6/2018 15:53
+270,603,Direta Impacto Gourmet,Email Marketing,617.04,0,11/3/2016 5:54,8/11/2017 16:57
+271,490,Direta Promoção Gourmet,Email Marketing,879.17,0,8/9/2018 11:13,5/10/2019 23:09
+272,343,Conectada Campanha Familiar,Redes Sociais,808.52,0,11/27/2014 19:14,3/3/2015 3:04
+273,157,Direta Promoção Nacional,Email Marketing,254.15,0,2/1/2019 6:13,3/7/2019 16:10
+274,681,Conectada Campanha Retro,Redes Sociais,925.49,0,9/3/2021 11:15,11/15/2021 10:19
+275,282,Alvo Promoção Tecnológica,Google Ads,333.91,0,8/31/2014 5:21,7/23/2015 14:14
+276,422,Conectada Campanha Vintage,Redes Sociais,252.56,0,2/3/2020 4:40,9/13/2020 15:11
+277,402,Viral Impacto Fitness,Influenciadores,694.2,0,6/10/2019 16:18,8/10/2019 9:28
+278,271,Conectada Promoção Nacional,Redes Sociais,792.12,0,7/24/2021 11:30,7/24/2022 12:21
+279,448,Conectada Impacto Vintage,Redes Sociais,285.58,0,1/27/2022 9:42,11/2/2022 3:25
+280,57,Clássica Promoção Vintage,TV,293.54,0,4/24/2016 7:34,2/8/2017 6:56
+281,536,Clássica Campanha Sustentável,TV,380.67,0,3/3/2023 21:55,1/9/2024 7:02
+282,116,Viral Campanha Global,Influenciadores,466,0,4/13/2016 3:04,3/15/2017 15:56
+283,501,Clássica Campanha Gourmet,TV,665.17,0,2/9/2021 3:08,8/31/2021 9:24
+284,629,Alvo Campanha Global,Google Ads,821.11,0,10/20/2018 0:58,2/8/2019 22:19
+285,620,Conectada Impacto Urbana,Redes Sociais,686.39,0,3/19/2018 15:54,7/20/2018 1:30
+286,212,Alvo Promoção Tradicional,Google Ads,968.57,0,8/6/2016 7:53,9/8/2016 11:00
+287,467,Viral Campanha Tecnológica,Influenciadores,289.34,0,4/5/2016 10:01,5/27/2016 13:14
+288,426,Clássica Campanha Rural,TV,333.29,0,1/16/2024 15:02,6/29/2024 18:35
+289,963,Alvo Promoção Nacional,Google Ads,983.94,0,8/12/2019 5:50,2/20/2020 15:57
+290,363,Alvo Campanha Sustentável,Google Ads,415.66,0,3/22/2019 2:43,2/25/2020 8:40
+291,29,Direta Campanha Local,Email Marketing,698.65,0,8/25/2014 15:58,5/9/2015 7:36
+292,755,Clássica Campanha Contemporânea,TV,383.77,0,2/13/2015 18:02,11/5/2015 23:52
+293,311,Direta Promoção Inovação,Email Marketing,956.22,0,4/22/2020 18:35,12/29/2020 10:48
+294,737,Alvo Campanha Contemporânea,Google Ads,729.78,0,5/28/2020 13:42,12/10/2020 19:31
+295,560,Alvo Campanha Tradicional,Google Ads,584.56,0,3/15/2018 9:28,9/17/2018 2:02
+296,112,Clássica Promoção Contemporânea,TV,479.93,0,12/12/2014 15:16,11/27/2015 20:25
+297,157,Direta Impacto Global,Email Marketing,292.22,0,6/11/2022 9:28,1/9/2023 6:43
+298,175,Conectada Impacto Online,Redes Sociais,842.4,0,12/21/2016 19:18,3/7/2017 23:52
+299,446,Viral Campanha Tecnológica,Influenciadores,560.27,0,7/21/2014 0:09,5/16/2015 18:50
+300,533,Direta Campanha Tradicional,Email Marketing,338.5,0,6/26/2019 0:08,12/20/2019 10:56
+301,280,Conectada Campanha Artística,Redes Sociais,594.79,0,1/7/2023 20:06,2/26/2023 10:53
+302,179,Clássica Impacto Desportiva,TV,657.58,0,2/16/2016 20:12,5/18/2016 6:17
+303,502,Direta Impacto Nacional,Email Marketing,546.01,0,12/10/2022 11:55,4/30/2023 22:20
+304,507,Alvo Campanha Online,Google Ads,482.11,0,4/18/2018 21:34,12/8/2018 12:05
+305,474,Direta Campanha Urbana,Email Marketing,219.7,0,11/22/2021 18:44,2/3/2022 0:56
+306,755,Alvo Promoção Ecológica,Google Ads,974.44,0,1/9/2019 7:27,1/29/2019 22:53
+307,408,Conectada Promoção Online,Redes Sociais,865.63,0,5/16/2018 20:18,12/12/2018 14:38
+308,127,Direta Impacto Nacional,Email Marketing,241.85,0,8/28/2019 21:49,10/25/2019 7:11
+309,20,Conectada Campanha Global,Redes Sociais,422.4,0,12/27/2019 4:33,4/18/2020 18:07
+310,807,Viral Campanha Digital,Influenciadores,202.41,0,10/17/2016 23:16,8/15/2017 19:52
+311,121,Clássica Campanha Clássica,TV,513.83,0,2/13/2014 15:05,11/12/2014 19:28
+312,743,Clássica Promoção Nacional,TV,725.69,0,12/13/2020 4:05,8/14/2021 21:04
+313,586,Viral Promoção Familiar,Influenciadores,300.15,0,4/10/2014 16:48,11/24/2014 19:47
+314,216,Conectada Campanha Retro,Redes Sociais,850.16,0,8/19/2016 0:42,2/10/2017 6:49
+315,639,Alvo Impacto Inovação,Google Ads,618.99,0,5/4/2020 18:52,5/22/2020 19:27
+316,20,Clássica Campanha Desportiva,TV,491.14,0,7/2/2023 14:25,1/18/2024 4:42
+317,358,Alvo Promoção Global,Google Ads,211.37,0,5/25/2023 17:25,8/3/2023 23:28
+318,931,Alvo Campanha Contemporânea,Google Ads,725.43,0,5/22/2019 15:00,6/19/2019 23:35
+319,344,Alvo Impacto Desportiva,Google Ads,663.3,0,1/1/2022 10:19,4/16/2022 9:38
+320,928,Direta Promoção Artística,Email Marketing,654.19,0,3/5/2018 8:42,2/27/2019 16:38
+321,790,Direta Promoção Fitness,Email Marketing,978.48,0,4/29/2024 6:09,1/24/2025 7:58
+322,669,Viral Promoção De Luxo,Influenciadores,578.71,0,10/4/2015 16:23,1/11/2016 5:37
+323,837,Alvo Promoção Artística,Google Ads,609.98,0,11/19/2015 7:41,3/11/2016 18:48
+324,880,Conectada Campanha Tecnológica,Redes Sociais,469.35,0,11/5/2024 17:40,4/5/2025 15:57
+325,673,Direta Promoção Ecológica,Email Marketing,408.5,0,10/29/2015 11:44,2/22/2016 19:39
+326,42,Clássica Impacto Gourmet,TV,767.09,0,7/22/2019 13:54,8/9/2019 14:45
+327,782,Clássica Campanha De Luxo,TV,863.95,0,1/1/2024 8:58,2/21/2024 22:54
+328,550,Alvo Impacto Sustentável,Google Ads,624.64,0,12/10/2020 14:51,6/5/2021 19:28
+329,485,Direta Promoção Artística,Email Marketing,944.71,0,3/1/2018 4:28,10/16/2018 17:07
+330,951,Clássica Promoção Clássica,TV,254.81,0,4/5/2020 19:50,12/24/2020 15:52
+331,551,Direta Promoção Ecológica,Email Marketing,206.27,0,11/7/2022 14:23,5/9/2023 22:21
+332,820,Direta Impacto Fitness,Email Marketing,299.23,0,2/25/2023 12:51,2/14/2024 23:22
+333,880,Direta Campanha Desportiva,Email Marketing,488.68,0,7/31/2015 21:52,3/17/2016 13:51
+334,785,Alvo Campanha De Luxo,Google Ads,696.07,0,6/27/2016 16:46,2/10/2017 18:51
+335,166,Alvo Impacto Tradicional,Google Ads,215.52,0,11/6/2017 8:17,1/30/2018 14:32
+336,28,Clássica Promoção Urbana,TV,754.69,0,12/12/2023 7:58,5/15/2024 20:50
+337,345,Viral Campanha Ecológica,Influenciadores,962.91,0,9/29/2022 21:18,5/4/2023 23:11
+338,306,Clássica Promoção Contemporânea,TV,382.86,0,1/18/2020 9:56,3/31/2020 11:21
+339,529,Clássica Impacto Local,TV,802.55,0,6/7/2016 10:39,9/23/2016 0:32
+340,292,Clássica Campanha Tradicional,TV,863.94,0,7/3/2014 3:49,2/24/2015 15:16
+341,142,Viral Promoção Inovação,Influenciadores,819.47,0,6/9/2020 2:35,4/20/2021 12:51
+342,929,Direta Campanha Urbana,Email Marketing,854.3,0,5/14/2024 7:18,10/26/2024 18:53
+343,667,Clássica Promoção Local,TV,227.31,0,2/4/2017 12:35,8/22/2017 22:28
+344,986,Clássica Impacto Vintage,TV,201.22,0,10/2/2024 16:14,2/18/2025 10:17
+345,834,Clássica Campanha Global,TV,755.49,0,2/27/2015 1:27,1/15/2016 23:56
+346,31,Conectada Campanha Contemporânea,Redes Sociais,512.37,0,4/9/2014 10:35,9/27/2014 1:15
+347,478,Viral Promoção Fitness,Influenciadores,622.07,0,9/23/2023 20:58,3/29/2024 20:25
+348,702,Clássica Campanha Rural,TV,204.66,0,2/27/2018 9:27,2/24/2019 6:01
+349,337,Alvo Campanha Familiar,Google Ads,801.65,0,2/23/2019 1:14,5/26/2019 21:50
+350,990,Direta Campanha Contemporânea,Email Marketing,731.05,0,9/21/2021 11:03,1/3/2022 13:44
+351,542,Viral Impacto Nacional,Influenciadores,488.42,0,9/26/2016 12:36,12/1/2016 2:21
+352,31,Viral Campanha Tecnológica,Influenciadores,841.47,0,11/10/2020 15:10,10/17/2021 8:22
+353,446,Conectada Promoção Digital,Redes Sociais,210.58,0,5/16/2015 19:34,11/20/2015 17:34
+354,757,Clássica Campanha Rural,TV,894.33,0,11/10/2019 3:50,8/12/2020 9:05
+355,123,Alvo Impacto De Luxo,Google Ads,748.98,0,9/27/2015 13:02,9/12/2016 3:01
+356,750,Clássica Impacto Vintage,TV,786.99,0,10/10/2016 23:27,9/28/2017 18:27
+357,147,Clássica Impacto Contemporânea,TV,694.93,0,5/11/2023 0:53,11/29/2023 18:11
+358,621,Alvo Campanha Ecológica,Google Ads,909.73,0,10/18/2021 16:02,12/24/2021 4:38
+359,752,Viral Campanha Clássica,Influenciadores,707.26,0,5/6/2016 5:35,6/11/2016 17:48
+360,382,Alvo Promoção Inovação,Google Ads,854.77,0,8/25/2023 11:37,11/1/2023 6:01
+361,743,Conectada Promoção Fitness,Redes Sociais,442.94,0,9/27/2020 6:11,12/16/2020 13:00
+362,684,Alvo Campanha Inovação,Google Ads,503.26,0,3/1/2017 19:26,2/10/2018 20:47
+363,587,Clássica Campanha Clássica,TV,434.21,0,4/10/2022 3:51,11/26/2022 9:17
+364,139,Alvo Impacto Inovação,Google Ads,694.37,0,1/5/2016 6:12,8/3/2016 20:23
+365,295,Clássica Impacto Retro,TV,641.26,0,7/31/2020 0:09,4/14/2021 18:40
+366,972,Direta Campanha Retro,Email Marketing,432.3,0,6/4/2017 14:33,4/21/2018 19:07
+367,746,Clássica Impacto De Luxo,TV,653.46,0,4/11/2024 16:33,4/5/2025 10:24
+368,72,Alvo Campanha Cultural,Google Ads,511.61,0,8/12/2018 5:06,10/24/2018 7:11
+369,916,Clássica Promoção Local,TV,709.88,0,9/8/2017 19:57,3/15/2018 12:15
+370,144,Direta Promoção De Luxo,Email Marketing,517.58,0,9/10/2017 22:13,6/19/2018 16:40
+371,386,Direta Promoção Ecológica,Email Marketing,774.83,0,1/11/2014 8:43,4/21/2014 21:34
+372,11,Direta Impacto Nacional,Email Marketing,396.01,0,1/22/2019 10:04,10/8/2019 12:47
+373,801,Alvo Impacto Retro,Google Ads,251.89,0,9/7/2014 10:17,4/11/2015 21:31
+374,620,Viral Promoção Gourmet,Influenciadores,370.12,0,5/17/2020 15:22,3/9/2021 9:06
+375,407,Viral Campanha Tecnológica,Influenciadores,827.59,0,2/26/2015 5:52,12/21/2015 5:09
+376,488,Viral Impacto Contemporânea,Influenciadores,597.13,0,12/1/2014 16:56,1/9/2015 1:00
+377,636,Alvo Impacto Vintage,Google Ads,436.2,0,12/19/2020 20:59,6/7/2021 15:55
+378,259,Alvo Campanha Ecológica,Google Ads,599.1,0,9/16/2021 10:04,8/7/2022 13:19
+379,175,Direta Impacto Global,Email Marketing,806,0,3/18/2020 14:39,1/16/2021 23:37
+380,876,Conectada Promoção Rural,Redes Sociais,420.6,0,2/18/2014 5:28,6/18/2014 20:31
+381,102,Alvo Promoção Global,Google Ads,531.71,0,6/15/2023 20:14,5/4/2024 17:23
+382,209,Direta Promoção Nacional,Email Marketing,875.82,0,12/11/2019 23:47,5/1/2020 22:20
+383,390,Viral Promoção Inovação,Influenciadores,893.44,0,4/18/2014 14:19,3/21/2015 22:29
+384,420,Viral Campanha Cultural,Influenciadores,361.09,0,8/21/2022 19:00,7/25/2023 22:41
+385,535,Viral Impacto Familiar,Influenciadores,748.3,0,11/29/2017 4:53,1/1/2018 16:23
+386,932,Clássica Impacto Local,TV,980.05,0,4/24/2017 22:51,6/14/2017 11:34
+387,325,Conectada Impacto Desportiva,Redes Sociais,520.04,0,12/18/2019 19:14,4/25/2020 19:49
+388,683,Clássica Campanha Gourmet,TV,431.48,0,3/23/2019 14:10,2/25/2020 21:25
+389,230,Clássica Campanha Ecológica,TV,881.22,0,7/22/2018 23:30,1/9/2019 21:16
+390,31,Viral Impacto Cultural,Influenciadores,355.85,0,8/25/2024 7:31,11/15/2024 20:09
+391,86,Viral Promoção Cultural,Influenciadores,427.13,0,11/16/2022 23:34,10/29/2023 23:51
+392,826,Direta Campanha Familiar,Email Marketing,239.87,0,8/7/2024 4:12,4/13/2025 12:15
+393,247,Alvo Campanha Nacional,Google Ads,841.73,0,2/15/2020 23:56,12/8/2020 4:33
+394,412,Alvo Promoção Clássica,Google Ads,436.26,0,7/6/2021 23:34,3/2/2022 8:06
+395,6,Conectada Promoção Ecológica,Redes Sociais,529.94,0,2/6/2021 21:19,12/21/2021 4:59
+396,430,Clássica Promoção Fitness,TV,973.29,0,10/9/2022 5:21,3/30/2023 14:45
+397,925,Direta Impacto Gourmet,Email Marketing,389.77,0,2/15/2017 7:53,9/15/2017 5:36
+398,756,Conectada Campanha Artística,Redes Sociais,590.07,0,7/4/2023 3:11,7/31/2023 3:05
+399,259,Conectada Impacto Nacional,Redes Sociais,832.64,0,11/11/2024 11:31,4/12/2025 19:31
+400,243,Direta Impacto Online,Email Marketing,764.15,0,8/11/2020 19:44,7/5/2021 16:29
+401,221,Viral Impacto Vintage,Influenciadores,319.67,0,12/17/2017 13:35,5/30/2018 0:23
+402,373,Clássica Promoção Gourmet,TV,325.35,0,6/19/2017 6:44,9/16/2017 15:20
+403,766,Direta Campanha Artística,Email Marketing,851.75,0,10/24/2016 2:10,7/16/2017 16:19
+404,781,Viral Impacto Tradicional,Influenciadores,258.24,0,7/9/2020 11:45,9/16/2020 20:13
+405,882,Clássica Promoção Artística,TV,291.45,0,7/29/2020 19:15,1/24/2021 10:02
+406,843,Viral Impacto Global,Influenciadores,728.2,0,8/6/2024 20:41,10/16/2024 10:57
+407,239,Clássica Promoção Familiar,TV,356.54,0,3/24/2017 13:44,9/1/2017 9:31
+408,184,Alvo Impacto Urbana,Google Ads,338.19,0,12/28/2022 12:33,1/19/2023 20:12
+409,454,Alvo Campanha Gourmet,Google Ads,847.31,0,5/3/2020 19:32,9/20/2020 6:38
+410,618,Clássica Campanha Retro,TV,517.19,0,8/29/2015 9:42,11/20/2015 13:22
+411,723,Direta Impacto Cultural,Email Marketing,559.63,0,1/6/2014 10:17,4/1/2014 1:31
+412,329,Direta Campanha Clássica,Email Marketing,254.75,0,3/4/2015 12:06,1/28/2016 19:30
+413,68,Clássica Promoção Contemporânea,TV,934.99,0,9/14/2016 23:57,3/28/2017 2:53
+414,798,Alvo Impacto Tradicional,Google Ads,845.53,0,9/15/2023 2:11,12/24/2023 11:12
+415,496,Clássica Impacto Rural,TV,874.78,0,8/29/2019 3:51,8/1/2020 16:51
+416,244,Direta Promoção Rural,Email Marketing,229.89,0,7/1/2024 19:55,1/4/2025 23:06
+417,779,Alvo Promoção Nacional,Google Ads,645.44,0,11/16/2018 1:45,7/20/2019 9:05
+418,475,Alvo Impacto De Luxo,Google Ads,221.31,0,5/10/2016 10:05,7/9/2016 12:04
+419,928,Clássica Campanha Familiar,TV,741.24,0,7/6/2020 16:40,6/11/2021 3:54
+420,362,Conectada Impacto Nacional,Redes Sociais,748.89,0,3/16/2022 5:05,5/10/2022 16:33
+421,340,Conectada Impacto Inovação,Redes Sociais,326.6,0,1/12/2022 17:44,12/4/2022 5:27
+422,521,Clássica Impacto Tradicional,TV,587.31,0,2/28/2021 12:54,4/28/2021 3:24
+423,285,Conectada Campanha Online,Redes Sociais,603.84,0,4/4/2021 7:29,4/21/2021 14:55
+424,436,Viral Promoção Contemporânea,Influenciadores,376.56,0,1/16/2023 2:59,4/21/2023 5:38
+425,527,Direta Campanha Urbana,Email Marketing,905.43,0,10/12/2021 15:19,11/12/2021 23:24
+426,663,Clássica Campanha Clássica,TV,349.67,0,12/29/2019 9:32,5/13/2020 20:41
+427,406,Conectada Promoção Nacional,Redes Sociais,223.73,0,8/30/2024 3:00,6/16/2025 3:44
+428,838,Direta Impacto Urbana,Email Marketing,629.74,0,8/25/2015 0:43,4/4/2016 21:00
+429,629,Direta Impacto Rural,Email Marketing,823.12,0,3/13/2018 14:55,8/28/2018 11:11
+430,174,Direta Promoção Artística,Email Marketing,226.93,0,11/19/2016 21:40,9/9/2017 10:07
+431,178,Conectada Impacto Ecológica,Redes Sociais,456.13,0,7/23/2022 6:45,12/27/2022 2:08
+432,766,Conectada Impacto Rural,Redes Sociais,219.28,0,2/1/2019 11:05,9/14/2019 16:40
+433,333,Direta Impacto Tradicional,Email Marketing,323.43,0,4/15/2016 6:59,12/8/2016 13:49
+434,873,Alvo Promoção Gourmet,Google Ads,635.82,0,5/3/2023 5:19,7/1/2023 19:47
+435,977,Direta Campanha Urbana,Email Marketing,962.27,0,2/10/2019 19:54,2/10/2020 15:50
+436,934,Alvo Campanha Clássica,Google Ads,445.43,0,5/25/2016 6:30,12/14/2016 13:39
+437,810,Viral Campanha Clássica,Influenciadores,276.92,0,5/28/2024 14:57,2/20/2025 2:18
+438,33,Clássica Impacto Vintage,TV,764.74,0,8/1/2016 13:24,11/21/2016 4:01
+439,690,Viral Promoção Sustentável,Influenciadores,831.08,0,5/4/2020 23:06,2/3/2021 21:27
+440,27,Viral Impacto Inovação,Influenciadores,862.93,0,1/8/2021 20:05,5/26/2021 16:36
+441,454,Clássica Promoção Clássica,TV,207.19,0,10/16/2015 20:36,3/11/2016 14:00
+442,693,Viral Promoção Gourmet,Influenciadores,488.55,0,7/11/2016 0:33,2/14/2017 23:38
+443,971,Viral Impacto Tecnológica,Influenciadores,826.65,0,3/11/2016 1:48,10/10/2016 17:34
+444,307,Alvo Campanha Cultural,Google Ads,382.5,0,11/19/2016 15:51,4/28/2017 11:14
+445,285,Direta Promoção Tradicional,Email Marketing,975.76,0,11/15/2023 12:56,2/16/2024 12:16
+446,779,Conectada Impacto De Luxo,Redes Sociais,456.01,0,2/19/2021 4:01,8/16/2021 4:40
+447,64,Conectada Campanha Contemporânea,Redes Sociais,256.67,0,12/27/2024 2:15,6/26/2025 8:03
+448,831,Alvo Campanha Contemporânea,Google Ads,268.94,0,10/29/2019 9:31,9/19/2020 3:01
+449,386,Direta Promoção Nacional,Email Marketing,646.92,0,6/5/2020 10:36,12/2/2020 10:45
+450,903,Viral Campanha Artística,Influenciadores,463.23,0,8/31/2015 21:13,5/12/2016 16:10
+451,54,Direta Impacto Inovação,Email Marketing,979.99,0,10/11/2020 22:41,8/4/2021 8:52
+452,47,Viral Promoção Desportiva,Influenciadores,709.43,0,12/28/2024 2:01,12/18/2025 20:39
+453,702,Alvo Impacto Online,Google Ads,612.2,0,10/3/2023 17:20,11/29/2023 10:21
+454,393,Viral Promoção Vintage,Influenciadores,514.37,0,7/14/2024 5:53,4/18/2025 18:17
+455,586,Clássica Impacto Online,TV,411.59,0,12/19/2024 1:27,7/4/2025 6:56
+456,764,Viral Impacto Tradicional,Influenciadores,867.82,0,3/3/2024 10:33,8/11/2024 3:48
+457,783,Viral Campanha Tecnológica,Influenciadores,419.1,0,12/9/2020 12:02,6/25/2021 14:28
+458,275,Viral Promoção Local,Influenciadores,993.33,0,5/15/2023 7:35,10/31/2023 16:21
+459,86,Direta Promoção Tradicional,Email Marketing,340.02,0,8/28/2018 8:01,4/30/2019 12:29
+460,542,Viral Campanha Nacional,Influenciadores,895.31,0,6/30/2017 8:19,8/1/2017 17:37
+461,333,Alvo Campanha Tradicional,Google Ads,680.47,0,9/30/2015 0:58,4/2/2016 11:07
+462,320,Viral Impacto Rural,Influenciadores,345.39,0,9/18/2021 14:21,12/22/2021 13:31
+463,92,Viral Impacto Desportiva,Influenciadores,949.17,0,2/4/2024 2:16,5/5/2024 20:48
+464,706,Conectada Impacto Fitness,Redes Sociais,419.75,0,9/19/2022 20:07,5/9/2023 1:06
+465,701,Direta Promoção Nacional,Email Marketing,714.4,0,4/27/2014 1:34,7/6/2014 3:42
+466,326,Direta Impacto Digital,Email Marketing,357.17,0,6/19/2024 3:57,7/15/2024 13:59
+467,422,Viral Campanha Rural,Influenciadores,572.02,0,5/18/2016 8:03,7/20/2016 6:23
+468,310,Viral Impacto Contemporânea,Influenciadores,327.42,0,5/23/2018 20:08,3/20/2019 1:26
+469,836,Clássica Campanha Clássica,TV,244.73,0,7/15/2016 11:19,12/29/2016 13:16
+470,229,Conectada Promoção Urbana,Redes Sociais,247.07,0,8/3/2021 4:32,11/5/2021 7:34
+471,155,Direta Promoção Online,Email Marketing,370.46,0,6/11/2021 4:00,7/15/2021 20:13
+472,888,Direta Campanha Desportiva,Email Marketing,275.58,0,5/21/2018 11:52,1/8/2019 23:30
+473,287,Direta Impacto Familiar,Email Marketing,263.2,0,1/12/2016 12:00,11/28/2016 6:38
+474,342,Viral Impacto Nacional,Influenciadores,796.51,0,10/3/2022 21:08,11/26/2022 15:27
+475,414,Conectada Campanha Nacional,Redes Sociais,876.41,0,3/18/2020 20:10,5/1/2020 13:14
+476,649,Clássica Impacto Sustentável,TV,334.45,0,3/8/2018 13:38,10/9/2018 8:03
+477,761,Clássica Campanha Global,TV,412.47,0,5/2/2015 8:59,4/17/2016 9:59
+478,193,Direta Campanha Fitness,Email Marketing,449.92,0,4/3/2018 3:55,8/3/2018 14:15
+479,402,Direta Campanha Global,Email Marketing,807.53,0,11/23/2019 10:05,3/17/2020 23:11
+480,510,Alvo Campanha Tradicional,Google Ads,793.83,0,6/28/2021 0:41,7/22/2021 8:53
+481,131,Direta Campanha Nacional,Email Marketing,370.65,0,5/13/2014 6:24,10/8/2014 7:44
+482,722,Clássica Campanha Familiar,TV,818.23,0,12/21/2023 23:52,11/8/2024 22:22
+483,561,Clássica Promoção Urbana,TV,806.24,0,12/25/2020 4:41,11/11/2021 13:52
+484,762,Direta Impacto Vintage,Email Marketing,390.86,0,10/5/2014 0:57,8/6/2015 8:59
+485,451,Direta Impacto Sustentável,Email Marketing,689.55,0,3/4/2019 19:33,12/9/2019 11:52
+486,771,Viral Promoção Tecnológica,Influenciadores,202.52,0,6/1/2021 3:01,9/20/2021 5:56
+487,832,Conectada Campanha Contemporânea,Redes Sociais,915.59,0,8/15/2019 0:27,6/3/2020 15:02
+488,776,Clássica Promoção Familiar,TV,900.8,0,4/18/2021 1:49,7/1/2021 8:06
+489,292,Viral Campanha De Luxo,Influenciadores,544.08,0,2/3/2019 15:36,2/25/2019 0:15
+490,513,Conectada Impacto Familiar,Redes Sociais,228.27,0,1/9/2018 10:59,6/18/2018 5:41
+491,663,Conectada Promoção Rural,Redes Sociais,509.45,0,12/23/2017 20:47,3/2/2018 19:19
+492,722,Alvo Campanha Fitness,Google Ads,578.1,0,8/19/2024 16:57,9/23/2024 11:44
+493,218,Direta Impacto Inovação,Email Marketing,347.75,0,1/14/2018 21:04,11/25/2018 12:24
+494,637,Conectada Promoção Desportiva,Redes Sociais,895.58,0,11/21/2015 5:43,2/12/2016 23:18
+495,683,Alvo Impacto Retro,Google Ads,322.47,0,5/5/2017 23:40,9/22/2017 9:58
+496,957,Direta Campanha Retro,Email Marketing,308.56,0,8/20/2014 1:57,10/29/2014 18:39
+497,33,Conectada Impacto Gourmet,Redes Sociais,719.79,0,12/23/2019 6:23,3/13/2020 19:31
+498,632,Conectada Impacto Vintage,Redes Sociais,363.67,0,10/30/2015 13:03,7/8/2016 7:45
+499,842,Conectada Promoção Gourmet,Redes Sociais,587.22,0,10/5/2024 16:20,9/13/2025 8:06
+500,410,Alvo Campanha Sustentável,Google Ads,353.41,0,6/26/2017 10:59,11/2/2017 10:09
+501,576,Conectada Promoção Familiar,Redes Sociais,681.62,0,2/10/2017 3:56,5/24/2017 18:06
+502,371,Clássica Impacto Tradicional,TV,733.07,0,1/27/2020 5:03,12/1/2020 9:41
+503,674,Alvo Impacto Inovação,Google Ads,762.88,0,8/27/2017 14:13,11/25/2017 2:04
+504,991,Alvo Impacto Familiar,Google Ads,846.03,0,3/2/2023 22:15,9/9/2023 19:01
+505,525,Conectada Promoção Nacional,Redes Sociais,710.63,0,4/11/2015 21:33,12/26/2015 12:55
+506,168,Direta Promoção Familiar,Email Marketing,217.71,0,6/6/2023 4:39,3/9/2024 4:31
+507,595,Viral Impacto De Luxo,Influenciadores,629.53,0,11/18/2021 12:59,5/16/2022 21:06
+508,734,Alvo Promoção Artística,Google Ads,886.28,0,2/23/2015 0:27,5/15/2015 15:57
+509,722,Clássica Promoção Cultural,TV,261.72,0,12/28/2022 7:36,3/3/2023 6:25
+510,258,Viral Promoção Familiar,Influenciadores,629.73,0,8/1/2016 16:47,1/20/2017 7:58
+511,469,Clássica Campanha Online,TV,549.88,0,2/9/2016 4:06,4/27/2016 11:06
+512,50,Clássica Campanha Retro,TV,595.65,0,3/1/2024 12:43,8/2/2024 7:50
+513,691,Clássica Impacto Desportiva,TV,927.35,0,8/2/2016 0:17,5/11/2017 4:08
+514,925,Alvo Campanha Online,Google Ads,689.72,0,12/8/2022 11:27,3/22/2023 6:54
+515,62,Alvo Impacto De Luxo,Google Ads,546.39,0,10/21/2020 23:25,4/1/2021 20:29
+516,143,Alvo Campanha Vintage,Google Ads,551.77,0,2/23/2016 11:51,1/2/2017 9:38
+517,846,Direta Campanha Tecnológica,Email Marketing,766.42,0,6/23/2018 14:38,4/27/2019 18:15
+518,137,Conectada Promoção Retro,Redes Sociais,208.82,0,6/3/2018 5:17,4/5/2019 12:55
+519,169,Direta Promoção Tradicional,Email Marketing,599.61,0,1/29/2023 6:39,3/6/2023 16:08
+520,675,Viral Impacto Retro,Influenciadores,271.05,0,7/25/2018 16:41,1/26/2019 0:51
+521,381,Alvo Impacto Contemporânea,Google Ads,365.67,0,4/16/2015 8:42,8/8/2015 5:29
+522,256,Viral Promoção Familiar,Influenciadores,228.24,0,12/21/2018 15:38,6/7/2019 16:43
+523,432,Direta Promoção Digital,Email Marketing,688.7,0,7/23/2018 17:21,6/8/2019 21:22
+524,60,Clássica Promoção Familiar,TV,619.8,0,4/12/2018 14:00,4/1/2019 10:13
+525,324,Clássica Promoção Local,TV,485.01,0,4/25/2024 6:27,6/13/2024 0:13
+526,903,Clássica Impacto Rural,TV,589.26,0,11/9/2024 20:44,2/13/2025 7:46
+527,424,Viral Campanha Vintage,Influenciadores,802.5,0,8/28/2021 8:40,12/4/2021 6:02
+528,782,Conectada Impacto Online,Redes Sociais,684.88,0,12/7/2023 23:36,2/18/2024 7:23
+529,128,Clássica Impacto Nacional,TV,311.93,0,3/22/2014 16:22,1/20/2015 18:13
+530,809,Viral Promoção Contemporânea,Influenciadores,978.85,0,7/21/2024 1:51,10/28/2024 3:55
+531,267,Clássica Promoção Ecológica,TV,563.53,0,6/3/2024 13:29,5/27/2025 23:33
+532,211,Clássica Campanha Familiar,TV,290.41,0,10/27/2020 1:30,11/17/2020 13:27
+533,866,Direta Promoção Vintage,Email Marketing,424.92,0,2/1/2015 13:49,2/23/2015 22:54
+534,8,Conectada Campanha Global,Redes Sociais,774.92,0,4/19/2015 20:34,2/5/2016 0:11
+535,506,Alvo Campanha Inovação,Google Ads,512.22,0,1/14/2017 19:46,7/23/2017 4:37
+536,243,Viral Promoção Sustentável,Influenciadores,530.11,0,6/13/2018 20:06,2/3/2019 21:16
+537,597,Viral Promoção Vintage,Influenciadores,544.42,0,9/1/2018 18:36,5/27/2019 17:12
+538,517,Viral Impacto Urbana,Influenciadores,807.64,0,6/26/2023 21:10,1/26/2024 23:31
+539,975,Viral Impacto Cultural,Influenciadores,476.01,0,12/22/2014 15:28,10/12/2015 18:09
+540,155,Direta Impacto Desportiva,Email Marketing,888.5,0,5/13/2014 3:25,11/25/2014 12:15
+541,2,Alvo Impacto Fitness,Google Ads,654.83,16676,11/27/2019 19:03,10/20/2020 1:39
+542,725,Viral Impacto De Luxo,Influenciadores,270.06,0,11/2/2016 10:39,9/30/2017 3:01
+543,437,Clássica Impacto Tecnológica,TV,993.58,0,12/23/2022 4:33,2/19/2023 15:40
+544,957,Direta Impacto Sustentável,Email Marketing,341.8,0,1/8/2017 20:32,6/20/2017 23:10
+545,263,Direta Promoção Clássica,Email Marketing,358.24,0,9/13/2024 3:59,5/20/2025 0:36
+546,220,Direta Promoção Nacional,Email Marketing,220.09,0,5/11/2018 15:16,3/20/2019 11:13
+547,386,Clássica Campanha Urbana,TV,640.01,0,4/6/2022 15:18,1/12/2023 5:49
+548,96,Conectada Impacto Ecológica,Redes Sociais,753.05,0,2/27/2021 14:20,5/27/2021 10:53
+549,519,Direta Promoção Local,Email Marketing,373.88,0,7/3/2014 23:12,5/8/2015 19:39
+550,165,Clássica Impacto De Luxo,TV,581.13,0,2/6/2014 10:27,6/29/2014 3:18
+551,356,Clássica Promoção De Luxo,TV,461.47,0,11/27/2023 3:32,8/24/2024 13:19
+552,701,Viral Impacto Contemporânea,Influenciadores,595.78,0,2/16/2014 8:34,10/15/2014 18:08
+553,445,Viral Impacto Online,Influenciadores,478.61,0,2/24/2017 0:43,9/30/2017 6:03
+554,971,Direta Campanha De Luxo,Email Marketing,486.85,0,6/4/2022 5:34,7/8/2022 2:54
+555,615,Clássica Promoção Nacional,TV,956.02,0,5/14/2021 11:19,4/24/2022 1:53
+556,555,Conectada Campanha Vintage,Redes Sociais,422.07,0,3/9/2024 4:44,10/25/2024 11:17
+557,169,Conectada Campanha Online,Redes Sociais,840.74,0,6/22/2017 2:03,11/24/2017 15:40
+558,133,Alvo Campanha Rural,Google Ads,551.13,0,2/10/2024 9:47,12/6/2024 13:07
+559,541,Alvo Promoção Digital,Google Ads,770.05,0,4/28/2018 9:54,9/3/2018 22:17
+560,598,Direta Impacto Ecológica,Email Marketing,572.19,0,4/18/2018 3:52,5/29/2018 15:55
+561,362,Viral Campanha Contemporânea,Influenciadores,416.81,0,4/23/2017 14:29,11/17/2017 3:02
+562,699,Direta Campanha Tecnológica,Email Marketing,377.89,0,5/18/2014 17:36,4/8/2015 10:22
+563,520,Viral Impacto Digital,Influenciadores,348.86,0,6/30/2017 11:09,1/21/2018 6:44
+564,707,Viral Impacto Fitness,Influenciadores,253.52,0,3/13/2016 17:40,9/23/2016 2:44
+565,90,Alvo Promoção Gourmet,Google Ads,220.28,0,6/19/2022 16:05,5/22/2023 10:13
+566,367,Conectada Promoção Inovação,Redes Sociais,899.08,0,11/12/2018 2:08,10/18/2019 2:10
+567,885,Direta Impacto Retro,Email Marketing,979.81,0,9/5/2016 18:44,1/19/2017 8:32
+568,536,Direta Promoção Retro,Email Marketing,225.24,0,11/21/2018 13:00,8/26/2019 9:20
+569,740,Alvo Campanha Artística,Google Ads,555.88,0,2/22/2019 11:29,1/17/2020 15:46
+570,382,Viral Promoção De Luxo,Influenciadores,806.48,0,6/17/2015 23:32,11/13/2015 23:41
+571,831,Viral Campanha Digital,Influenciadores,613.35,0,9/21/2018 19:07,7/20/2019 15:19
+572,852,Alvo Impacto Sustentável,Google Ads,684.35,0,11/29/2021 11:22,5/16/2022 11:37
+573,757,Alvo Campanha Nacional,Google Ads,521.16,0,2/25/2020 15:11,11/28/2020 19:51
+574,852,Clássica Promoção Digital,TV,491.34,0,11/15/2022 7:15,5/19/2023 17:53
+575,211,Alvo Campanha Tecnológica,Google Ads,200.64,0,8/11/2018 4:13,2/25/2019 10:06
+576,624,Conectada Campanha Tecnológica,Redes Sociais,247.75,0,12/25/2023 13:39,3/27/2024 22:34
+577,552,Alvo Campanha Global,Google Ads,244.63,0,10/31/2022 17:45,3/29/2023 17:28
+578,933,Alvo Promoção Tradicional,Google Ads,503.1,0,10/26/2018 4:35,2/16/2019 19:07
+579,464,Clássica Promoção Clássica,TV,645.98,0,12/16/2024 2:28,9/3/2025 21:33
+580,408,Direta Promoção Fitness,Email Marketing,395.31,0,8/2/2018 7:03,6/23/2019 3:23
+581,713,Conectada Impacto Online,Redes Sociais,866.8,0,11/21/2021 1:01,7/9/2022 16:07
+582,802,Conectada Promoção Retro,Redes Sociais,206.25,0,2/16/2024 2:27,12/15/2024 15:39
+583,489,Direta Promoção Tradicional,Email Marketing,435.95,0,12/2/2024 2:59,8/15/2025 16:00
+584,325,Clássica Promoção Contemporânea,TV,542.54,0,7/16/2016 9:20,12/18/2016 13:27
+585,764,Direta Impacto Retro,Email Marketing,852.36,0,12/27/2016 10:28,8/13/2017 19:24
+586,308,Direta Impacto Fitness,Email Marketing,921.46,0,6/22/2016 14:50,4/22/2017 1:39
+587,285,Alvo Impacto Online,Google Ads,687.69,0,2/20/2021 1:05,12/21/2021 9:50
+588,891,Conectada Campanha Gourmet,Redes Sociais,643.61,0,7/27/2017 8:51,12/3/2017 17:31
+589,151,Direta Campanha Rural,Email Marketing,626.14,0,1/27/2016 12:49,7/4/2016 8:12
+590,553,Direta Impacto Rural,Email Marketing,534.71,0,10/11/2023 15:45,8/5/2024 12:54
+591,576,Clássica Impacto Gourmet,TV,204.06,0,10/31/2019 11:56,4/16/2020 2:23
+592,121,Alvo Promoção Sustentável,Google Ads,236.22,0,9/22/2019 12:23,11/10/2019 12:17
+593,404,Direta Impacto Online,Email Marketing,453.11,0,2/9/2017 20:28,12/1/2017 17:30
+594,479,Conectada Promoção Gourmet,Redes Sociais,590.13,0,6/14/2021 14:00,10/14/2021 11:22
+595,811,Alvo Promoção Cultural,Google Ads,582.07,0,1/5/2017 8:42,7/26/2017 20:22
+596,899,Viral Impacto Familiar,Influenciadores,534.68,0,5/4/2016 15:03,7/23/2016 3:07
+597,52,Clássica Impacto Local,TV,346.1,0,1/30/2019 22:01,2/26/2019 12:00
+598,418,Alvo Campanha Gourmet,Google Ads,223.76,0,9/6/2021 23:30,4/6/2022 9:00
+599,75,Clássica Promoção Contemporânea,TV,758.78,0,2/19/2021 6:14,12/14/2021 0:31
+600,760,Viral Impacto Global,Influenciadores,596.02,0,6/11/2018 23:14,8/20/2018 20:04
+601,630,Clássica Promoção Online,TV,644.42,0,3/23/2023 7:41,4/14/2023 22:51
+602,254,Direta Promoção Gourmet,Email Marketing,332.47,0,10/26/2017 5:19,2/10/2018 13:02
+603,193,Conectada Promoção Tradicional,Redes Sociais,748.92,0,6/23/2014 20:30,1/1/2015 17:14
+604,15,Direta Campanha Global,Email Marketing,605.56,0,4/17/2014 8:27,8/26/2014 8:40
+605,194,Conectada Impacto Ecológica,Redes Sociais,573.6,0,9/19/2022 14:35,4/21/2023 20:28
+606,633,Conectada Campanha Global,Redes Sociais,805.23,0,1/12/2018 1:42,7/18/2018 0:09
+607,649,Clássica Promoção Urbana,TV,830,0,8/2/2014 21:07,6/10/2015 16:01
+608,273,Clássica Impacto Familiar,TV,745.33,0,1/25/2021 9:53,1/18/2022 1:21
+609,529,Alvo Impacto Fitness,Google Ads,351.63,0,1/21/2017 3:13,8/17/2017 6:20
+610,513,Conectada Impacto Nacional,Redes Sociais,951.65,0,4/27/2015 11:47,12/7/2015 8:14
+611,141,Alvo Campanha Gourmet,Google Ads,799.23,0,3/28/2019 10:08,2/10/2020 13:36
+612,26,Direta Campanha Retro,Email Marketing,852.54,0,11/4/2015 2:34,7/4/2016 13:56
+613,293,Alvo Impacto Nacional,Google Ads,915.58,0,10/20/2024 17:54,4/30/2025 14:27
+614,873,Viral Impacto Nacional,Influenciadores,534.58,0,2/25/2018 15:07,7/27/2018 0:23
+615,285,Conectada Promoção Tradicional,Redes Sociais,900.69,0,4/24/2015 9:46,1/28/2016 11:36
+616,580,Clássica Impacto Tradicional,TV,445.64,0,12/21/2014 21:55,1/23/2015 3:21
+617,612,Direta Promoção Rural,Email Marketing,777.57,0,7/12/2017 1:28,10/2/2017 2:41
+618,846,Direta Campanha Cultural,Email Marketing,923.66,0,7/13/2021 9:25,2/1/2022 21:45
+619,76,Clássica Impacto Contemporânea,TV,386.99,0,3/16/2021 14:29,12/11/2021 22:59
+620,897,Clássica Promoção Desportiva,TV,814.47,0,5/2/2019 11:24,2/29/2020 11:35
+621,753,Clássica Impacto Rural,TV,674.47,0,3/11/2024 4:57,2/3/2025 7:45
+622,776,Direta Promoção Artística,Email Marketing,534.42,0,11/1/2018 20:54,9/14/2019 11:45
+623,778,Clássica Impacto Digital,TV,926.24,0,10/28/2015 22:10,3/18/2016 19:49
+624,515,Alvo Impacto Nacional,Google Ads,414.45,0,7/24/2021 1:18,3/31/2022 17:14
+625,206,Direta Impacto Cultural,Email Marketing,483.14,0,8/21/2018 7:31,8/3/2019 10:01
+626,619,Alvo Impacto Clássica,Google Ads,650.36,0,5/7/2014 19:50,7/24/2014 6:33
+627,194,Conectada Campanha Familiar,Redes Sociais,909.13,0,6/28/2015 22:50,3/5/2016 8:23
+628,85,Viral Campanha Ecológica,Influenciadores,624.16,0,2/19/2024 15:55,2/17/2025 0:57
+629,68,Direta Campanha Cultural,Email Marketing,432.84,0,11/15/2022 11:48,7/23/2023 13:58
+630,835,Conectada Impacto Nacional,Redes Sociais,898.92,0,4/10/2021 23:00,7/29/2021 12:34
+631,364,Direta Campanha Inovação,Email Marketing,323.28,0,2/15/2022 9:13,6/29/2022 4:43
+632,118,Conectada Promoção Gourmet,Redes Sociais,528.15,0,12/15/2019 19:25,12/7/2020 17:38
+633,775,Conectada Promoção Nacional,Redes Sociais,565.97,0,11/27/2023 13:26,1/13/2024 11:10
+634,452,Conectada Promoção De Luxo,Redes Sociais,708.82,0,12/3/2015 4:32,2/28/2016 14:56
+635,265,Conectada Campanha Sustentável,Redes Sociais,433.48,0,1/2/2021 18:26,5/20/2021 5:50
+636,432,Alvo Promoção Artística,Google Ads,554.75,0,7/7/2021 7:14,3/15/2022 8:54
+637,99,Conectada Promoção Desportiva,Redes Sociais,567.94,0,7/23/2017 2:20,6/11/2018 16:00
+638,68,Clássica Campanha Rural,TV,399.8,0,5/19/2020 1:42,4/1/2021 20:21
+639,901,Conectada Impacto Rural,Redes Sociais,913.45,0,1/15/2016 3:01,9/16/2016 4:10
+640,864,Clássica Promoção Artística,TV,917.73,0,1/28/2018 4:50,4/25/2018 13:28
+641,465,Alvo Campanha Inovação,Google Ads,770.49,0,5/5/2022 8:55,2/24/2023 13:12
+642,32,Clássica Campanha Retro,TV,418.9,0,3/6/2018 18:26,11/1/2018 22:18
+643,304,Clássica Promoção Nacional,TV,953.31,0,1/8/2018 21:17,4/9/2018 13:00
+644,30,Clássica Campanha Digital,TV,962.65,0,5/23/2022 22:41,11/5/2022 20:32
+645,448,Alvo Impacto Tradicional,Google Ads,291.8,0,10/8/2015 5:36,9/7/2016 20:28
+646,519,Viral Campanha Global,Influenciadores,946.05,0,4/26/2024 0:46,11/28/2024 4:28
+647,750,Clássica Promoção Digital,TV,932.85,0,5/6/2017 7:27,4/3/2018 3:14
+648,814,Direta Promoção Tradicional,Email Marketing,290.76,0,10/3/2023 20:18,5/24/2024 2:18
+649,426,Conectada Promoção Retro,Redes Sociais,792.17,0,10/25/2023 0:14,7/12/2024 3:13
+650,883,Conectada Campanha Urbana,Redes Sociais,209.23,0,5/17/2021 17:27,12/31/2021 13:26
+651,777,Clássica Promoção Rural,TV,855.46,0,2/2/2015 1:24,9/23/2015 17:22
+652,716,Conectada Campanha Nacional,Redes Sociais,679.69,0,11/28/2015 12:09,3/5/2016 10:24
+653,912,Viral Campanha Retro,Influenciadores,251.78,0,8/13/2015 18:48,1/24/2016 5:07
+654,500,Viral Campanha Rural,Influenciadores,485.47,0,9/10/2019 16:59,1/16/2020 13:28
+655,640,Alvo Promoção Digital,Google Ads,636.2,0,11/10/2015 9:46,10/28/2016 5:19
+656,409,Clássica Promoção Cultural,TV,214.88,0,4/30/2021 13:48,7/24/2021 1:16
+657,307,Direta Promoção Fitness,Email Marketing,691.09,0,1/14/2018 1:19,11/15/2018 20:20
+658,517,Clássica Impacto Fitness,TV,821.02,0,3/12/2024 5:43,1/7/2025 21:46
+659,12,Conectada Impacto Rural,Redes Sociais,876.97,0,5/7/2020 19:05,9/3/2020 18:35
+660,485,Conectada Campanha Gourmet,Redes Sociais,292.43,0,10/27/2023 12:02,1/22/2024 23:02
+661,988,Direta Impacto Ecológica,Email Marketing,519.97,0,6/19/2023 17:28,9/15/2023 23:26
+662,502,Alvo Campanha Sustentável,Google Ads,739.67,0,2/13/2018 8:19,8/14/2018 0:15
+663,881,Viral Campanha Familiar,Influenciadores,295.34,0,6/8/2021 13:13,4/24/2022 3:18
+664,796,Viral Promoção Gourmet,Influenciadores,691.5,0,3/1/2018 0:16,11/17/2018 6:06
+665,144,Clássica Campanha Tecnológica,TV,306.63,0,5/16/2014 11:31,5/31/2014 11:45
+666,9,Direta Promoção Desportiva,Email Marketing,276.04,0,3/13/2015 20:16,10/2/2015 10:07
+667,415,Conectada Promoção Desportiva,Redes Sociais,643.66,0,11/19/2020 5:54,3/23/2021 23:04
+668,938,Conectada Campanha Retro,Redes Sociais,707.17,0,5/10/2019 1:05,12/4/2019 11:00
+669,565,Clássica Impacto Artística,TV,328.17,0,12/26/2021 6:53,6/7/2022 9:21
+670,229,Direta Campanha Inovação,Email Marketing,380.2,0,11/16/2021 4:32,4/21/2022 6:33
+671,148,Alvo Promoção Familiar,Google Ads,567.57,0,5/21/2015 22:32,8/4/2015 6:36
+672,133,Viral Campanha Urbana,Influenciadores,208.18,0,3/25/2014 20:42,11/19/2014 2:21
+673,189,Viral Promoção Tradicional,Influenciadores,496.32,0,3/17/2016 4:10,3/13/2017 10:35
+674,486,Viral Campanha De Luxo,Influenciadores,628.34,0,6/5/2014 6:44,10/6/2014 13:31
+675,403,Alvo Promoção Artística,Google Ads,950.08,0,9/30/2016 12:34,8/1/2017 13:17
+676,257,Direta Impacto Ecológica,Email Marketing,377.88,0,12/19/2020 0:09,3/25/2021 13:48
+677,535,Direta Promoção Cultural,Email Marketing,561.43,0,2/3/2021 23:46,6/15/2021 7:04
+678,558,Viral Promoção Familiar,Influenciadores,879.03,0,11/24/2024 6:29,3/14/2025 7:45
+679,654,Direta Campanha De Luxo,Email Marketing,947.9,0,4/5/2022 6:34,9/2/2022 5:07
+680,961,Conectada Impacto De Luxo,Redes Sociais,239.29,0,12/15/2023 15:29,2/23/2024 6:11
+681,94,Conectada Campanha Contemporânea,Redes Sociais,936.67,0,5/27/2017 2:19,10/22/2017 12:58
+682,216,Viral Promoção Gourmet,Influenciadores,778.63,0,5/5/2016 11:52,7/27/2016 18:36
+683,638,Conectada Campanha Vintage,Redes Sociais,911.63,0,5/26/2018 13:46,2/10/2019 9:13
+684,208,Viral Impacto Clássica,Influenciadores,513.84,0,3/4/2019 19:32,1/4/2020 1:38
+685,752,Viral Promoção Fitness,Influenciadores,733.09,0,1/6/2015 1:02,9/21/2015 4:53
+686,699,Clássica Campanha Fitness,TV,875.3,0,12/3/2020 21:21,8/8/2021 6:06
+687,252,Clássica Promoção Inovação,TV,297.66,0,10/16/2023 5:21,11/11/2023 16:03
+688,268,Clássica Impacto Digital,TV,692.18,0,9/8/2016 19:57,5/18/2017 6:40
+689,11,Direta Campanha Tradicional,Email Marketing,324.19,0,8/3/2023 13:49,11/10/2023 23:06
+690,86,Direta Promoção Sustentável,Email Marketing,973.85,0,2/13/2024 17:46,3/16/2024 11:33
+691,110,Conectada Impacto Sustentável,Redes Sociais,456.39,0,12/21/2016 5:38,10/1/2017 17:39
+692,882,Conectada Campanha Artística,Redes Sociais,848.71,0,10/13/2022 13:52,8/6/2023 17:08
+693,148,Conectada Impacto Sustentável,Redes Sociais,277.3,0,5/22/2014 18:56,8/4/2014 3:31
+694,910,Conectada Promoção Sustentável,Redes Sociais,274.33,0,9/13/2021 22:03,12/29/2021 8:20
+695,184,Clássica Impacto Tecnológica,TV,939.8,0,7/31/2019 16:26,7/12/2020 22:01
+696,969,Clássica Impacto De Luxo,TV,647.68,0,11/29/2020 21:51,11/7/2021 5:19
+697,347,Viral Impacto Retro,Influenciadores,222.27,0,9/30/2023 15:38,9/17/2024 22:08
+698,73,Clássica Impacto Tradicional,TV,662.02,0,7/20/2022 0:52,12/29/2022 12:18
+699,175,Direta Impacto Online,Email Marketing,257.11,0,8/12/2021 6:55,1/29/2022 6:34
+700,411,Direta Impacto Digital,Email Marketing,756.13,0,12/25/2016 23:44,7/29/2017 6:53
+701,813,Clássica Campanha Ecológica,TV,723.05,0,3/29/2018 3:55,6/24/2018 23:35
+702,226,Viral Promoção Sustentável,Influenciadores,562.88,0,9/5/2018 9:38,6/10/2019 3:53
+703,355,Alvo Campanha Urbana,Google Ads,692.96,0,8/5/2017 23:02,3/18/2018 18:16
+704,726,Conectada Campanha Gourmet,Redes Sociais,831.82,0,9/20/2024 6:18,3/22/2025 12:00
+705,259,Clássica Campanha Tradicional,TV,558.1,0,1/4/2018 22:42,7/11/2018 23:09
+706,709,Clássica Campanha Artística,TV,414.42,0,2/2/2015 7:23,11/2/2015 17:21
+707,624,Direta Promoção Clássica,Email Marketing,936.64,0,5/23/2022 7:22,8/7/2022 20:45
+708,413,Alvo Impacto Rural,Google Ads,969.38,0,2/17/2017 5:14,4/19/2017 2:25
+709,371,Viral Campanha Local,Influenciadores,513.45,0,2/10/2020 14:20,5/13/2020 19:47
+710,299,Alvo Promoção Gourmet,Google Ads,485.22,0,12/18/2015 0:23,3/17/2016 7:53
+711,412,Conectada Promoção Vintage,Redes Sociais,609.43,0,1/10/2024 21:48,2/15/2024 14:44
+712,348,Conectada Impacto Vintage,Redes Sociais,560.18,0,5/18/2018 2:56,6/16/2018 17:33
+713,724,Direta Impacto Gourmet,Email Marketing,912.19,0,7/21/2014 13:58,2/12/2015 16:08
+714,50,Direta Promoção Online,Email Marketing,525.23,0,6/10/2018 0:06,7/17/2018 16:52
+715,966,Clássica Campanha Retro,TV,972.67,0,2/12/2015 0:48,2/28/2015 3:32
+716,243,Conectada Promoção Global,Redes Sociais,287.13,0,5/3/2020 6:12,6/22/2020 2:04
+717,303,Clássica Impacto Inovação,TV,341.15,0,1/13/2015 21:43,2/10/2015 13:09
+718,714,Clássica Promoção Artística,TV,601,0,7/30/2018 5:47,9/3/2018 21:20
+719,922,Viral Campanha Global,Influenciadores,752.37,0,6/25/2015 1:19,2/15/2016 23:39
+720,986,Direta Promoção Gourmet,Email Marketing,270.1,0,12/2/2023 23:20,6/21/2024 8:34
+721,442,Direta Campanha Clássica,Email Marketing,202.59,0,10/27/2024 21:43,9/8/2025 13:26
+722,490,Direta Promoção Nacional,Email Marketing,524.52,0,10/23/2023 23:57,3/5/2024 18:27
+723,539,Alvo Campanha Tecnológica,Google Ads,658.42,0,6/19/2019 21:52,3/14/2020 3:56
+724,689,Direta Impacto Retro,Email Marketing,393.88,0,2/21/2021 3:25,9/1/2021 17:28
+725,32,Viral Impacto Nacional,Influenciadores,937.24,0,4/6/2017 16:22,6/6/2017 0:32
+726,707,Conectada Campanha Digital,Redes Sociais,457,0,3/21/2014 2:31,2/4/2015 23:38
+727,76,Conectada Promoção Familiar,Redes Sociais,856.47,0,8/3/2022 22:01,1/8/2023 6:16
+728,472,Viral Promoção Sustentável,Influenciadores,801.69,0,11/7/2020 9:38,2/18/2021 20:22
+729,388,Direta Campanha Tecnológica,Email Marketing,835.42,0,9/10/2024 0:42,11/26/2024 23:16
+730,66,Direta Campanha Desportiva,Email Marketing,510.3,0,9/10/2016 22:52,5/18/2017 16:11
+731,207,Clássica Campanha Cultural,TV,297.94,0,2/17/2021 12:04,3/19/2021 9:08
+732,511,Conectada Impacto Retro,Redes Sociais,917.09,0,11/21/2020 3:59,2/5/2021 17:55
+733,287,Clássica Promoção Sustentável,TV,690.84,0,7/26/2016 4:41,4/24/2017 23:08
+734,28,Clássica Impacto Artística,TV,303.23,0,1/22/2018 22:30,1/8/2019 22:25
+735,667,Conectada Campanha Inovação,Redes Sociais,740.42,0,6/27/2020 12:33,1/23/2021 5:16
+736,722,Conectada Promoção Urbana,Redes Sociais,463.72,0,1/28/2014 9:06,1/26/2015 16:56
+737,684,Viral Promoção Inovação,Influenciadores,534.96,0,5/20/2024 2:25,2/12/2025 16:19
+738,473,Clássica Promoção Ecológica,TV,658.5,0,12/14/2019 4:04,3/13/2020 15:45
+739,607,Alvo Promoção Online,Google Ads,583.05,0,5/23/2015 10:50,11/23/2015 13:52
+740,883,Alvo Campanha Inovação,Google Ads,670.27,0,1/24/2016 4:36,7/28/2016 18:07
+741,268,Conectada Promoção Urbana,Redes Sociais,873.45,0,5/14/2022 15:03,4/27/2023 14:32
+742,213,Clássica Campanha Nacional,TV,400.14,0,11/29/2024 18:14,11/20/2025 11:35
+743,981,Conectada Campanha Fitness,Redes Sociais,431.1,0,4/15/2024 18:29,2/8/2025 7:38
+744,984,Viral Promoção Clássica,Influenciadores,362.2,0,12/24/2020 5:07,9/2/2021 1:06
+745,259,Alvo Impacto Gourmet,Google Ads,562.91,0,3/25/2019 11:54,7/4/2019 19:15
+746,232,Viral Impacto Tradicional,Influenciadores,743.45,0,1/12/2020 20:59,11/21/2020 12:33
+747,876,Viral Promoção Rural,Influenciadores,550.58,0,2/24/2015 1:28,8/13/2015 8:49
+748,540,Viral Promoção Tradicional,Influenciadores,703.79,0,12/17/2015 0:26,11/23/2016 9:24
+749,55,Viral Impacto Online,Influenciadores,402.91,0,3/13/2024 16:19,1/26/2025 6:40
+750,890,Alvo Promoção Tecnológica,Google Ads,399,0,8/21/2014 10:05,2/17/2015 18:56
+751,839,Conectada Campanha Vintage,Redes Sociais,313.16,0,5/1/2023 20:31,10/21/2023 7:35
+752,98,Alvo Campanha Contemporânea,Google Ads,264.24,0,12/19/2017 7:07,5/7/2018 1:57
+753,113,Alvo Promoção Artística,Google Ads,976.26,0,8/14/2022 19:30,12/25/2022 16:00
+754,559,Alvo Campanha Tecnológica,Google Ads,964.32,0,12/17/2018 21:50,3/10/2019 18:59
+755,39,Conectada Impacto De Luxo,Redes Sociais,566.47,0,2/13/2023 5:28,12/14/2023 9:16
+756,15,Direta Promoção Gourmet,Email Marketing,713.6,0,1/29/2017 4:14,1/16/2018 20:49
+757,223,Conectada Promoção Fitness,Redes Sociais,752.15,0,7/27/2024 19:55,4/28/2025 6:49
+758,210,Conectada Campanha Urbana,Redes Sociais,865.03,0,8/15/2020 6:24,6/11/2021 15:46
+759,922,Alvo Promoção Urbana,Google Ads,304.11,0,11/26/2018 14:46,8/2/2019 9:35
+760,874,Alvo Campanha Desportiva,Google Ads,203.17,0,3/7/2015 7:48,1/22/2016 13:06
+761,967,Direta Promoção Local,Email Marketing,715.06,0,3/6/2017 17:25,5/12/2017 15:31
+762,624,Alvo Promoção Online,Google Ads,417.65,0,1/13/2022 20:39,2/20/2022 16:01
+763,822,Direta Impacto Desportiva,Email Marketing,464.6,0,6/8/2021 17:41,10/3/2021 1:52
+764,838,Viral Campanha Cultural,Influenciadores,201.28,0,4/22/2014 16:39,7/15/2014 20:27
+765,901,Alvo Impacto Tradicional,Google Ads,542.43,0,2/22/2018 19:51,8/20/2018 12:38
+766,69,Conectada Campanha Online,Redes Sociais,609.12,0,7/2/2021 0:35,8/13/2021 6:46
+767,837,Alvo Promoção Vintage,Google Ads,964.63,0,9/28/2023 9:34,11/15/2023 23:14
+768,921,Alvo Campanha Ecológica,Google Ads,483,0,4/30/2019 3:17,12/8/2019 23:29
+769,881,Alvo Promoção Tecnológica,Google Ads,876.96,0,11/19/2024 21:31,10/6/2025 12:16
+770,93,Direta Impacto Online,Email Marketing,572.49,0,3/18/2020 5:55,2/4/2021 17:52
+771,862,Direta Promoção Gourmet,Email Marketing,799.06,0,7/25/2015 16:25,12/21/2015 11:32
+772,451,Viral Impacto De Luxo,Influenciadores,922.13,0,8/19/2014 14:44,10/19/2014 11:04
+773,238,Conectada Impacto Cultural,Redes Sociais,910.62,0,5/30/2015 14:10,11/27/2015 3:19
+774,467,Clássica Campanha Tecnológica,TV,717.14,0,8/13/2014 17:58,4/19/2015 17:48
+775,428,Viral Campanha Local,Influenciadores,887.24,0,6/20/2024 20:13,12/11/2024 22:13
+776,429,Conectada Promoção Nacional,Redes Sociais,507.94,0,11/25/2016 10:22,8/11/2017 15:53
+777,140,Conectada Impacto Contemporânea,Redes Sociais,498.69,0,6/29/2023 21:50,9/6/2023 11:28
+778,28,Clássica Campanha Tradicional,TV,428.34,0,8/7/2014 13:35,4/29/2015 21:42
+779,808,Direta Campanha Tradicional,Email Marketing,702.2,0,12/15/2015 7:31,10/9/2016 20:21
+780,335,Alvo Campanha Online,Google Ads,569.07,0,2/7/2024 19:32,9/7/2024 22:06
+781,814,Direta Promoção Inovação,Email Marketing,418.73,0,2/26/2021 11:46,3/31/2021 8:43
+782,118,Direta Campanha Vintage,Email Marketing,337.14,0,1/5/2024 8:47,9/28/2024 1:03
+783,599,Conectada Campanha Tecnológica,Redes Sociais,575.96,0,2/1/2016 15:26,11/27/2016 23:09
+784,572,Clássica Impacto Nacional,TV,209.68,0,1/23/2017 7:47,4/19/2017 10:06
+785,19,Direta Promoção Inovação,Email Marketing,278.55,0,8/18/2019 14:42,12/20/2019 1:50
+786,883,Direta Promoção Tecnológica,Email Marketing,650.34,0,3/24/2014 4:47,6/25/2014 17:13
+787,85,Clássica Promoção Cultural,TV,627.27,0,6/10/2014 14:21,3/30/2015 6:55
+788,174,Conectada Impacto Digital,Redes Sociais,434.66,0,8/1/2019 6:41,11/4/2019 5:06
+789,659,Alvo Impacto De Luxo,Google Ads,662.2,0,9/8/2016 5:23,3/27/2017 20:35
+790,810,Viral Impacto Contemporânea,Influenciadores,281.1,0,1/22/2019 12:08,10/20/2019 19:08
+791,205,Conectada Campanha Inovação,Redes Sociais,839.33,0,7/13/2020 13:49,12/30/2020 6:53
+792,475,Viral Campanha Local,Influenciadores,618.74,0,12/2/2022 2:32,6/22/2023 14:34
+793,513,Conectada Impacto De Luxo,Redes Sociais,743.73,0,10/21/2017 4:48,10/7/2018 6:21
+794,419,Viral Impacto De Luxo,Influenciadores,808.76,0,11/18/2021 22:57,2/25/2022 13:49
+795,858,Clássica Campanha Familiar,TV,523.3,0,9/2/2017 23:12,11/14/2017 0:01
+796,6,Alvo Campanha Vintage,Google Ads,553.36,0,12/27/2015 18:09,3/20/2016 1:40
+797,21,Alvo Impacto Digital,Google Ads,981.42,0,11/1/2019 20:02,11/30/2019 6:16
+798,184,Alvo Promoção Tecnológica,Google Ads,306.96,0,4/7/2015 7:58,3/24/2016 6:15
+799,906,Direta Promoção Retro,Email Marketing,696.74,0,12/10/2019 7:47,3/14/2020 22:32
+800,409,Viral Promoção De Luxo,Influenciadores,932.8,0,3/13/2018 2:00,10/1/2018 4:00
+801,356,Clássica Campanha Artística,TV,201.35,0,2/7/2018 0:57,11/30/2018 20:01
+802,348,Viral Impacto Desportiva,Influenciadores,508.72,0,1/19/2021 16:21,9/13/2021 9:18
+803,230,Viral Impacto Rural,Influenciadores,597.6,0,3/26/2020 7:30,1/15/2021 14:26
+804,812,Viral Campanha Familiar,Influenciadores,779.61,0,5/6/2023 11:38,8/25/2023 21:17
+805,769,Clássica Campanha Clássica,TV,893.92,0,1/15/2015 20:29,12/1/2015 20:44
+806,889,Viral Impacto Fitness,Influenciadores,843.49,0,4/16/2016 1:09,4/2/2017 18:59
+807,702,Direta Campanha Ecológica,Email Marketing,464.12,0,12/13/2017 12:06,4/2/2018 18:42
+808,338,Conectada Promoção Fitness,Redes Sociais,459.25,0,6/15/2014 21:00,8/2/2014 17:56
+809,385,Alvo Impacto Tradicional,Google Ads,754.65,0,9/25/2021 13:49,4/24/2022 4:42
+810,272,Conectada Promoção Nacional,Redes Sociais,422.68,0,6/24/2019 3:12,5/12/2020 12:51
+811,797,Conectada Impacto Vintage,Redes Sociais,511.81,0,11/9/2021 22:50,5/30/2022 7:20
+812,518,Viral Impacto Gourmet,Influenciadores,935.44,0,8/16/2019 2:52,1/21/2020 7:34
+813,424,Viral Impacto Contemporânea,Influenciadores,223,0,3/25/2022 0:56,10/13/2022 0:08
+814,162,Viral Impacto Retro,Influenciadores,858.61,0,4/10/2023 18:36,8/14/2023 8:35
+815,770,Viral Campanha Tradicional,Influenciadores,939.54,0,2/23/2023 8:50,1/24/2024 2:09
+816,743,Clássica Campanha Contemporânea,TV,297.23,0,4/5/2024 18:22,7/18/2024 6:22
+817,164,Conectada Campanha Urbana,Redes Sociais,525.43,0,6/23/2016 3:58,6/7/2017 0:44
+818,985,Alvo Campanha De Luxo,Google Ads,770.19,0,7/19/2018 19:45,9/5/2018 22:40
+819,751,Alvo Impacto Fitness,Google Ads,668.42,0,10/7/2021 19:28,11/23/2021 10:29
+820,317,Viral Promoção Urbana,Influenciadores,332.62,0,9/23/2018 1:01,2/12/2019 16:39
+821,809,Conectada Campanha Vintage,Redes Sociais,761.16,0,1/19/2023 3:04,7/6/2023 5:16
+822,754,Direta Campanha Urbana,Email Marketing,450.61,0,11/4/2022 12:56,3/23/2023 22:50
+823,399,Clássica Campanha Artística,TV,455.88,0,3/26/2023 12:52,3/18/2024 12:07
+824,641,Viral Promoção Fitness,Influenciadores,859.03,0,11/13/2017 15:42,9/13/2018 8:59
+825,711,Direta Campanha Global,Email Marketing,506.05,0,11/30/2015 9:14,10/10/2016 13:06
+826,969,Viral Impacto De Luxo,Influenciadores,863.35,0,1/1/2015 3:55,9/8/2015 1:57
+827,156,Direta Campanha Sustentável,Email Marketing,686.31,0,3/4/2016 23:57,1/21/2017 6:33
+828,429,Viral Promoção Nacional,Influenciadores,686,0,5/10/2023 6:19,2/23/2024 22:06
+829,771,Alvo Campanha Retro,Google Ads,687.43,0,3/29/2018 0:38,7/14/2018 6:15
+830,412,Direta Campanha Inovação,Email Marketing,355.34,0,6/11/2024 1:58,2/17/2025 14:20
+831,750,Alvo Campanha Retro,Google Ads,966.57,0,1/21/2018 13:17,12/28/2018 22:01
+832,103,Conectada Promoção Retro,Redes Sociais,810.26,0,5/10/2021 22:12,5/26/2021 22:35
+833,139,Alvo Promoção Global,Google Ads,950.13,0,10/29/2017 7:37,4/15/2018 17:31
+834,44,Conectada Impacto Fitness,Redes Sociais,248.8,0,8/4/2017 0:05,7/27/2018 1:17
+835,822,Clássica Promoção Clássica,TV,279.23,0,8/1/2024 17:36,1/13/2025 17:47
+836,263,Alvo Promoção Artística,Google Ads,908.58,0,7/31/2015 9:22,11/24/2015 22:29
+837,257,Viral Campanha Digital,Influenciadores,801.21,0,6/29/2022 10:46,10/29/2022 22:13
+838,279,Conectada Campanha Clássica,Redes Sociais,264.23,0,4/20/2014 1:08,9/27/2014 20:07
+839,316,Alvo Promoção Local,Google Ads,841.67,0,1/21/2021 7:40,10/9/2021 15:25
+840,859,Alvo Promoção Artística,Google Ads,670.5,0,1/8/2014 5:49,8/11/2014 11:45
+841,130,Conectada Campanha Urbana,Redes Sociais,265.92,0,10/9/2024 8:23,1/19/2025 9:12
+842,570,Direta Impacto Familiar,Email Marketing,904.92,0,5/7/2019 20:09,7/23/2019 4:28
+843,526,Alvo Impacto Desportiva,Google Ads,562.35,0,1/7/2016 2:08,5/2/2016 21:24
+844,626,Direta Promoção Rural,Email Marketing,287.97,0,6/20/2023 0:05,4/24/2024 5:13
+845,118,Alvo Campanha Artística,Google Ads,362.5,0,1/19/2020 5:42,12/13/2020 3:15
+846,200,Viral Promoção Inovação,Influenciadores,793.29,0,2/1/2024 13:01,2/16/2024 22:48
+847,478,Clássica Promoção Retro,TV,594.9,0,9/18/2015 10:43,3/9/2016 12:46
+848,259,Conectada Campanha Inovação,Redes Sociais,513.54,0,4/1/2021 0:37,2/15/2022 7:30
+849,274,Direta Campanha Desportiva,Email Marketing,212.82,0,3/23/2016 12:17,1/22/2017 15:49
+850,249,Conectada Campanha Cultural,Redes Sociais,802.64,0,12/24/2023 4:14,11/25/2024 0:05
+851,997,Alvo Promoção Ecológica,Google Ads,229.67,0,2/26/2016 11:19,7/27/2016 13:57
+852,935,Conectada Promoção Fitness,Redes Sociais,448.87,0,10/21/2016 17:39,7/30/2017 13:03
+853,906,Alvo Impacto Fitness,Google Ads,877.55,0,12/25/2014 8:41,1/21/2015 0:07
+854,574,Clássica Promoção Sustentável,TV,494.57,0,8/29/2019 6:23,3/17/2020 5:16
+855,596,Alvo Impacto Artística,Google Ads,240.99,0,10/28/2023 12:30,7/1/2024 15:27
+856,645,Clássica Promoção Gourmet,TV,700.84,0,4/4/2021 20:23,5/26/2021 12:42
+857,956,Direta Promoção Online,Email Marketing,815.96,0,10/3/2020 9:07,7/26/2021 4:50
+858,418,Viral Impacto Contemporânea,Influenciadores,650.89,0,6/30/2019 4:43,6/6/2020 19:17
+859,348,Conectada Campanha Inovação,Redes Sociais,646.23,0,9/26/2015 21:55,6/22/2016 21:37
+860,804,Clássica Impacto Urbana,TV,740.83,0,10/23/2018 1:56,12/13/2018 16:37
+861,681,Direta Impacto Clássica,Email Marketing,269.89,0,2/7/2014 14:31,1/24/2015 19:39
+862,826,Alvo Promoção Retro,Google Ads,418.1,0,11/28/2015 1:44,11/13/2016 16:19
+863,976,Direta Impacto Clássica,Email Marketing,435.74,0,5/16/2018 15:08,2/26/2019 8:34
+864,571,Clássica Promoção Inovação,TV,978.92,0,11/21/2015 5:09,7/20/2016 11:39
+865,167,Viral Campanha Vintage,Influenciadores,588.45,0,11/27/2024 20:23,8/20/2025 5:38
+866,289,Direta Promoção Urbana,Email Marketing,263.78,0,10/7/2023 16:51,5/12/2024 18:32
+867,914,Viral Impacto Inovação,Influenciadores,701.33,0,6/29/2023 12:34,9/1/2023 10:13
+868,298,Clássica Campanha Gourmet,TV,273.65,0,4/18/2020 18:19,9/24/2020 8:24
+869,896,Clássica Promoção Vintage,TV,480.7,0,5/16/2016 19:52,9/20/2016 7:29
+870,101,Direta Campanha Retro,Email Marketing,517.04,0,5/20/2024 7:53,7/16/2024 17:43
+871,253,Viral Promoção Artística,Influenciadores,948.17,0,9/28/2023 20:06,12/25/2023 2:37
+872,817,Clássica Campanha Vintage,TV,708.67,0,10/7/2018 22:36,11/15/2018 19:23
+873,205,Clássica Campanha Gourmet,TV,292.99,0,5/2/2024 13:15,7/13/2024 7:06
+874,671,Clássica Campanha Tradicional,TV,755.29,0,1/30/2017 13:15,4/11/2017 3:28
+875,2,Clássica Campanha Familiar,TV,727.03,5752,8/19/2018 23:38,11/23/2018 16:05
+876,11,Alvo Impacto Contemporânea,Google Ads,335.45,0,10/3/2020 3:46,4/29/2021 9:34
+877,769,Direta Promoção Sustentável,Email Marketing,719.22,0,7/9/2024 23:50,4/19/2025 14:53
+878,357,Alvo Campanha Digital,Google Ads,508.09,0,1/20/2014 3:43,3/15/2014 1:48
+879,556,Viral Impacto Global,Influenciadores,876.47,0,9/1/2020 11:53,2/6/2021 17:36
+880,109,Direta Promoção Local,Email Marketing,963.66,0,8/25/2016 10:55,11/20/2016 16:02
+881,544,Direta Impacto Contemporânea,Email Marketing,744.84,0,10/26/2019 5:18,9/22/2020 1:55
+882,341,Viral Impacto Nacional,Influenciadores,895.93,0,9/25/2014 11:05,2/9/2015 18:42
+883,647,Clássica Promoção Online,TV,602.01,0,10/28/2020 5:42,2/20/2021 4:32
+884,851,Conectada Campanha Sustentável,Redes Sociais,838.4,0,6/3/2023 1:11,1/5/2024 13:11
+885,981,Viral Promoção Local,Influenciadores,388.53,0,1/10/2020 7:17,5/1/2020 23:49
+886,613,Direta Promoção Local,Email Marketing,942.95,0,11/9/2016 18:01,4/27/2017 8:04
+887,195,Clássica Campanha Desportiva,TV,324.42,0,12/6/2024 6:24,11/26/2025 19:26
+888,993,Direta Promoção Contemporânea,Email Marketing,870.27,0,6/18/2014 22:11,5/9/2015 21:41
+889,216,Alvo Impacto Contemporânea,Google Ads,421.65,0,11/25/2014 12:50,12/18/2014 19:10
+890,29,Direta Promoção Digital,Email Marketing,631.44,0,6/20/2024 18:15,11/7/2024 3:14
+891,852,Conectada Impacto Online,Redes Sociais,237.26,0,9/27/2019 6:11,3/21/2020 2:57
+892,262,Conectada Promoção Sustentável,Redes Sociais,382.35,0,1/11/2023 8:06,8/20/2023 10:42
+893,196,Clássica Promoção Nacional,TV,314.16,0,9/11/2014 16:20,2/19/2015 23:23
+894,860,Clássica Campanha Tecnológica,TV,792.86,0,9/20/2020 5:59,11/29/2020 18:24
+895,811,Conectada Impacto Clássica,Redes Sociais,244.3,0,9/17/2024 23:24,12/5/2024 10:22
+896,875,Clássica Impacto Tecnológica,TV,219.18,0,9/29/2015 2:24,8/5/2016 4:36
+897,613,Clássica Campanha Urbana,TV,634.5,0,1/21/2023 16:31,6/11/2023 11:10
+898,667,Clássica Promoção Fitness,TV,936.16,0,1/5/2015 4:47,1/1/2016 17:31
+899,810,Clássica Promoção Ecológica,TV,857.29,0,1/20/2021 15:47,12/14/2021 18:29
+900,771,Direta Impacto Contemporânea,Email Marketing,485.55,0,9/15/2019 13:06,2/3/2020 16:55
+901,929,Conectada Impacto Sustentável,Redes Sociais,202.29,0,5/7/2016 8:30,8/9/2016 5:22
+902,869,Clássica Campanha Online,TV,495.94,0,3/12/2024 7:01,9/20/2024 12:13
+903,951,Clássica Campanha Contemporânea,TV,864.81,0,6/5/2018 11:05,2/14/2019 0:58
+904,199,Alvo Promoção Online,Google Ads,703.37,0,2/8/2014 21:57,4/20/2014 0:46
+905,509,Viral Impacto Global,Influenciadores,624.8,0,8/27/2017 23:54,8/17/2018 23:01
+906,746,Alvo Promoção Vintage,Google Ads,251.03,0,12/31/2024 13:56,7/3/2025 15:02
+907,802,Alvo Campanha Inovação,Google Ads,743.46,0,8/27/2021 12:50,5/20/2022 8:18
+908,183,Clássica Impacto Ecológica,TV,420.97,0,1/7/2016 3:55,5/17/2016 20:49
+909,567,Direta Impacto Tecnológica,Email Marketing,938.9,0,7/13/2021 3:48,11/16/2021 6:40
+910,331,Direta Campanha Fitness,Email Marketing,683.21,0,8/2/2022 2:39,1/15/2023 20:20
+911,250,Direta Impacto Rural,Email Marketing,752.13,0,5/10/2021 8:59,2/16/2022 7:58
+912,702,Direta Campanha Cultural,Email Marketing,328.3,0,3/22/2022 0:47,9/5/2022 12:11
+913,437,Conectada Campanha Clássica,Redes Sociais,261.19,0,3/30/2018 14:32,4/19/2018 22:39
+914,75,Alvo Promoção Global,Google Ads,542.65,0,7/2/2020 22:23,1/27/2021 12:26
+915,287,Conectada Impacto Vintage,Redes Sociais,827.26,0,2/9/2014 7:05,3/12/2014 8:13
+916,201,Alvo Campanha Local,Google Ads,404.86,0,1/2/2024 2:18,12/11/2024 23:51
+917,621,Conectada Promoção Digital,Redes Sociais,371.26,0,4/4/2022 7:32,3/3/2023 16:05
+918,697,Conectada Promoção Vintage,Redes Sociais,724.16,0,11/27/2014 0:45,1/10/2015 4:26
+919,1000,Viral Promoção Tradicional,Influenciadores,698.53,0,5/12/2018 23:32,10/25/2018 21:26
+920,161,Conectada Impacto Vintage,Redes Sociais,717.27,0,3/15/2021 22:04,3/5/2022 8:01
+921,14,Clássica Campanha Global,TV,919,0,10/12/2017 20:21,2/19/2018 7:49
+922,637,Clássica Impacto Vintage,TV,216.45,0,11/7/2015 18:58,9/21/2016 20:01
+923,385,Viral Campanha De Luxo,Influenciadores,363.18,0,8/24/2024 11:32,11/26/2024 7:48
+924,317,Direta Impacto Familiar,Email Marketing,936.91,0,7/4/2015 6:07,2/17/2016 17:12
+925,295,Viral Promoção Rural,Influenciadores,584.63,0,4/24/2022 11:40,3/17/2023 12:43
+926,881,Conectada Impacto De Luxo,Redes Sociais,323.74,0,2/18/2018 11:12,10/1/2018 5:59
+927,777,Clássica Impacto Artística,TV,367.65,0,3/14/2016 0:56,8/28/2016 12:38
+928,7,Viral Promoção Tecnológica,Influenciadores,676.2,0,5/25/2022 20:04,1/9/2023 3:20
+929,802,Clássica Promoção Retro,TV,620.75,0,8/29/2017 10:15,2/23/2018 9:40
+930,762,Conectada Campanha Rural,Redes Sociais,897.88,0,6/6/2014 10:02,9/22/2014 1:49
+931,528,Conectada Impacto Gourmet,Redes Sociais,412.92,0,10/28/2020 0:03,7/2/2021 19:20
+932,190,Clássica Campanha Fitness,TV,563.77,0,9/21/2021 6:57,8/24/2022 12:48
+933,63,Alvo Impacto Vintage,Google Ads,882.53,0,10/17/2014 22:46,6/7/2015 4:43
+934,695,Conectada Impacto Sustentável,Redes Sociais,268,0,2/17/2024 19:54,6/6/2024 20:43
+935,78,Conectada Impacto Retro,Redes Sociais,333.59,0,11/15/2022 7:27,1/18/2023 3:28
+936,886,Conectada Promoção Fitness,Redes Sociais,703.52,0,9/30/2015 19:52,3/27/2016 3:09
+937,902,Alvo Promoção Inovação,Google Ads,401.15,0,6/27/2023 4:41,9/3/2023 12:18
+938,356,Clássica Campanha Cultural,TV,939.43,0,10/7/2022 21:18,3/7/2023 21:35
+939,495,Alvo Promoção Vintage,Google Ads,233.67,0,10/19/2017 10:27,10/17/2018 2:06
+940,176,Conectada Impacto Contemporânea,Redes Sociais,390.05,0,5/14/2024 15:57,7/9/2024 5:48
+941,8,Alvo Impacto Local,Google Ads,925.3,0,7/18/2018 14:26,1/4/2019 8:56
+942,509,Viral Promoção De Luxo,Influenciadores,988.99,0,8/28/2018 2:28,5/27/2019 23:29
+943,972,Clássica Impacto Tradicional,TV,817.85,0,2/25/2022 10:45,11/4/2022 20:20
+944,658,Direta Promoção Nacional,Email Marketing,546.01,0,11/21/2021 1:02,12/11/2021 6:52
+945,442,Conectada Promoção Local,Redes Sociais,869.97,0,2/3/2023 4:57,10/17/2023 23:11
+946,288,Clássica Promoção Ecológica,TV,937.31,0,6/2/2019 8:11,10/9/2019 15:57
+947,287,Alvo Impacto Retro,Google Ads,664.43,0,4/15/2019 10:18,5/15/2019 4:51
+948,151,Direta Impacto Online,Email Marketing,878.37,0,4/14/2021 1:07,5/28/2021 12:20
+949,297,Conectada Impacto Local,Redes Sociais,349.52,0,5/28/2015 23:56,5/21/2016 6:59
+950,871,Clássica Impacto Fitness,TV,838.27,0,7/30/2023 9:18,10/26/2023 13:43
+951,750,Clássica Campanha Retro,TV,220.03,0,7/4/2018 18:20,4/24/2019 17:46
+952,447,Conectada Promoção Global,Redes Sociais,501.4,0,8/14/2016 7:21,4/10/2017 10:51
+953,274,Direta Campanha Rural,Email Marketing,737.64,0,8/27/2020 12:23,8/22/2021 3:46
+954,194,Direta Campanha Digital,Email Marketing,575.57,0,4/8/2020 6:45,11/23/2020 10:01
+955,245,Viral Promoção Sustentável,Influenciadores,957.84,0,1/19/2015 1:46,5/22/2015 17:25
+956,424,Alvo Impacto Contemporânea,Google Ads,289.38,0,6/7/2018 4:20,5/12/2019 22:36
+957,117,Alvo Promoção Desportiva,Google Ads,354.39,0,9/28/2021 1:28,8/7/2022 6:20
+958,708,Viral Campanha Online,Influenciadores,802.64,0,11/20/2016 20:14,12/18/2016 8:00
+959,192,Viral Impacto Urbana,Influenciadores,575.81,0,12/13/2017 18:28,10/12/2018 4:53
+960,209,Alvo Campanha Desportiva,Google Ads,521.97,0,5/16/2023 14:13,8/13/2023 18:18
+961,70,Alvo Campanha Rural,Google Ads,706.76,0,12/29/2021 3:16,7/20/2022 5:05
+962,271,Alvo Promoção Inovação,Google Ads,515.49,0,12/26/2022 14:35,4/16/2023 7:32
+963,737,Conectada Campanha De Luxo,Redes Sociais,383.43,0,4/28/2020 16:08,9/5/2020 21:16
+964,187,Direta Campanha Desportiva,Email Marketing,341.85,0,10/6/2023 5:01,6/27/2024 0:27
+965,787,Alvo Impacto Ecológica,Google Ads,733.62,0,3/8/2022 17:55,6/18/2022 15:27
+966,935,Viral Campanha Contemporânea,Influenciadores,478.19,0,1/25/2021 8:30,8/21/2021 18:56
+967,647,Alvo Campanha Tradicional,Google Ads,407.7,0,5/8/2021 19:48,4/20/2022 14:12
+968,825,Viral Campanha Rural,Influenciadores,610.54,0,3/25/2022 6:44,3/3/2023 17:23
+969,994,Clássica Promoção Nacional,TV,610.48,0,10/20/2016 20:32,6/8/2017 12:43
+970,93,Clássica Impacto Desportiva,TV,700.5,0,12/23/2015 18:33,5/10/2016 23:41
+971,113,Direta Impacto De Luxo,Email Marketing,720.59,0,10/27/2022 4:19,9/25/2023 18:21
+972,715,Direta Impacto Desportiva,Email Marketing,730.23,0,6/9/2019 5:31,9/7/2019 21:51
+973,126,Alvo Promoção De Luxo,Google Ads,507.3,0,9/24/2017 16:22,2/18/2018 17:32
+974,23,Alvo Impacto Cultural,Google Ads,610.67,0,7/19/2018 19:54,2/26/2019 16:41
+975,523,Alvo Impacto Global,Google Ads,292.67,0,8/3/2015 16:08,6/28/2016 14:40
+976,370,Clássica Promoção Local,TV,576.72,0,7/11/2015 10:18,7/6/2016 19:31
+977,274,Alvo Campanha Vintage,Google Ads,310.64,0,1/23/2022 19:11,7/10/2022 9:34
+978,920,Conectada Promoção Tecnológica,Redes Sociais,607.09,0,10/28/2017 16:16,7/25/2018 16:38
+979,267,Alvo Promoção Gourmet,Google Ads,849.24,0,3/3/2019 5:21,8/24/2019 9:47
+980,773,Direta Impacto Tradicional,Email Marketing,928.74,0,9/24/2014 13:07,10/16/2014 9:07
+981,569,Clássica Campanha Ecológica,TV,514.43,0,5/15/2022 12:52,10/25/2022 2:01
+982,674,Conectada Promoção Ecológica,Redes Sociais,831.6,0,2/4/2021 18:42,11/20/2021 21:05
+983,127,Alvo Promoção Gourmet,Google Ads,263.03,0,1/25/2024 13:01,12/3/2024 1:48
+984,824,Clássica Promoção Desportiva,TV,666.57,0,9/20/2018 15:09,11/16/2018 19:22
+985,330,Clássica Campanha De Luxo,TV,804.08,0,10/14/2015 0:08,4/2/2016 23:47
+986,547,Alvo Impacto Fitness,Google Ads,317.39,0,12/13/2017 13:39,2/9/2018 4:52
+987,519,Viral Promoção Artística,Influenciadores,344.9,0,5/19/2017 6:36,10/16/2017 3:48
+988,516,Viral Impacto Desportiva,Influenciadores,665.97,0,10/24/2024 9:26,11/19/2024 20:35
+989,82,Direta Campanha Fitness,Email Marketing,327.42,0,3/19/2016 23:23,6/12/2016 12:20
+990,380,Viral Campanha Retro,Influenciadores,773.59,0,2/29/2016 16:25,7/31/2016 0:58
+991,540,Conectada Campanha Tradicional,Redes Sociais,841.04,0,2/14/2019 16:51,8/16/2019 23:52
+992,662,Alvo Campanha Retro,Google Ads,623.1,0,10/9/2022 15:55,2/21/2023 7:51
+993,573,Direta Impacto Clássica,Email Marketing,822.02,0,12/1/2022 0:39,2/8/2023 5:15
+994,21,Alvo Promoção Clássica,Google Ads,296.61,0,6/7/2019 5:13,12/27/2019 7:25
+995,169,Viral Promoção Global,Influenciadores,326.33,0,8/25/2018 1:04,2/23/2019 15:43
+996,609,Viral Campanha Urbana,Influenciadores,671.11,0,6/24/2023 16:47,8/16/2023 11:29
+997,179,Alvo Campanha Tecnológica,Google Ads,273.82,0,5/21/2017 12:38,7/22/2017 1:22
+998,411,Direta Impacto De Luxo,Email Marketing,946.96,0,10/15/2022 14:29,9/4/2023 15:41
+999,574,Viral Impacto Artística,Influenciadores,462.81,0,5/15/2017 11:26,6/24/2017 20:22
+1000,839,Conectada Promoção Local,Redes Sociais,243.03,0,11/1/2017 9:21,2/18/2018 21:48
+1001,793,Direta Campanha Clássica,Email Marketing,715.15,0,11/24/2024 8:37,3/20/2025 16:20
+1002,765,Clássica Campanha Inovação,TV,248.59,0,12/25/2018 1:35,3/30/2019 7:57
+1003,361,Viral Campanha Retro,Influenciadores,373.11,0,8/30/2022 18:44,12/4/2022 17:44
+1004,29,Conectada Promoção Cultural,Redes Sociais,518.3,0,12/11/2022 2:20,5/26/2023 5:27
+1005,9,Conectada Campanha Contemporânea,Redes Sociais,633.41,0,7/10/2021 4:17,10/4/2021 18:58
+1006,519,Clássica Impacto Artística,TV,449.77,0,7/30/2020 6:26,5/30/2021 23:08
+1007,92,Viral Campanha Familiar,Influenciadores,600.79,0,2/2/2024 9:52,11/7/2024 22:01
+1008,332,Conectada Campanha Contemporânea,Redes Sociais,271.24,0,7/30/2024 1:08,11/10/2024 3:07
+1009,885,Alvo Impacto Tecnológica,Google Ads,806.14,0,3/6/2020 21:15,11/15/2020 21:13
+1010,433,Direta Campanha Artística,Email Marketing,704.68,0,12/29/2024 22:12,10/6/2025 15:45
+1011,478,Viral Impacto Urbana,Influenciadores,360.38,0,10/25/2024 15:58,5/10/2025 12:32
+1012,186,Alvo Impacto Clássica,Google Ads,405.65,0,6/14/2017 19:06,7/13/2017 6:52
+1013,571,Alvo Campanha Local,Google Ads,698.91,0,10/13/2018 20:33,1/29/2019 10:57
+1014,107,Clássica Promoção Nacional,TV,616.76,0,3/29/2023 2:03,2/7/2024 19:35
+1015,722,Clássica Promoção Digital,TV,370.75,0,9/25/2019 15:55,6/17/2020 4:27
+1016,330,Alvo Promoção Cultural,Google Ads,450.84,0,9/13/2021 19:10,10/11/2021 5:18
+1017,576,Conectada Promoção Sustentável,Redes Sociais,615.04,0,11/21/2018 2:54,9/13/2019 15:12
+1018,383,Alvo Promoção Cultural,Google Ads,361.02,0,2/10/2014 15:27,10/9/2014 18:27
+1019,332,Alvo Campanha Ecológica,Google Ads,748.95,0,4/4/2017 15:30,9/27/2017 23:27
+1020,498,Conectada Campanha Ecológica,Redes Sociais,405.08,0,8/26/2023 11:29,1/20/2024 6:06
+1021,740,Alvo Impacto Familiar,Google Ads,338.83,0,1/28/2014 21:23,10/29/2014 2:29
+1022,684,Clássica Impacto Nacional,TV,667.82,0,7/4/2015 10:06,11/7/2015 15:51
+1023,802,Clássica Impacto Clássica,TV,940.04,0,2/18/2022 4:44,1/21/2023 20:40
+1024,870,Direta Impacto Desportiva,Email Marketing,348.75,0,2/1/2015 23:08,3/18/2015 2:31
+1025,766,Viral Impacto Vintage,Influenciadores,804.45,0,6/28/2022 2:30,2/16/2023 7:17
+1026,649,Viral Impacto Cultural,Influenciadores,840.61,0,2/14/2020 21:44,9/7/2020 17:24
+1027,777,Clássica Promoção Desportiva,TV,324.66,0,6/16/2020 2:53,2/28/2021 18:48
+1028,478,Viral Promoção Tecnológica,Influenciadores,627.72,0,12/21/2021 19:06,12/12/2022 5:47
+1029,283,Conectada Promoção Online,Redes Sociais,279.36,0,6/13/2014 6:00,12/11/2014 1:16
+1030,507,Viral Promoção Online,Influenciadores,963.46,0,1/13/2021 14:10,12/26/2021 15:14
+1031,747,Viral Impacto Nacional,Influenciadores,622.28,0,3/24/2019 6:28,10/28/2019 20:28
+1032,911,Alvo Promoção Artística,Google Ads,453.83,0,1/9/2021 2:32,12/2/2021 19:41
+1033,442,Viral Impacto Fitness,Influenciadores,213.38,0,11/3/2020 19:43,11/28/2020 14:24
+1034,114,Alvo Promoção Artística,Google Ads,486.1,0,11/5/2016 23:19,4/21/2017 7:17
+1035,839,Clássica Campanha De Luxo,TV,514.11,0,5/30/2019 8:53,10/20/2019 11:11
+1036,118,Clássica Impacto Local,TV,472.85,0,4/3/2024 11:58,7/13/2024 5:34
+1037,715,Alvo Impacto Inovação,Google Ads,250.3,0,12/27/2022 23:20,4/15/2023 22:22
+1038,185,Direta Promoção Fitness,Email Marketing,804.55,0,2/27/2024 22:11,10/6/2024 21:41
+1039,939,Conectada Impacto Local,Redes Sociais,836.78,0,2/18/2024 17:56,11/11/2024 0:31
+1040,166,Direta Promoção Retro,Email Marketing,991.29,0,10/15/2024 7:22,4/23/2025 9:15
+1041,87,Clássica Promoção Familiar,TV,905.71,0,8/2/2015 10:29,2/7/2016 9:42
+1042,622,Clássica Impacto Cultural,TV,458.35,0,10/26/2015 0:53,12/31/2015 23:51
+1043,93,Conectada Promoção Local,Redes Sociais,549.46,0,12/24/2024 2:08,11/16/2025 15:55
+1044,761,Viral Campanha Urbana,Influenciadores,934.66,0,9/3/2018 14:25,11/7/2018 15:47
+1045,457,Clássica Promoção Nacional,TV,428.71,0,8/22/2022 7:32,6/14/2023 6:48
+1046,210,Viral Promoção Tecnológica,Influenciadores,964.71,0,4/28/2023 4:38,7/8/2023 7:47
+1047,787,Alvo Promoção Rural,Google Ads,923.47,0,2/4/2018 13:22,1/4/2019 15:51
+1048,739,Direta Impacto Ecológica,Email Marketing,620.04,0,10/15/2020 8:12,2/13/2021 17:21
+1049,971,Alvo Campanha Artística,Google Ads,581.92,0,2/2/2018 15:57,5/17/2018 11:05
+1050,725,Direta Promoção Sustentável,Email Marketing,412.79,0,9/12/2016 8:48,7/16/2017 14:08
+1051,589,Alvo Promoção Urbana,Google Ads,615.14,0,4/5/2019 13:33,1/17/2020 7:41
+1052,393,Alvo Campanha Contemporânea,Google Ads,522.83,0,4/30/2015 7:19,6/28/2015 12:59
+1053,320,Viral Impacto Clássica,Influenciadores,383.27,0,12/27/2014 2:55,5/14/2015 20:32
+1054,821,Viral Promoção Vintage,Influenciadores,611.18,0,6/27/2016 14:30,4/21/2017 12:04
+1055,369,Viral Promoção Nacional,Influenciadores,980.86,0,4/6/2014 12:00,12/10/2014 6:50
+1056,432,Alvo Impacto Fitness,Google Ads,770.18,0,7/21/2015 15:15,11/15/2015 23:37
+1057,784,Viral Impacto Vintage,Influenciadores,737.45,0,2/13/2014 21:57,7/17/2014 5:25
+1058,485,Conectada Campanha Desportiva,Redes Sociais,506.83,0,1/25/2016 11:41,10/21/2016 9:43
+1059,912,Alvo Impacto Desportiva,Google Ads,437.57,0,6/22/2017 17:57,4/23/2018 15:43
+1060,888,Conectada Impacto Retro,Redes Sociais,798.13,0,1/29/2014 1:57,7/13/2014 14:53
+1061,743,Direta Campanha Contemporânea,Email Marketing,503.04,0,6/15/2021 17:45,7/17/2021 15:10
+1062,960,Direta Campanha Rural,Email Marketing,280.28,0,9/17/2014 16:06,11/17/2014 2:59
+1063,253,Viral Promoção Urbana,Influenciadores,220.62,0,2/22/2021 14:24,10/24/2021 1:31
+1064,891,Alvo Promoção Local,Google Ads,537.1,0,3/4/2021 5:44,2/19/2022 11:44
+1065,104,Direta Impacto Digital,Email Marketing,278.87,0,7/25/2017 14:17,11/24/2017 7:32
+1066,675,Conectada Impacto Global,Redes Sociais,634.6,0,4/18/2020 16:31,4/4/2021 5:21
+1067,311,Conectada Campanha Sustentável,Redes Sociais,278.52,0,3/2/2017 21:09,1/12/2018 17:12
+1068,194,Alvo Promoção Rural,Google Ads,797.62,0,1/24/2024 0:12,8/4/2024 3:47
+1069,456,Clássica Campanha Digital,TV,804.9,0,10/10/2023 15:50,8/31/2024 12:53
+1070,840,Direta Impacto Tradicional,Email Marketing,817.92,0,4/13/2016 2:06,6/21/2016 6:42
+1071,667,Clássica Promoção Desportiva,TV,275.41,0,10/22/2016 2:52,4/15/2017 14:31
+1072,635,Alvo Impacto Artística,Google Ads,990.12,0,5/7/2019 10:42,11/20/2019 16:45
+1073,995,Alvo Promoção Cultural,Google Ads,891.38,0,5/24/2016 22:33,12/3/2016 4:41
+1074,585,Direta Impacto Cultural,Email Marketing,383.92,0,4/18/2023 8:12,11/4/2023 13:55
+1075,223,Viral Impacto Artística,Influenciadores,798.38,0,7/3/2018 10:08,4/17/2019 23:51
+1076,110,Clássica Promoção Urbana,TV,490.87,0,11/26/2018 22:15,11/26/2019 14:41
+1077,990,Clássica Impacto Contemporânea,TV,984.39,0,4/18/2024 4:24,12/18/2024 9:55
+1078,512,Direta Promoção Clássica,Email Marketing,428.51,0,10/15/2017 22:26,12/7/2017 7:38
+1079,926,Alvo Promoção Familiar,Google Ads,799.05,0,1/15/2018 4:31,4/17/2018 15:47
+1080,684,Viral Impacto Inovação,Influenciadores,943.27,0,9/27/2019 10:00,1/10/2020 2:27
+1081,644,Conectada Promoção Sustentável,Redes Sociais,644.46,0,10/1/2020 20:12,1/28/2021 21:31
+1082,425,Conectada Promoção Tecnológica,Redes Sociais,281.34,0,2/10/2022 7:06,10/30/2022 22:53
+1083,36,Alvo Campanha Tradicional,Google Ads,485.43,0,2/12/2023 3:17,9/13/2023 10:04
+1084,453,Alvo Impacto Sustentável,Google Ads,445.89,0,5/31/2023 4:13,4/15/2024 23:14
+1085,467,Alvo Promoção Desportiva,Google Ads,568.26,0,11/1/2024 7:01,6/17/2025 7:57
+1086,474,Viral Impacto Global,Influenciadores,955.91,0,2/26/2022 22:11,1/28/2023 2:17
+1087,405,Viral Promoção Desportiva,Influenciadores,544.66,0,2/18/2019 8:11,12/8/2019 17:51
+1088,155,Conectada Promoção Ecológica,Redes Sociais,890.36,0,5/28/2017 17:24,3/6/2018 11:59
+1089,732,Direta Promoção Tradicional,Email Marketing,273.82,0,3/13/2017 12:15,2/23/2018 7:35
+1090,535,Alvo Campanha Artística,Google Ads,747.15,0,11/25/2016 6:41,1/6/2017 1:27
+1091,401,Conectada Promoção Urbana,Redes Sociais,987.57,0,11/11/2017 0:44,2/22/2018 11:34
+1092,896,Alvo Campanha Artística,Google Ads,977.49,0,3/13/2017 15:24,1/6/2018 7:19
+1093,607,Conectada Campanha Retro,Redes Sociais,620.31,0,1/24/2022 15:37,1/11/2023 8:39
+1094,717,Viral Promoção Cultural,Influenciadores,828.01,0,12/22/2020 20:34,9/3/2021 11:11
+1095,820,Conectada Promoção Inovação,Redes Sociais,271.63,0,1/2/2019 23:03,1/24/2019 0:46
+1096,54,Clássica Impacto Gourmet,TV,779.09,0,2/4/2014 20:23,11/12/2014 21:47
+1097,784,Direta Campanha De Luxo,Email Marketing,439.13,0,8/18/2015 21:15,4/20/2016 1:49
+1098,278,Alvo Promoção Ecológica,Google Ads,328.02,0,4/1/2023 16:10,7/1/2023 17:50
+1099,904,Clássica Promoção Rural,TV,362.76,0,10/10/2023 14:41,10/10/2024 13:22
+1100,526,Clássica Impacto De Luxo,TV,334.9,0,1/11/2019 20:52,2/20/2019 18:34
+1101,428,Direta Promoção Rural,Email Marketing,622.85,0,5/11/2018 19:03,3/15/2019 8:15
+1102,822,Viral Impacto Fitness,Influenciadores,474.55,0,8/9/2016 18:06,9/14/2016 17:29
+1103,869,Direta Promoção Tecnológica,Email Marketing,291.76,0,10/11/2021 18:29,1/14/2022 14:42
+1104,162,Conectada Promoção Gourmet,Redes Sociais,440.48,0,7/24/2023 14:00,9/13/2023 3:14
+1105,541,Conectada Impacto Tradicional,Redes Sociais,277.64,0,4/16/2024 18:51,5/13/2024 6:55
+1106,680,Direta Campanha Gourmet,Email Marketing,848.59,0,8/11/2018 3:11,9/22/2018 7:07
+1107,100,Viral Campanha Ecológica,Influenciadores,251.98,0,5/5/2016 8:03,8/10/2016 4:23
+1108,129,Alvo Promoção Nacional,Google Ads,686.89,0,9/2/2021 20:33,6/17/2022 6:23
+1109,718,Viral Campanha Artística,Influenciadores,977.18,0,8/2/2019 16:47,4/16/2020 13:52
+1110,770,Viral Campanha Fitness,Influenciadores,514.23,0,5/14/2018 12:23,12/19/2018 16:02
+1111,650,Clássica Promoção Digital,TV,615.2,0,2/12/2021 9:14,10/2/2021 22:36
+1112,52,Alvo Campanha De Luxo,Google Ads,487.03,0,4/26/2018 6:14,1/20/2019 8:11
+1113,520,Viral Promoção Inovação,Influenciadores,333.28,0,7/30/2022 2:36,6/14/2023 20:26
+1114,294,Direta Campanha Gourmet,Email Marketing,707.65,0,7/12/2014 1:05,8/21/2014 3:58
+1115,240,Clássica Campanha Inovação,TV,813.62,0,9/6/2024 23:11,1/14/2025 0:24
+1116,886,Clássica Promoção Vintage,TV,432.16,0,11/29/2019 5:30,5/2/2020 1:05
+1117,922,Viral Promoção Online,Influenciadores,454.3,0,1/6/2018 3:19,5/28/2018 19:45
+1118,192,Viral Promoção Vintage,Influenciadores,483.45,0,7/24/2020 22:08,8/22/2020 18:19
+1119,917,Direta Campanha Clássica,Email Marketing,282.99,0,3/3/2019 12:23,1/20/2020 18:15
+1120,672,Viral Promoção De Luxo,Influenciadores,501.9,0,7/16/2016 12:35,1/3/2017 4:25
+1121,740,Viral Campanha Tecnológica,Influenciadores,984.58,0,8/28/2022 5:31,4/13/2023 2:19
+1122,855,Direta Promoção De Luxo,Email Marketing,693.36,0,6/23/2015 18:46,8/8/2015 10:54
+1123,188,Viral Impacto De Luxo,Influenciadores,611.43,0,5/30/2023 12:24,11/18/2023 15:47
+1124,909,Viral Campanha Rural,Influenciadores,695.63,0,2/21/2017 3:40,1/1/2018 6:41
+1125,701,Viral Impacto De Luxo,Influenciadores,844.89,0,11/3/2023 6:14,12/4/2023 2:34
+1126,638,Direta Campanha Sustentável,Email Marketing,928.36,0,7/7/2017 18:26,12/4/2017 20:50
+1127,364,Conectada Promoção Tradicional,Redes Sociais,437.03,0,8/3/2014 8:01,10/21/2014 2:17
+1128,164,Alvo Promoção Vintage,Google Ads,202.7,0,12/25/2021 6:33,7/2/2022 1:51
+1129,259,Alvo Campanha Digital,Google Ads,468.92,0,12/20/2016 23:29,3/25/2017 16:16
+1130,651,Viral Impacto Inovação,Influenciadores,825.48,0,6/14/2018 0:01,12/10/2018 5:29
+1131,457,Conectada Promoção Rural,Redes Sociais,920.93,0,8/7/2017 16:36,9/26/2017 1:27
+1132,120,Viral Promoção Sustentável,Influenciadores,430.91,0,11/19/2024 1:06,3/1/2025 18:14
+1133,244,Viral Promoção Contemporânea,Influenciadores,662.09,0,8/11/2021 18:13,10/28/2021 11:59
+1134,34,Alvo Campanha Cultural,Google Ads,635.64,0,11/9/2024 15:25,7/26/2025 12:24
+1135,693,Viral Impacto Inovação,Influenciadores,939.75,0,11/21/2017 23:50,8/4/2018 0:06
+1136,914,Viral Impacto Rural,Influenciadores,232.08,0,4/20/2015 2:55,1/25/2016 8:13
+1137,449,Alvo Promoção Fitness,Google Ads,239.89,0,9/22/2018 13:23,2/1/2019 11:11
+1138,484,Alvo Campanha Gourmet,Google Ads,715.59,0,5/10/2021 2:44,4/14/2022 15:00
+1139,277,Clássica Promoção Desportiva,TV,705.46,0,6/13/2019 17:52,12/9/2019 13:26
+1140,386,Direta Promoção Artística,Email Marketing,295.58,0,6/21/2024 3:10,4/9/2025 16:52
+1141,246,Direta Campanha Vintage,Email Marketing,689.21,0,9/25/2023 3:54,3/3/2024 23:27
+1142,880,Alvo Campanha Nacional,Google Ads,665.32,0,9/2/2018 7:09,10/24/2018 19:30
+1143,182,Clássica Impacto Vintage,TV,436.97,0,10/26/2021 14:39,4/21/2022 2:33
+1144,655,Direta Impacto Tecnológica,Email Marketing,839.33,0,9/29/2021 6:12,10/21/2021 23:02
+1145,596,Conectada Campanha Online,Redes Sociais,549.14,0,7/5/2020 11:19,6/20/2021 17:13
+1146,830,Conectada Promoção Familiar,Redes Sociais,298.27,0,4/20/2018 2:10,2/18/2019 5:12
+1147,869,Clássica Impacto Online,TV,814.03,0,1/1/2022 3:59,9/20/2022 11:44
+1148,88,Viral Impacto Tradicional,Influenciadores,700.07,0,8/4/2020 13:06,12/28/2020 22:21
+1149,695,Direta Impacto Inovação,Email Marketing,619.23,0,8/30/2020 1:49,1/8/2021 6:41
+1150,357,Viral Promoção Local,Influenciadores,246.71,0,3/27/2016 19:36,1/10/2017 18:42
+1151,472,Direta Impacto Rural,Email Marketing,962.74,0,11/28/2021 17:46,9/22/2022 12:18
+1152,498,Conectada Impacto Rural,Redes Sociais,384.73,0,7/9/2021 18:10,3/21/2022 10:24
+1153,885,Viral Impacto Online,Influenciadores,882.47,0,8/4/2022 6:05,10/1/2022 10:52
+1154,343,Clássica Impacto Sustentável,TV,938.77,0,1/8/2023 1:56,7/4/2023 18:16
+1155,981,Direta Promoção Vintage,Email Marketing,920.46,0,4/26/2016 22:09,8/4/2016 11:08
+1156,234,Direta Impacto Tecnológica,Email Marketing,928.15,0,3/19/2016 5:46,1/13/2017 17:44
+1157,509,Alvo Campanha Nacional,Google Ads,369.07,0,6/12/2023 6:12,9/4/2023 19:07
+1158,562,Viral Campanha Fitness,Influenciadores,582.92,0,11/15/2014 9:07,10/20/2015 6:17
+1159,860,Alvo Campanha Familiar,Google Ads,249.88,0,3/25/2018 22:28,8/31/2018 4:58
+1160,835,Clássica Promoção Sustentável,TV,404.78,0,12/31/2021 21:08,3/7/2022 1:16
+1161,47,Conectada Promoção Digital,Redes Sociais,946.57,0,4/8/2018 2:28,9/13/2018 14:59
+1162,581,Conectada Campanha Cultural,Redes Sociais,865.56,0,9/7/2020 2:06,12/18/2020 21:22
+1163,37,Alvo Promoção Vintage,Google Ads,721.96,0,7/8/2019 1:42,8/1/2019 10:17
+1164,179,Clássica Promoção Desportiva,TV,535.58,0,8/30/2020 5:35,11/21/2020 9:15
+1165,344,Clássica Promoção Nacional,TV,612.76,0,9/25/2018 3:35,1/27/2019 4:46
+1166,588,Alvo Impacto Global,Google Ads,814.55,0,1/13/2016 3:48,7/17/2016 19:29
+1167,912,Alvo Campanha Nacional,Google Ads,275.88,0,6/15/2018 16:47,8/16/2018 5:58
+1168,450,Viral Impacto Tradicional,Influenciadores,802.04,0,7/10/2021 14:52,3/5/2022 19:15
+1169,29,Direta Impacto Rural,Email Marketing,497.4,0,7/19/2020 13:16,8/14/2020 11:42
+1170,803,Conectada Impacto Cultural,Redes Sociais,544.09,0,10/3/2016 1:15,3/3/2017 2:14
+1171,490,Viral Impacto Urbana,Influenciadores,254.11,0,4/2/2014 23:38,9/16/2014 0:37
+1172,324,Alvo Impacto Rural,Google Ads,427.74,0,4/14/2016 9:19,3/31/2017 8:33
+1173,766,Direta Impacto Rural,Email Marketing,975.52,0,8/15/2014 19:43,10/2/2014 17:34
+1174,628,Alvo Campanha Fitness,Google Ads,979.39,0,4/25/2018 14:47,10/14/2018 11:40
+1175,906,Alvo Campanha Inovação,Google Ads,921.07,0,2/27/2024 12:56,5/6/2024 20:48
+1176,975,Clássica Campanha Nacional,TV,249.99,0,9/21/2015 2:17,11/7/2015 18:06
+1177,274,Clássica Impacto Rural,TV,747.81,0,4/29/2014 20:46,1/6/2015 23:11
+1178,43,Alvo Campanha Inovação,Google Ads,475.64,0,6/13/2021 9:07,11/22/2021 4:07
+1179,54,Direta Impacto Local,Email Marketing,779.23,0,10/10/2014 18:08,6/19/2015 20:24
+1180,515,Clássica Impacto Familiar,TV,968.21,0,9/2/2019 9:15,8/7/2020 16:38
+1181,207,Conectada Promoção Contemporânea,Redes Sociais,935.7,0,9/23/2022 16:28,10/11/2022 8:53
+1182,870,Viral Impacto Cultural,Influenciadores,560.6,0,9/7/2016 12:59,10/24/2016 14:58
+1183,311,Alvo Campanha Clássica,Google Ads,866.39,0,8/20/2021 0:55,3/22/2022 22:55
+1184,754,Viral Promoção Artística,Influenciadores,579.1,0,2/2/2023 21:30,4/9/2023 20:44
+1185,608,Conectada Promoção Online,Redes Sociais,940.39,0,6/25/2023 12:03,6/25/2024 4:29
+1186,479,Viral Impacto Sustentável,Influenciadores,362.26,0,1/2/2024 15:39,3/10/2024 3:28
+1187,153,Conectada Promoção Gourmet,Redes Sociais,428.72,0,6/10/2015 13:32,1/25/2016 19:42
+1188,609,Conectada Campanha Sustentável,Redes Sociais,779.03,0,12/6/2022 17:18,3/9/2023 20:23
+1189,966,Alvo Impacto Gourmet,Google Ads,672.8,0,3/18/2014 11:09,7/15/2014 0:00
+1190,573,Conectada Promoção Tecnológica,Redes Sociais,737.21,0,2/1/2017 7:28,8/19/2017 1:20
+1191,811,Alvo Campanha Desportiva,Google Ads,247.51,0,11/22/2016 22:22,8/14/2017 7:05
+1192,187,Alvo Promoção Cultural,Google Ads,649.22,0,12/27/2017 19:46,1/16/2018 17:16
+1193,226,Viral Impacto Fitness,Influenciadores,761.56,0,8/17/2018 14:31,10/31/2018 17:57
+1194,875,Direta Promoção Retro,Email Marketing,919.81,0,4/6/2022 12:45,1/4/2023 16:07
+1195,915,Clássica Campanha Online,TV,299.11,0,8/6/2019 1:29,7/3/2020 13:32
+1196,211,Conectada Promoção Desportiva,Redes Sociais,448.85,0,6/10/2016 10:34,1/30/2017 22:24
+1197,139,Conectada Promoção Contemporânea,Redes Sociais,240.99,0,5/20/2015 11:22,2/26/2016 14:20
+1198,883,Clássica Promoção Gourmet,TV,811.95,0,10/22/2023 17:00,4/30/2024 5:31
+1199,699,Clássica Campanha De Luxo,TV,555.27,0,4/30/2014 14:01,3/22/2015 2:08
+1200,320,Conectada Promoção Inovação,Redes Sociais,719.57,0,7/31/2014 21:21,10/23/2014 6:32
+1201,392,Viral Impacto Desportiva,Influenciadores,719.09,0,10/18/2019 0:11,3/13/2020 22:55
+1202,996,Alvo Promoção Online,Google Ads,825.65,0,3/22/2023 0:04,3/11/2024 13:14
+1203,917,Clássica Campanha Tradicional,TV,220.47,0,11/20/2018 1:31,1/23/2019 9:31
+1204,789,Viral Campanha De Luxo,Influenciadores,957.5,0,11/21/2021 7:56,6/29/2022 18:51
+1205,227,Conectada Campanha Vintage,Redes Sociais,587.79,0,9/27/2015 20:46,2/27/2016 15:41
+1206,838,Clássica Impacto Ecológica,TV,617.32,0,1/16/2022 9:53,9/1/2022 16:54
+1207,124,Alvo Campanha Fitness,Google Ads,434.83,0,11/20/2014 16:55,1/20/2015 23:58
+1208,220,Direta Campanha Vintage,Email Marketing,952.56,0,8/26/2019 12:32,11/20/2019 1:14
+1209,711,Clássica Promoção Familiar,TV,782.64,0,6/20/2015 20:09,10/5/2015 2:07
+1210,695,Direta Promoção Digital,Email Marketing,917.24,0,11/25/2016 19:15,2/13/2017 8:04
+1211,500,Alvo Campanha Gourmet,Google Ads,750.46,0,11/18/2022 20:22,1/3/2023 14:08
+1212,214,Alvo Promoção Ecológica,Google Ads,277.51,0,11/27/2022 14:39,5/17/2023 18:39
+1213,388,Conectada Impacto Retro,Redes Sociais,683.18,0,4/8/2016 10:37,10/20/2016 1:13
+1214,363,Direta Promoção Tecnológica,Email Marketing,346.69,0,7/20/2023 7:52,8/20/2023 19:40
+1215,215,Clássica Impacto Cultural,TV,231.07,0,4/3/2017 13:43,2/16/2018 17:35
+1216,632,Alvo Campanha Familiar,Google Ads,375.24,0,10/29/2014 21:02,5/5/2015 18:59
+1217,110,Viral Promoção Desportiva,Influenciadores,556.55,0,8/16/2016 7:06,9/24/2016 1:30
+1218,351,Alvo Campanha Contemporânea,Google Ads,524.5,0,3/22/2016 23:11,10/12/2016 6:26
+1219,486,Conectada Campanha Contemporânea,Redes Sociais,784.62,0,11/29/2019 21:27,5/26/2020 11:06
+1220,490,Direta Impacto Fitness,Email Marketing,481.42,0,4/3/2021 14:39,8/7/2021 0:20
+1221,670,Clássica Campanha Tecnológica,TV,339.76,0,5/16/2017 11:52,4/15/2018 18:27
+1222,219,Conectada Promoção Cultural,Redes Sociais,672.19,0,5/24/2023 11:00,12/13/2023 13:24
+1223,483,Viral Campanha Inovação,Influenciadores,367.56,0,4/5/2023 19:52,11/6/2023 5:31
+1224,31,Direta Promoção Nacional,Email Marketing,545.63,0,8/5/2023 3:05,10/23/2023 5:40
+1225,915,Alvo Promoção Retro,Google Ads,832.78,0,5/25/2022 13:18,4/11/2023 22:34
+1226,602,Direta Impacto Urbana,Email Marketing,535.47,0,10/15/2016 0:59,4/4/2017 17:17
+1227,779,Conectada Impacto Digital,Redes Sociais,519.76,0,9/22/2015 2:48,2/28/2016 7:26
+1228,859,Clássica Impacto Sustentável,TV,532.3,0,8/17/2016 2:39,6/18/2017 7:40
+1229,143,Alvo Impacto Familiar,Google Ads,616.93,0,8/13/2021 18:40,4/14/2022 5:09
+1230,854,Viral Promoção Rural,Influenciadores,563.68,0,8/29/2016 2:32,7/28/2017 0:26
+1231,991,Alvo Campanha Tradicional,Google Ads,941.46,0,6/14/2017 21:56,12/22/2017 0:42
+1232,319,Conectada Campanha Sustentável,Redes Sociais,949.31,0,10/25/2019 15:20,1/6/2020 3:14
+1233,540,Direta Promoção Global,Email Marketing,340.49,0,7/11/2020 21:36,10/19/2020 4:09
+1234,870,Alvo Campanha Tecnológica,Google Ads,861.75,0,6/1/2016 5:06,3/16/2017 10:43
+1235,794,Alvo Promoção Global,Google Ads,508.12,0,9/19/2023 8:07,2/24/2024 10:31
+1236,962,Alvo Promoção Rural,Google Ads,960.45,0,10/16/2020 2:22,7/16/2021 0:27
+1237,26,Direta Promoção Desportiva,Email Marketing,343.66,0,1/25/2018 4:31,12/2/2018 13:36
+1238,787,Viral Promoção Gourmet,Influenciadores,941.28,0,2/18/2016 5:29,5/17/2016 17:19
+1239,470,Alvo Promoção Contemporânea,Google Ads,212.63,0,12/10/2024 22:05,11/14/2025 0:25
+1240,609,Direta Promoção Sustentável,Email Marketing,600.13,0,10/20/2022 3:35,8/23/2023 13:52
+1241,382,Alvo Promoção Global,Google Ads,277.48,0,11/12/2020 17:17,12/31/2020 11:00
+1242,132,Direta Impacto Fitness,Email Marketing,494.7,0,1/1/2022 10:36,4/8/2022 7:47
+1243,241,Clássica Promoção Local,TV,618.53,0,12/30/2021 5:18,12/2/2022 20:07
+1244,838,Conectada Campanha De Luxo,Redes Sociais,898.95,0,7/23/2024 1:15,3/1/2025 22:49
+1245,140,Alvo Campanha Sustentável,Google Ads,352.86,0,1/9/2017 4:54,11/21/2017 9:46
+1246,85,Conectada Campanha Vintage,Redes Sociais,781.66,0,8/28/2019 2:23,10/31/2019 12:42
+1247,728,Alvo Campanha Fitness,Google Ads,922.76,0,2/19/2018 9:35,5/19/2018 22:15
+1248,429,Clássica Promoção Clássica,TV,580.07,0,8/11/2022 14:34,3/5/2023 18:51
+1249,134,Alvo Campanha Sustentável,Google Ads,368.68,0,8/12/2014 9:23,1/31/2015 5:26
+1250,912,Alvo Impacto Urbana,Google Ads,718.08,0,7/6/2016 15:06,10/6/2016 18:16
+1251,253,Conectada Promoção Artística,Redes Sociais,346.33,0,9/7/2014 19:54,12/17/2014 1:28
+1252,416,Direta Impacto Desportiva,Email Marketing,409.4,0,6/7/2019 6:35,10/19/2019 16:57
+1253,242,Conectada Campanha Urbana,Redes Sociais,905.26,0,10/22/2024 20:33,1/28/2025 5:57
+1254,158,Alvo Impacto Online,Google Ads,545.36,0,10/15/2015 16:11,12/23/2015 23:26
+1255,703,Conectada Promoção Familiar,Redes Sociais,245.52,0,12/4/2016 2:11,4/22/2017 21:17
+1256,10,Direta Campanha Contemporânea,Email Marketing,687.45,0,8/19/2022 6:34,6/23/2023 13:15
+1257,545,Conectada Campanha Vintage,Redes Sociais,972.04,0,8/2/2024 1:00,12/23/2024 9:01
+1258,21,Clássica Campanha Cultural,TV,471.53,0,3/6/2022 21:03,2/28/2023 14:35
+1259,364,Viral Promoção Vintage,Influenciadores,859.6,0,11/3/2021 6:37,12/25/2021 2:41
+1260,748,Clássica Impacto De Luxo,TV,575.78,0,6/1/2017 16:39,1/20/2018 9:53
+1261,757,Clássica Promoção Vintage,TV,576.4,0,10/10/2014 13:31,1/5/2015 8:17
+1262,799,Alvo Impacto Fitness,Google Ads,684.58,0,10/21/2020 21:23,1/23/2021 17:31
+1263,186,Direta Campanha Rural,Email Marketing,634.27,0,6/10/2024 10:47,1/4/2025 22:03
+1264,163,Conectada Campanha Local,Redes Sociais,201.56,0,10/15/2018 11:20,5/7/2019 12:00
+1265,979,Alvo Campanha Cultural,Google Ads,921.36,0,6/18/2014 18:00,12/6/2014 5:27
+1266,886,Direta Impacto Inovação,Email Marketing,805.21,0,10/10/2017 10:02,3/23/2018 1:32
+1267,693,Direta Promoção Retro,Email Marketing,447.36,0,3/19/2020 1:30,4/18/2020 12:27
+1268,177,Alvo Promoção Global,Google Ads,310.74,0,10/22/2014 22:56,1/26/2015 21:24
+1269,887,Direta Promoção Local,Email Marketing,272.91,0,8/30/2023 8:44,7/25/2024 6:57
+1270,986,Alvo Impacto Urbana,Google Ads,207.94,0,9/7/2023 19:01,3/22/2024 17:25
+1271,575,Clássica Impacto Tecnológica,TV,364.27,0,7/5/2014 0:31,9/23/2014 17:04
+1272,604,Conectada Promoção Urbana,Redes Sociais,663.91,0,4/8/2020 2:38,9/15/2020 11:58
+1273,423,Alvo Campanha Contemporânea,Google Ads,491.64,0,3/23/2016 11:23,11/10/2016 10:35
+1274,592,Conectada Promoção Fitness,Redes Sociais,295.83,0,9/11/2015 8:42,2/5/2016 2:37
+1275,858,Viral Promoção Fitness,Influenciadores,666.97,0,10/13/2021 12:38,5/10/2022 0:10
+1276,553,Conectada Impacto Contemporânea,Redes Sociais,687.97,0,11/30/2024 4:15,10/20/2025 23:56
+1277,648,Direta Campanha Digital,Email Marketing,711.61,0,2/24/2021 18:14,9/23/2021 20:08
+1278,56,Alvo Campanha Urbana,Google Ads,366.43,0,12/10/2024 20:56,3/7/2025 9:02
+1279,341,Viral Promoção Clássica,Influenciadores,283.05,0,7/20/2022 5:48,6/8/2023 15:38
+1280,404,Direta Campanha Cultural,Email Marketing,382.83,0,1/1/2021 6:36,1/21/2021 15:51
+1281,10,Conectada Campanha Clássica,Redes Sociais,914.18,0,6/18/2014 12:19,8/11/2014 19:23
+1282,385,Conectada Impacto Global,Redes Sociais,746.52,0,8/11/2023 6:27,8/2/2024 8:55
+1283,948,Viral Campanha Sustentável,Influenciadores,883.55,0,12/16/2014 1:21,7/7/2015 17:47
+1284,258,Alvo Impacto Gourmet,Google Ads,627.81,0,8/16/2019 4:14,11/21/2019 20:41
+1285,859,Conectada Promoção Inovação,Redes Sociais,808,0,4/23/2014 7:23,8/11/2014 14:23
+1286,859,Clássica Impacto Contemporânea,TV,826.36,0,5/12/2015 15:28,9/24/2015 20:01
+1287,55,Alvo Impacto Artística,Google Ads,241.09,0,7/3/2021 15:13,3/19/2022 0:31
+1288,438,Conectada Campanha Rural,Redes Sociais,261.44,0,10/18/2022 22:44,9/8/2023 0:01
+1289,577,Direta Impacto Global,Email Marketing,861.39,0,8/4/2014 12:25,11/2/2014 14:39
+1290,501,Viral Impacto Digital,Influenciadores,414.48,0,3/16/2019 16:33,10/14/2019 17:11
+1291,274,Alvo Promoção Online,Google Ads,693.71,0,10/9/2020 20:55,8/31/2021 21:58
+1292,145,Direta Promoção Inovação,Email Marketing,420.11,0,6/15/2020 0:53,3/22/2021 15:00
+1293,546,Conectada Promoção Artística,Redes Sociais,859.44,0,7/18/2024 14:04,6/24/2025 22:58
+1294,784,Clássica Campanha Rural,TV,429.36,0,6/8/2014 5:17,5/16/2015 8:15
+1295,936,Conectada Impacto Desportiva,Redes Sociais,958.04,0,9/19/2017 5:07,11/21/2017 14:49
+1296,58,Clássica Promoção Vintage,TV,854.26,0,1/17/2017 0:20,9/11/2017 2:26
+1297,503,Alvo Campanha Global,Google Ads,517.17,0,6/8/2016 21:39,11/29/2016 2:02
+1298,41,Clássica Promoção Retro,TV,216.19,0,2/22/2024 3:01,6/25/2024 15:30
+1299,539,Direta Impacto Artística,Email Marketing,485.71,0,9/13/2024 13:45,10/27/2024 12:56
+1300,862,Alvo Promoção Vintage,Google Ads,891.45,0,11/1/2016 10:27,5/2/2017 7:53
+1301,5,Clássica Promoção Tradicional,TV,975.35,16176,12/10/2023 13:28,10/3/2024 11:31
+1302,347,Clássica Promoção Artística,TV,443.13,0,9/2/2022 10:53,2/21/2023 15:14
+1303,733,Conectada Campanha Tecnológica,Redes Sociais,793.27,0,7/19/2015 17:12,6/13/2016 3:00
+1304,639,Viral Impacto Tecnológica,Influenciadores,918.47,0,3/26/2022 6:03,4/12/2022 5:37
+1305,683,Direta Promoção Urbana,Email Marketing,323.18,0,8/8/2014 21:41,6/20/2015 10:59
+1306,239,Conectada Impacto Urbana,Redes Sociais,241.24,0,8/9/2021 15:13,3/3/2022 4:57
+1307,362,Conectada Promoção Tecnológica,Redes Sociais,434.98,0,1/13/2015 16:14,4/10/2015 14:03
+1308,532,Clássica Promoção Local,TV,642.76,0,5/6/2020 18:49,5/30/2020 14:17
+1309,14,Viral Promoção Tecnológica,Influenciadores,761.7,0,1/2/2022 1:30,11/22/2022 8:26
+1310,526,Viral Impacto De Luxo,Influenciadores,569.64,0,12/21/2014 10:24,1/30/2015 21:50
+1311,447,Alvo Campanha Global,Google Ads,426.04,0,3/1/2020 10:43,6/14/2020 16:18
+1312,448,Clássica Promoção Cultural,TV,925.37,0,4/13/2021 0:45,6/21/2021 11:01
+1313,993,Clássica Promoção Contemporânea,TV,891.75,0,10/5/2019 20:48,5/7/2020 20:14
+1314,45,Alvo Promoção Local,Google Ads,753.93,0,2/15/2019 14:39,2/9/2020 2:49
+1315,759,Clássica Promoção Digital,TV,701.53,0,9/18/2023 20:18,2/18/2024 21:01
+1316,537,Direta Impacto Retro,Email Marketing,913.75,0,5/20/2014 11:28,10/22/2014 15:04
+1317,938,Clássica Promoção Online,TV,223.02,0,3/11/2019 17:48,10/29/2019 4:39
+1318,291,Conectada Promoção De Luxo,Redes Sociais,472.12,0,10/16/2015 16:09,12/6/2015 1:15
+1319,474,Viral Impacto Tradicional,Influenciadores,305.2,0,4/5/2017 14:44,11/28/2017 13:34
+1320,305,Conectada Impacto Artística,Redes Sociais,637.73,0,5/30/2018 8:11,9/2/2018 14:20
+1321,200,Alvo Promoção Retro,Google Ads,280.95,0,7/11/2015 11:45,3/17/2016 4:41
+1322,875,Conectada Impacto Rural,Redes Sociais,981.48,0,3/5/2017 3:10,2/13/2018 4:51
+1323,624,Alvo Promoção Digital,Google Ads,237.07,0,8/7/2021 16:51,3/28/2022 22:34
+1324,124,Viral Campanha De Luxo,Influenciadores,244.21,0,12/11/2022 0:27,7/29/2023 12:02
+1325,179,Alvo Promoção Rural,Google Ads,365.84,0,11/27/2021 18:56,2/15/2022 0:48
+1326,842,Direta Campanha Vintage,Email Marketing,216.61,0,7/19/2021 4:21,10/12/2021 20:12
+1327,399,Viral Promoção Retro,Influenciadores,556.7,0,2/6/2017 15:31,1/11/2018 0:39
+1328,327,Clássica Campanha Gourmet,TV,856.56,0,4/26/2021 1:39,1/15/2022 20:43
+1329,965,Viral Impacto De Luxo,Influenciadores,562.74,0,11/9/2017 16:18,6/27/2018 2:28
+1330,766,Alvo Campanha Digital,Google Ads,610.74,0,7/30/2021 9:25,1/6/2022 6:10
+1331,672,Conectada Promoção Gourmet,Redes Sociais,330.3,0,3/13/2022 22:22,10/1/2022 13:22
+1332,531,Clássica Promoção Artística,TV,383.77,0,2/7/2019 1:47,3/2/2019 19:17
+1333,526,Clássica Impacto Tecnológica,TV,921.9,0,9/6/2020 12:03,2/12/2021 6:15
+1334,695,Clássica Campanha Vintage,TV,647.5,0,12/2/2014 11:36,2/15/2015 12:12
+1335,246,Direta Campanha Contemporânea,Email Marketing,398.17,0,2/18/2014 7:08,9/3/2014 7:56
+1336,180,Direta Impacto Desportiva,Email Marketing,945.41,0,1/21/2020 4:40,8/12/2020 18:09
+1337,985,Conectada Campanha De Luxo,Redes Sociais,426.95,0,7/23/2022 15:18,3/27/2023 2:35
+1338,658,Direta Impacto Digital,Email Marketing,315.55,0,8/10/2016 13:51,3/20/2017 10:18
+1339,990,Alvo Campanha Inovação,Google Ads,594.16,0,2/10/2021 4:33,10/7/2021 17:26
+1340,758,Conectada Promoção Artística,Redes Sociais,387.46,0,1/19/2018 18:51,6/22/2018 12:50
+1341,690,Conectada Promoção Urbana,Redes Sociais,817.82,0,12/27/2018 20:24,6/5/2019 18:35
+1342,173,Direta Impacto Fitness,Email Marketing,705.28,0,9/16/2017 18:44,7/17/2018 4:39
+1343,231,Alvo Promoção Online,Google Ads,268.65,0,12/15/2023 14:43,2/13/2024 6:02
+1344,355,Conectada Campanha Rural,Redes Sociais,355.81,0,12/24/2020 2:14,1/13/2021 2:40
+1345,198,Viral Promoção Sustentável,Influenciadores,683.01,0,12/13/2024 20:49,10/31/2025 23:27
+1346,197,Clássica Campanha Familiar,TV,326.7,0,4/29/2015 22:22,2/22/2016 18:15
+1347,11,Viral Impacto Inovação,Influenciadores,609.65,0,1/23/2018 22:36,8/8/2018 0:28
+1348,369,Direta Campanha Vintage,Email Marketing,266.18,0,5/30/2021 20:44,7/13/2021 0:22
+1349,219,Alvo Campanha Ecológica,Google Ads,911.1,0,9/20/2015 9:48,7/28/2016 21:41
+1350,103,Viral Campanha Artística,Influenciadores,619.98,0,4/12/2024 7:54,2/19/2025 19:18
+1351,386,Direta Promoção Desportiva,Email Marketing,231.13,0,4/25/2023 11:32,2/29/2024 21:47
+1352,586,Alvo Promoção Clássica,Google Ads,909.56,0,4/2/2014 14:34,9/11/2014 22:56
+1353,939,Clássica Impacto Cultural,TV,200.21,0,12/22/2017 20:53,9/20/2018 11:40
+1354,1000,Direta Promoção Gourmet,Email Marketing,869.26,0,8/20/2024 4:58,1/31/2025 12:14
+1355,93,Direta Promoção Cultural,Email Marketing,436.81,0,3/21/2018 17:38,3/20/2019 4:53
+1356,418,Viral Impacto Gourmet,Influenciadores,931.44,0,6/21/2020 6:01,11/10/2020 2:00
+1357,343,Clássica Promoção Familiar,TV,649.78,0,12/18/2021 18:49,2/28/2022 8:33
+1358,987,Alvo Campanha Retro,Google Ads,514.28,0,2/7/2019 0:27,7/22/2019 16:28
+1359,104,Alvo Impacto Digital,Google Ads,343.47,0,8/16/2024 19:47,3/20/2025 8:02
+1360,705,Viral Campanha Online,Influenciadores,554.88,0,6/8/2020 16:39,9/20/2020 22:01
+1361,889,Alvo Impacto Retro,Google Ads,612.97,0,4/16/2015 3:49,1/1/2016 8:22
+1362,863,Alvo Impacto Local,Google Ads,231.71,0,11/18/2018 5:45,10/30/2019 12:05
+1363,810,Clássica Promoção Familiar,TV,601.61,0,5/30/2021 13:21,3/10/2022 4:21
+1364,405,Alvo Impacto Online,Google Ads,585.51,0,12/9/2020 17:30,4/9/2021 14:48
+1365,899,Clássica Promoção Contemporânea,TV,366.81,0,6/23/2020 7:57,9/27/2020 0:53
+1366,605,Conectada Impacto De Luxo,Redes Sociais,757.54,0,5/7/2014 14:56,6/1/2014 3:14
+1367,70,Conectada Promoção Cultural,Redes Sociais,976.4,0,5/5/2015 15:26,9/3/2015 13:46
+1368,726,Direta Campanha Clássica,Email Marketing,959.96,0,1/19/2017 7:04,9/3/2017 2:54
+1369,330,Viral Promoção Vintage,Influenciadores,676.43,0,5/7/2023 17:31,12/25/2023 18:04
+1370,979,Viral Impacto Digital,Influenciadores,912.1,0,11/16/2018 12:53,12/6/2018 11:40
+1371,919,Viral Impacto Fitness,Influenciadores,225.83,0,12/25/2024 2:53,3/6/2025 22:57
+1372,106,Alvo Impacto Contemporânea,Google Ads,528.1,0,12/22/2017 20:09,7/27/2018 1:54
+1373,502,Alvo Impacto Gourmet,Google Ads,945.74,0,1/4/2022 11:33,8/21/2022 18:48
+1374,183,Conectada Campanha De Luxo,Redes Sociais,638.04,0,2/27/2017 13:40,3/24/2017 21:47
+1375,319,Direta Campanha Global,Email Marketing,685.42,0,1/3/2021 13:37,4/24/2021 12:28
+1376,500,Viral Campanha Artística,Influenciadores,891.99,0,12/14/2017 3:44,3/11/2018 14:28
+1377,757,Clássica Impacto Retro,TV,625.81,0,5/12/2018 4:22,9/7/2018 21:36
+1378,509,Conectada Impacto Nacional,Redes Sociais,835.43,0,2/23/2018 11:46,6/27/2018 17:00
+1379,765,Clássica Campanha Desportiva,TV,818.09,0,4/28/2016 13:18,6/5/2016 5:41
+1380,921,Alvo Promoção Tecnológica,Google Ads,709.18,0,10/12/2020 22:00,6/13/2021 10:01
+1381,390,Viral Promoção Vintage,Influenciadores,541.03,0,12/11/2018 10:30,9/21/2019 3:08
+1382,153,Conectada Impacto Familiar,Redes Sociais,477.1,0,12/19/2019 22:54,10/4/2020 13:28
+1383,588,Alvo Impacto Urbana,Google Ads,910.69,0,6/21/2024 5:06,2/11/2025 20:26
+1384,117,Alvo Impacto Artística,Google Ads,743.96,0,4/19/2016 23:24,10/27/2016 22:25
+1385,641,Alvo Campanha Inovação,Google Ads,574.21,0,5/10/2020 11:13,10/18/2020 18:31
+1386,555,Viral Promoção Fitness,Influenciadores,608.71,0,3/17/2015 9:46,5/24/2015 15:37
+1387,708,Conectada Promoção De Luxo,Redes Sociais,734.05,0,6/18/2018 4:56,7/16/2018 11:27
+1388,537,Clássica Impacto Tradicional,TV,478.41,0,4/11/2017 2:21,6/20/2017 10:48
+1389,225,Clássica Campanha Fitness,TV,341.24,0,5/10/2020 19:12,9/10/2020 5:20
+1390,75,Clássica Promoção Ecológica,TV,514.91,0,3/12/2017 12:22,3/5/2018 10:21
+1391,631,Alvo Promoção Contemporânea,Google Ads,788.84,0,2/14/2024 16:42,1/9/2025 19:14
+1392,921,Conectada Campanha Familiar,Redes Sociais,303.95,0,3/12/2021 3:28,9/30/2021 19:43
+1393,516,Clássica Promoção Rural,TV,662.97,0,3/10/2020 3:49,11/6/2020 9:52
+1394,904,Clássica Impacto Urbana,TV,297.39,0,5/27/2023 14:41,10/27/2023 15:34
+1395,249,Clássica Promoção Inovação,TV,408.17,0,12/7/2024 12:40,3/1/2025 6:30
+1396,661,Alvo Impacto Digital,Google Ads,623.79,0,1/17/2015 0:17,2/21/2015 9:04
+1397,609,Viral Campanha Digital,Influenciadores,988.67,0,12/15/2017 22:00,4/2/2018 3:45
+1398,153,Conectada Impacto Nacional,Redes Sociais,286.07,0,10/1/2020 15:16,3/25/2021 15:49
+1399,796,Alvo Campanha Digital,Google Ads,625.82,0,2/16/2023 19:52,7/25/2023 3:40
+1400,682,Alvo Promoção Nacional,Google Ads,403.45,0,11/6/2015 23:19,11/23/2015 23:10
+1401,954,Clássica Promoção Gourmet,TV,327.17,0,9/2/2023 21:12,10/16/2023 11:30
+1402,443,Conectada Impacto Tradicional,Redes Sociais,773.61,0,7/6/2017 7:22,1/7/2018 3:07
+1403,460,Alvo Promoção Ecológica,Google Ads,535.8,0,1/6/2021 4:59,5/20/2021 12:18
+1404,20,Conectada Campanha Local,Redes Sociais,815.15,0,6/2/2024 6:28,2/22/2025 10:34
+1405,464,Direta Promoção Sustentável,Email Marketing,668.27,0,3/24/2014 16:53,1/1/2015 20:46
+1406,563,Alvo Campanha Cultural,Google Ads,888.05,0,10/4/2022 1:48,9/5/2023 13:26
+1407,42,Conectada Campanha Fitness,Redes Sociais,929.99,0,11/15/2016 13:46,4/21/2017 13:02
+1408,251,Alvo Impacto Desportiva,Google Ads,603.91,0,8/21/2014 10:00,1/31/2015 15:54
+1409,411,Alvo Campanha Fitness,Google Ads,579.34,0,10/25/2023 14:19,1/24/2024 21:54
+1410,862,Direta Promoção Desportiva,Email Marketing,292.7,0,12/31/2016 6:12,7/8/2017 17:50
+1411,578,Alvo Campanha Sustentável,Google Ads,716.98,0,9/24/2021 18:02,2/10/2022 23:40
+1412,231,Conectada Promoção De Luxo,Redes Sociais,764.5,0,7/15/2015 17:55,2/20/2016 4:12
+1413,751,Alvo Promoção Rural,Google Ads,833.33,0,7/27/2023 19:10,10/31/2023 22:40
+1414,263,Alvo Campanha Tecnológica,Google Ads,677.25,0,3/8/2020 0:48,10/12/2020 0:49
+1415,318,Viral Impacto Tecnológica,Influenciadores,903.55,0,1/17/2014 15:59,7/4/2014 21:28
+1416,842,Conectada Impacto Urbana,Redes Sociais,964.19,0,8/23/2022 17:36,11/11/2022 23:17
+1417,561,Viral Promoção Digital,Influenciadores,708.24,0,1/26/2015 5:06,4/27/2015 5:11
+1418,115,Alvo Impacto Inovação,Google Ads,619.78,0,12/21/2017 0:22,4/3/2018 11:20
+1419,960,Direta Promoção Digital,Email Marketing,774.63,0,3/18/2018 0:46,10/23/2018 11:05
+1420,758,Viral Impacto Nacional,Influenciadores,671.3,0,1/11/2019 11:35,10/25/2019 6:00
+1421,655,Clássica Promoção Online,TV,687.3,0,10/5/2023 6:43,10/4/2024 11:11
+1422,526,Conectada Campanha Contemporânea,Redes Sociais,599.78,0,10/8/2021 7:44,5/20/2022 9:39
+1423,790,Alvo Campanha Gourmet,Google Ads,622.66,0,8/3/2014 15:11,2/21/2015 12:41
+1424,830,Direta Campanha Tradicional,Email Marketing,708.25,0,4/29/2022 22:22,9/23/2022 22:54
+1425,800,Alvo Promoção Ecológica,Google Ads,624.49,0,1/22/2015 23:35,9/23/2015 1:22
+1426,286,Viral Promoção Tecnológica,Influenciadores,335.92,0,12/12/2018 9:22,10/21/2019 23:12
+1427,227,Conectada Campanha Local,Redes Sociais,313.84,0,1/18/2018 6:22,5/3/2018 17:55
+1428,461,Conectada Campanha Nacional,Redes Sociais,547.92,0,8/29/2023 16:48,3/22/2024 9:16
+1429,343,Clássica Promoção Cultural,TV,814.84,0,6/18/2019 5:49,8/17/2019 10:53
+1430,556,Alvo Impacto Online,Google Ads,607.64,0,5/25/2020 18:07,1/15/2021 13:35
+1431,578,Direta Impacto Artística,Email Marketing,497.4,0,10/23/2015 0:30,12/25/2015 1:39
+1432,646,Alvo Campanha Digital,Google Ads,446.67,0,5/5/2017 15:33,11/21/2017 11:34
+1433,153,Conectada Campanha Online,Redes Sociais,412.73,0,7/1/2019 15:12,3/16/2020 3:44
+1434,515,Clássica Campanha Digital,TV,598.47,0,5/22/2024 13:11,9/11/2024 1:07
+1435,204,Direta Impacto Gourmet,Email Marketing,679.89,0,5/16/2021 5:10,12/2/2021 20:56
+1436,961,Clássica Impacto Gourmet,TV,235.76,0,8/13/2014 2:11,5/17/2015 6:39
+1437,554,Viral Impacto Gourmet,Influenciadores,793.69,0,6/11/2019 21:43,5/18/2020 23:15
+1438,130,Alvo Impacto Inovação,Google Ads,657.01,0,7/30/2023 17:19,12/13/2023 10:41
+1439,170,Viral Campanha Global,Influenciadores,800.47,0,3/14/2023 8:07,1/11/2024 21:38
+1440,114,Conectada Campanha Rural,Redes Sociais,444.5,0,1/25/2016 17:35,10/30/2016 6:07
+1441,132,Conectada Impacto Contemporânea,Redes Sociais,423.44,0,4/12/2020 14:01,7/31/2020 5:15
+1442,267,Direta Campanha Tecnológica,Email Marketing,641.37,0,9/4/2020 16:44,3/15/2021 19:56
+1443,267,Viral Impacto Urbana,Influenciadores,464.54,0,9/15/2019 4:33,12/6/2019 13:27
+1444,305,Clássica Campanha Tecnológica,TV,564.76,0,9/19/2014 15:07,5/29/2015 2:43
+1445,840,Direta Promoção Sustentável,Email Marketing,660.27,0,1/26/2017 16:49,9/14/2017 22:33
+1446,328,Clássica Campanha Inovação,TV,884.6,0,12/3/2014 10:27,1/22/2015 18:07
+1447,489,Alvo Campanha Sustentável,Google Ads,371.81,0,12/12/2024 14:57,3/22/2025 1:36
+1448,305,Alvo Impacto Digital,Google Ads,479.93,0,2/17/2018 13:16,5/16/2018 5:58
+1449,26,Viral Impacto De Luxo,Influenciadores,836.81,0,6/26/2022 9:20,12/22/2022 4:00
+1450,638,Clássica Promoção Inovação,TV,370.22,0,6/28/2014 9:02,9/19/2014 16:27
+1451,36,Direta Campanha Tradicional,Email Marketing,391.51,0,7/16/2023 19:05,11/3/2023 4:06
+1452,915,Direta Campanha Local,Email Marketing,798.91,0,9/29/2021 17:49,11/21/2021 1:15
+1453,52,Direta Campanha Tradicional,Email Marketing,800.16,0,3/16/2018 2:22,7/13/2018 0:33
+1454,613,Alvo Promoção Global,Google Ads,990.8,0,5/26/2022 11:47,1/15/2023 18:36
+1455,253,Direta Promoção Vintage,Email Marketing,638.06,0,1/27/2017 6:39,11/24/2017 4:46
+1456,142,Conectada Campanha Fitness,Redes Sociais,906.99,0,4/20/2015 13:19,11/16/2015 20:07
+1457,190,Direta Promoção Nacional,Email Marketing,223.41,0,1/31/2017 23:21,2/21/2017 20:01
+1458,558,Direta Impacto Online,Email Marketing,522.57,0,1/13/2017 22:56,3/18/2017 10:30
+1459,464,Viral Campanha Urbana,Influenciadores,401.37,0,9/30/2015 21:51,5/14/2016 10:18
+1460,921,Conectada Impacto Tradicional,Redes Sociais,790.82,0,11/10/2015 20:45,10/22/2016 16:22
+1461,557,Clássica Promoção Clássica,TV,760.84,0,1/6/2014 11:18,2/17/2014 9:59
+1462,927,Clássica Promoção Urbana,TV,435.3,0,10/3/2022 0:16,1/15/2023 19:30
+1463,443,Direta Promoção Retro,Email Marketing,866.08,0,10/11/2016 12:02,8/13/2017 7:29
+1464,38,Alvo Impacto Familiar,Google Ads,325.95,0,12/16/2023 1:37,9/9/2024 7:52
+1465,189,Viral Promoção Tradicional,Influenciadores,973.66,0,12/17/2018 19:31,4/15/2019 2:16
+1466,887,Direta Promoção Retro,Email Marketing,328.48,0,4/26/2022 23:25,10/29/2022 16:18
+1467,61,Clássica Promoção Digital,TV,861,0,5/4/2017 9:22,4/28/2018 19:25
+1468,368,Direta Promoção Nacional,Email Marketing,871.78,0,7/10/2015 4:11,12/5/2015 3:20
+1469,509,Direta Impacto Inovação,Email Marketing,683.02,0,7/6/2024 2:26,12/9/2024 14:41
+1470,749,Viral Impacto Fitness,Influenciadores,549.83,0,11/9/2014 1:18,6/3/2015 14:21
+1471,24,Direta Impacto Contemporânea,Email Marketing,231.8,0,1/6/2015 12:38,12/18/2015 9:51
+1472,301,Alvo Promoção Vintage,Google Ads,539.79,0,8/9/2022 23:07,6/12/2023 20:29
+1473,706,Alvo Promoção Fitness,Google Ads,456.42,0,1/1/2022 15:44,2/13/2022 19:57
+1474,550,Viral Promoção Cultural,Influenciadores,680.21,0,5/26/2021 14:19,6/14/2021 13:28
+1475,788,Clássica Impacto Ecológica,TV,528.23,0,6/23/2017 15:04,7/24/2017 23:23
+1476,971,Clássica Promoção De Luxo,TV,236.16,0,3/23/2023 10:02,10/6/2023 22:02
+1477,210,Alvo Impacto Rural,Google Ads,609.57,0,7/22/2024 0:08,10/17/2024 22:44
+1478,647,Clássica Promoção Tradicional,TV,676.05,0,3/5/2023 3:31,9/3/2023 2:51
+1479,913,Conectada Promoção Vintage,Redes Sociais,248.19,0,1/12/2023 16:58,6/11/2023 12:57
+1480,301,Alvo Impacto Contemporânea,Google Ads,752,0,8/16/2019 20:41,5/1/2020 15:27
+1481,385,Conectada Promoção Clássica,Redes Sociais,699.06,0,4/25/2021 3:14,7/9/2021 4:12
+1482,918,Conectada Impacto Vintage,Redes Sociais,654.46,0,1/24/2014 0:22,2/16/2014 11:16
+1483,162,Direta Campanha Online,Email Marketing,790.64,0,1/16/2016 12:02,10/9/2016 16:26
+1484,212,Conectada Impacto Local,Redes Sociais,884.14,0,4/17/2019 14:34,8/5/2019 13:54
+1485,225,Conectada Impacto Clássica,Redes Sociais,934.14,0,7/21/2022 4:35,4/2/2023 17:33
+1486,244,Conectada Campanha Urbana,Redes Sociais,576.02,0,9/28/2021 17:59,5/13/2022 8:51
+1487,523,Viral Campanha Fitness,Influenciadores,631.43,0,5/3/2019 20:54,10/24/2019 23:50
+1488,737,Clássica Campanha Local,TV,556.43,0,3/18/2021 17:49,6/4/2021 2:55
+1489,93,Alvo Campanha Retro,Google Ads,868.74,0,11/29/2014 10:11,11/25/2015 22:38
+1490,378,Viral Impacto Vintage,Influenciadores,270.46,0,11/20/2017 5:50,1/19/2018 16:07
+1491,463,Viral Promoção Artística,Influenciadores,419.22,0,11/6/2024 6:16,10/31/2025 16:01
+1492,99,Clássica Impacto Tradicional,TV,558.43,0,10/18/2020 19:18,12/28/2020 17:22
+1493,844,Alvo Promoção Tecnológica,Google Ads,851.08,0,7/29/2019 14:14,2/2/2020 22:31
+1494,143,Viral Campanha De Luxo,Influenciadores,538.29,0,2/11/2016 19:47,12/8/2016 3:59
+1495,114,Clássica Promoção Tradicional,TV,633.82,0,5/18/2024 23:02,11/9/2024 0:48
+1496,861,Conectada Promoção Contemporânea,Redes Sociais,667.04,0,12/5/2014 23:57,11/11/2015 15:58
+1497,539,Direta Impacto Global,Email Marketing,618.88,0,12/3/2022 19:16,7/6/2023 19:20
+1498,315,Conectada Campanha Gourmet,Redes Sociais,584.57,0,6/13/2018 12:08,5/23/2019 7:39
+1499,23,Alvo Campanha Tecnológica,Google Ads,556.7,0,10/1/2019 14:24,11/30/2019 23:00
+1500,894,Clássica Impacto Artística,TV,784.37,0,10/27/2014 4:08,2/15/2015 23:39
+1501,199,Conectada Impacto Tecnológica,Redes Sociais,535.85,0,9/2/2021 4:49,3/13/2022 23:06
+1502,659,Viral Campanha Contemporânea,Influenciadores,616.63,0,8/9/2019 2:28,4/15/2020 18:14
+1503,128,Alvo Impacto Desportiva,Google Ads,406.27,0,11/17/2022 9:13,1/20/2023 14:08
+1504,337,Viral Promoção Global,Influenciadores,633.87,0,3/6/2018 18:25,9/7/2018 7:17
+1505,271,Direta Impacto Digital,Email Marketing,281.14,0,9/26/2021 23:12,1/14/2022 16:13
+1506,37,Direta Promoção Vintage,Email Marketing,314.99,0,9/22/2023 6:00,1/28/2024 18:48
+1507,785,Direta Campanha Inovação,Email Marketing,225.58,0,12/3/2018 13:58,2/16/2019 16:36
+1508,40,Alvo Campanha Contemporânea,Google Ads,484.67,0,12/2/2023 3:38,1/17/2024 10:22
+1509,891,Alvo Campanha Global,Google Ads,697.15,0,1/8/2019 10:47,9/22/2019 13:36
+1510,744,Conectada Promoção Online,Redes Sociais,679.13,0,8/11/2016 3:43,6/2/2017 12:59
+1511,204,Direta Impacto Sustentável,Email Marketing,278.75,0,9/12/2018 9:46,3/20/2019 12:59
+1512,814,Viral Promoção Familiar,Influenciadores,819.36,0,3/14/2016 2:26,4/28/2016 12:42
+1513,793,Alvo Promoção Vintage,Google Ads,375.96,0,8/10/2023 4:39,1/11/2024 8:55
+1514,899,Conectada Impacto Tradicional,Redes Sociais,642.31,0,9/16/2024 17:55,1/24/2025 18:39
+1515,635,Conectada Impacto Global,Redes Sociais,825.75,0,8/17/2019 4:32,2/18/2020 0:29
+1516,508,Clássica Campanha Familiar,TV,899.28,0,10/21/2017 20:18,9/17/2018 13:47
+1517,505,Direta Promoção Fitness,Email Marketing,717.22,0,9/9/2018 5:51,8/7/2019 10:40
+1518,508,Conectada Campanha Sustentável,Redes Sociais,806.84,0,2/15/2018 6:28,9/25/2018 5:52
+1519,904,Direta Campanha Urbana,Email Marketing,785.96,0,9/6/2021 17:21,9/21/2021 19:56
+1520,995,Direta Impacto Artística,Email Marketing,705.66,0,8/2/2015 18:00,9/26/2015 22:38
+1521,885,Direta Promoção Retro,Email Marketing,268.23,0,11/23/2020 17:30,9/25/2021 11:30
+1522,130,Clássica Campanha Tecnológica,TV,792.57,0,6/3/2020 16:57,2/15/2021 18:43
+1523,991,Alvo Campanha Local,Google Ads,947.02,0,9/11/2017 21:06,1/19/2018 23:14
+1524,798,Alvo Impacto Sustentável,Google Ads,997.22,0,2/8/2018 17:37,6/10/2018 14:32
+1525,745,Viral Campanha Online,Influenciadores,673.32,0,1/16/2021 18:22,6/3/2021 19:05
+1526,917,Viral Promoção Cultural,Influenciadores,791.3,0,11/4/2020 13:42,6/27/2021 16:28
+1527,202,Conectada Impacto Digital,Redes Sociais,721.79,0,7/10/2017 19:00,4/6/2018 8:47
+1528,404,Viral Campanha Vintage,Influenciadores,968.43,0,8/18/2018 14:12,3/30/2019 21:49
+1529,350,Clássica Campanha Vintage,TV,438.59,0,10/1/2020 16:32,1/12/2021 15:12
+1530,935,Viral Campanha Inovação,Influenciadores,317.74,0,7/17/2017 13:01,11/23/2017 1:31
+1531,452,Alvo Impacto Sustentável,Google Ads,705.05,0,7/29/2019 0:08,10/5/2019 18:21
+1532,709,Direta Promoção Artística,Email Marketing,368.43,0,12/7/2021 19:28,1/28/2022 2:54
+1533,754,Clássica Campanha Retro,TV,350.38,0,8/22/2020 0:53,12/22/2020 16:51
+1534,664,Clássica Impacto Retro,TV,679.73,0,11/29/2022 14:31,12/20/2022 9:50
+1535,253,Alvo Promoção Tradicional,Google Ads,745.5,0,6/6/2022 18:11,10/28/2022 17:25
+1536,832,Conectada Campanha Familiar,Redes Sociais,763.78,0,10/27/2014 5:19,10/14/2015 11:28
+1537,597,Direta Promoção Clássica,Email Marketing,872.04,0,3/6/2016 4:39,11/14/2016 8:20
+1538,364,Clássica Campanha Retro,TV,338.63,0,12/22/2015 13:22,3/28/2016 20:57
+1539,205,Clássica Campanha Contemporânea,TV,535.85,0,4/12/2018 12:57,3/26/2019 9:50
+1540,141,Clássica Impacto Fitness,TV,483.31,0,5/17/2019 12:01,6/22/2019 22:28
+1541,647,Direta Promoção Gourmet,Email Marketing,381.54,0,9/29/2024 15:50,8/25/2025 13:41
+1542,939,Alvo Campanha Tradicional,Google Ads,973.97,0,5/20/2019 5:45,2/20/2020 1:20
+1543,543,Direta Promoção Contemporânea,Email Marketing,265.64,0,1/11/2020 17:00,10/15/2020 17:10
+1544,650,Viral Impacto Global,Influenciadores,387.21,0,12/8/2022 23:03,1/30/2023 5:41
+1545,12,Direta Promoção Sustentável,Email Marketing,392.07,0,12/6/2024 10:00,6/25/2025 10:40
+1546,843,Conectada Promoção Ecológica,Redes Sociais,336.94,0,4/20/2014 16:36,11/4/2014 1:52
+1547,524,Conectada Promoção Desportiva,Redes Sociais,722.23,0,5/6/2017 10:32,4/8/2018 7:04
+1548,46,Alvo Promoção Nacional,Google Ads,781.24,0,1/22/2016 3:47,4/2/2016 18:15
+1549,234,Alvo Campanha Tecnológica,Google Ads,429.1,0,5/13/2024 23:01,2/6/2025 10:36
+1550,237,Clássica Promoção Vintage,TV,619.04,0,7/18/2015 22:11,4/14/2016 23:26
+1551,299,Conectada Impacto Gourmet,Redes Sociais,274.35,0,4/17/2018 21:07,1/14/2019 3:07
+1552,815,Conectada Campanha Familiar,Redes Sociais,934.77,0,10/30/2019 6:10,3/24/2020 3:12
+1553,767,Alvo Impacto De Luxo,Google Ads,241.97,0,11/30/2020 15:04,1/5/2021 3:43
+1554,598,Direta Campanha Urbana,Email Marketing,477.31,0,5/13/2015 22:11,6/25/2015 14:02
+1555,498,Clássica Promoção Digital,TV,312.29,0,7/12/2019 22:27,2/18/2020 8:20
+1556,757,Viral Impacto Ecológica,Influenciadores,872.61,0,11/6/2023 9:07,12/8/2023 19:16
+1557,629,Clássica Promoção Retro,TV,846.61,0,7/20/2016 9:59,4/15/2017 0:10
+1558,190,Conectada Promoção De Luxo,Redes Sociais,291.6,0,10/6/2020 22:31,1/14/2021 3:55
+1559,389,Conectada Impacto Vintage,Redes Sociais,584.44,0,8/13/2023 21:59,2/5/2024 17:27
+1560,725,Clássica Impacto Desportiva,TV,732.51,0,8/19/2014 9:34,8/13/2015 5:49
+1561,114,Conectada Campanha Sustentável,Redes Sociais,368.92,0,11/27/2022 23:41,7/30/2023 22:54
+1562,498,Conectada Campanha Contemporânea,Redes Sociais,872.62,0,2/18/2019 21:57,12/6/2019 19:11
+1563,98,Direta Impacto Retro,Email Marketing,439.3,0,10/28/2022 23:24,6/8/2023 9:33
+1564,138,Conectada Campanha Cultural,Redes Sociais,370.44,0,5/15/2021 8:50,4/28/2022 23:13
+1565,619,Alvo Promoção Contemporânea,Google Ads,653.56,0,5/29/2015 4:22,8/4/2015 16:46
+1566,486,Viral Campanha Clássica,Influenciadores,989.18,0,7/12/2019 4:43,1/21/2020 6:24
+1567,134,Viral Campanha Artística,Influenciadores,989.67,0,7/27/2017 1:18,11/30/2017 8:12
+1568,405,Viral Promoção Familiar,Influenciadores,815.5,0,10/22/2014 15:38,8/19/2015 18:00
+1569,150,Alvo Impacto Cultural,Google Ads,421.18,0,3/21/2022 3:28,7/21/2022 3:51
+1570,66,Conectada Promoção Gourmet,Redes Sociais,782.86,0,9/5/2016 19:36,9/1/2017 19:49
+1571,594,Conectada Campanha De Luxo,Redes Sociais,517.17,0,12/28/2015 8:08,6/20/2016 22:56
+1572,326,Alvo Campanha Global,Google Ads,296.94,0,6/29/2014 1:46,11/21/2014 12:26
+1573,259,Alvo Impacto Ecológica,Google Ads,532.04,0,3/5/2014 18:18,10/24/2014 15:32
+1574,86,Clássica Impacto Ecológica,TV,555.52,0,12/15/2021 10:31,5/26/2022 11:46
+1575,95,Viral Campanha Global,Influenciadores,655.13,0,9/23/2015 1:09,8/8/2016 9:59
+1576,200,Conectada Promoção Global,Redes Sociais,880.28,0,7/5/2023 7:59,3/10/2024 1:17
+1577,185,Conectada Campanha Urbana,Redes Sociais,988.44,0,9/10/2021 18:13,3/31/2022 21:37
+1578,729,Viral Impacto Familiar,Influenciadores,286.53,0,12/21/2016 19:53,10/12/2017 6:01
+1579,573,Conectada Promoção Global,Redes Sociais,534.42,0,8/26/2020 2:50,2/19/2021 10:46
+1580,25,Alvo Impacto Clássica,Google Ads,892.66,0,5/13/2023 18:09,11/14/2023 6:36
+1581,102,Clássica Campanha Desportiva,TV,334.78,0,11/13/2022 17:07,3/15/2023 8:04
+1582,95,Clássica Impacto Contemporânea,TV,893.24,0,6/22/2023 10:30,2/5/2024 12:42
+1583,739,Conectada Promoção Inovação,Redes Sociais,726.87,0,8/21/2019 14:02,6/2/2020 23:17
+1584,43,Conectada Campanha Online,Redes Sociais,399.43,0,10/13/2023 11:12,3/27/2024 6:18
+1585,453,Direta Impacto Fitness,Email Marketing,758.8,0,6/24/2018 19:20,9/2/2018 12:34
+1586,12,Direta Promoção Cultural,Email Marketing,368.41,0,10/9/2014 16:19,4/16/2015 6:19
+1587,170,Conectada Promoção Inovação,Redes Sociais,946.01,0,12/24/2023 14:46,5/17/2024 22:41
+1588,712,Viral Promoção Ecológica,Influenciadores,753.36,0,2/26/2020 9:12,4/29/2020 14:23
+1589,255,Clássica Campanha Artística,TV,904.52,0,10/23/2016 2:31,1/9/2017 18:25
+1590,898,Conectada Impacto Artística,Redes Sociais,884.45,0,1/16/2017 1:17,2/3/2017 21:57
+1591,729,Conectada Promoção Ecológica,Redes Sociais,725.99,0,8/6/2014 9:28,6/2/2015 19:26
+1592,580,Direta Promoção Digital,Email Marketing,974.43,0,7/6/2022 9:02,1/20/2023 14:53
+1593,938,Direta Promoção Urbana,Email Marketing,603.44,0,6/4/2020 8:05,9/7/2020 5:36
+1594,716,Direta Campanha Urbana,Email Marketing,303.67,0,4/16/2017 10:48,9/28/2017 10:04
+1595,976,Clássica Impacto Digital,TV,672.24,0,10/14/2017 19:21,6/20/2018 5:37
+1596,732,Clássica Promoção Tradicional,TV,876.96,0,5/11/2020 5:40,9/22/2020 13:16
+1597,570,Conectada Impacto Global,Redes Sociais,390.39,0,7/31/2021 12:04,12/29/2021 17:20
+1598,615,Clássica Campanha Online,TV,406.43,0,3/1/2017 8:01,7/2/2017 13:37
+1599,911,Direta Campanha Retro,Email Marketing,324.74,0,9/7/2017 14:39,11/15/2017 16:50
+1600,375,Viral Impacto Ecológica,Influenciadores,694.96,0,12/2/2015 12:55,1/8/2016 0:41
+1601,759,Alvo Campanha Fitness,Google Ads,956.94,0,4/25/2019 11:56,4/21/2020 3:37
+1602,102,Direta Promoção De Luxo,Email Marketing,260.05,0,5/25/2023 6:35,9/25/2023 15:54
+1603,549,Viral Impacto Global,Influenciadores,480.42,0,2/13/2023 4:15,12/7/2023 6:12
+1604,821,Clássica Impacto Ecológica,TV,793.96,0,1/12/2021 14:52,8/10/2021 21:58
+1605,599,Direta Promoção Fitness,Email Marketing,639.51,0,5/15/2015 7:41,12/7/2015 18:43
+1606,192,Viral Campanha Vintage,Influenciadores,213.96,0,10/23/2018 14:43,2/20/2019 0:38
+1607,784,Clássica Campanha Nacional,TV,746.21,0,6/27/2017 4:56,5/20/2018 9:27
+1608,369,Alvo Impacto Fitness,Google Ads,718.44,0,12/4/2024 4:05,11/29/2025 15:44
+1609,309,Alvo Campanha Fitness,Google Ads,762.69,0,6/29/2024 4:45,4/7/2025 11:24
+1610,931,Direta Impacto Online,Email Marketing,325.12,0,12/10/2018 5:22,10/29/2019 1:56
+1611,362,Alvo Promoção Vintage,Google Ads,637.96,0,9/16/2020 22:27,3/4/2021 22:51
+1612,753,Clássica Impacto Vintage,TV,437.13,0,12/8/2019 22:41,1/24/2020 9:41
+1613,377,Conectada Campanha Rural,Redes Sociais,777.08,0,2/5/2024 7:22,5/22/2024 14:26
+1614,256,Conectada Campanha Local,Redes Sociais,888.22,0,12/21/2017 13:21,4/15/2018 21:18
+1615,37,Viral Campanha Contemporânea,Influenciadores,432.87,0,3/14/2019 2:19,4/23/2019 14:36
+1616,481,Direta Impacto Fitness,Email Marketing,438.25,0,10/13/2017 15:28,3/20/2018 1:38
+1617,266,Direta Campanha Ecológica,Email Marketing,472.2,0,3/7/2021 18:06,9/21/2021 22:17
+1618,431,Clássica Impacto Rural,TV,498.15,0,10/11/2020 16:34,12/24/2020 6:44
+1619,899,Alvo Promoção Desportiva,Google Ads,616.65,0,12/10/2015 14:22,12/5/2016 3:28
+1620,971,Clássica Promoção De Luxo,TV,684.58,0,5/5/2018 18:34,1/9/2019 20:11
+1621,664,Viral Campanha Desportiva,Influenciadores,865.9,0,4/2/2017 15:07,6/26/2017 5:17
+1622,657,Clássica Campanha De Luxo,TV,821.67,0,8/19/2014 0:08,4/17/2015 7:01
+1623,713,Conectada Impacto Rural,Redes Sociais,968.13,0,1/24/2014 23:01,3/10/2014 10:15
+1624,182,Conectada Promoção Digital,Redes Sociais,565,0,6/18/2019 22:03,1/10/2020 2:00
+1625,65,Direta Impacto Sustentável,Email Marketing,312.34,0,1/8/2020 16:08,4/19/2020 12:13
+1626,943,Viral Promoção Tecnológica,Influenciadores,752.67,0,10/15/2018 2:41,6/17/2019 17:31
+1627,278,Alvo Impacto Retro,Google Ads,759.48,0,2/15/2016 19:14,9/1/2016 12:42
+1628,632,Direta Campanha Ecológica,Email Marketing,231.12,0,3/4/2023 16:47,6/6/2023 10:34
+1629,308,Conectada Promoção Rural,Redes Sociais,786.5,0,9/2/2015 20:50,6/26/2016 20:46
+1630,118,Conectada Promoção Artística,Redes Sociais,787.64,0,5/17/2014 0:38,4/17/2015 14:43
+1631,210,Alvo Campanha Cultural,Google Ads,796.07,0,6/23/2023 19:25,12/13/2023 15:10
+1632,19,Conectada Promoção Local,Redes Sociais,329.98,0,11/22/2018 5:06,3/3/2019 1:13
+1633,29,Viral Promoção Clássica,Influenciadores,963.67,0,4/12/2021 23:18,1/13/2022 11:35
+1634,964,Alvo Promoção Familiar,Google Ads,437.88,0,3/24/2014 11:02,3/8/2015 15:44
+1635,524,Clássica Promoção Artística,TV,842.46,0,8/19/2023 12:54,4/29/2024 0:52
+1636,191,Viral Promoção Inovação,Influenciadores,520.99,0,10/1/2020 4:48,2/21/2021 15:44
+1637,407,Direta Impacto Contemporânea,Email Marketing,793.76,0,7/27/2023 0:05,1/27/2024 18:00
+1638,140,Direta Campanha Gourmet,Email Marketing,744.21,0,11/7/2016 19:49,4/14/2017 4:15
+1639,329,Conectada Campanha Inovação,Redes Sociais,247.21,0,12/5/2018 19:14,3/9/2019 5:42
+1640,133,Clássica Impacto De Luxo,TV,929.45,0,10/8/2022 7:58,7/20/2023 12:19
+1641,189,Clássica Impacto Vintage,TV,520.96,0,7/20/2015 22:44,12/29/2015 19:28
+1642,256,Direta Promoção Local,Email Marketing,707.28,0,11/18/2023 12:31,9/12/2024 7:31
+1643,293,Viral Campanha Familiar,Influenciadores,421.99,0,5/14/2018 13:39,7/9/2018 1:09
+1644,450,Viral Campanha Sustentável,Influenciadores,214.61,0,7/2/2014 13:12,5/5/2015 8:38
+1645,233,Clássica Promoção Retro,TV,611.36,0,9/6/2020 7:53,10/22/2020 5:08
+1646,949,Viral Impacto De Luxo,Influenciadores,470.92,0,8/25/2014 9:57,7/11/2015 18:37
+1647,853,Direta Impacto Rural,Email Marketing,577.35,0,9/14/2020 23:34,10/22/2020 9:21
+1648,970,Clássica Impacto Tecnológica,TV,207.94,0,12/20/2021 6:02,1/20/2022 1:31
+1649,312,Clássica Campanha Global,TV,407.03,0,3/17/2016 6:39,8/29/2016 7:04
+1650,202,Viral Promoção Global,Influenciadores,299.45,0,11/20/2020 12:03,8/1/2021 6:07
+1651,4,Clássica Impacto Desportiva,TV,754.31,1314,4/20/2023 11:16,5/15/2023 19:20
+1652,886,Conectada Impacto Fitness,Redes Sociais,421.83,0,10/16/2015 11:42,9/17/2016 2:57
+1653,756,Clássica Impacto Ecológica,TV,664.87,0,11/3/2016 4:08,2/23/2017 6:07
+1654,651,Direta Campanha Clássica,Email Marketing,515.31,0,4/15/2024 1:49,9/15/2024 18:49
+1655,987,Viral Campanha Sustentável,Influenciadores,717.12,0,7/28/2021 15:41,6/25/2022 10:33
+1656,290,Conectada Campanha Fitness,Redes Sociais,402.62,0,2/1/2015 17:30,1/8/2016 19:51
+1657,770,Alvo Campanha De Luxo,Google Ads,208.61,0,9/6/2022 20:43,11/2/2022 0:35
+1658,490,Alvo Impacto Vintage,Google Ads,989.8,0,8/21/2017 10:10,10/27/2017 18:44
+1659,654,Conectada Impacto Tradicional,Redes Sociais,398.39,0,1/22/2017 11:47,3/27/2017 3:38
+1660,561,Clássica Campanha Rural,TV,809.58,0,3/29/2018 3:12,2/2/2019 0:26
+1661,696,Clássica Impacto Familiar,TV,336.23,0,9/2/2018 20:54,1/19/2019 10:20
+1662,948,Viral Campanha Retro,Influenciadores,936.04,0,9/13/2016 17:03,2/13/2017 10:37
+1663,785,Clássica Campanha Retro,TV,961.05,0,4/14/2016 9:03,3/28/2017 19:57
+1664,602,Alvo Promoção Artística,Google Ads,201.32,0,7/27/2023 18:38,2/4/2024 23:04
+1665,10,Clássica Campanha Fitness,TV,768.21,0,10/15/2024 7:43,10/5/2025 6:35
+1666,330,Viral Promoção Global,Influenciadores,278.02,0,6/13/2015 22:46,12/4/2015 20:07
+1667,546,Conectada Impacto Cultural,Redes Sociais,282.28,0,4/22/2021 3:54,6/26/2021 14:54
+1668,22,Alvo Campanha Artística,Google Ads,580.34,0,3/15/2014 7:28,12/23/2014 14:30
+1669,556,Alvo Promoção Sustentável,Google Ads,545.47,0,7/14/2017 19:56,9/21/2017 1:04
+1670,644,Direta Promoção Global,Email Marketing,229.7,0,6/8/2018 15:24,7/20/2018 3:06
+1671,763,Clássica Campanha Tecnológica,TV,664.38,0,11/22/2015 0:10,2/25/2016 2:51
+1672,700,Clássica Campanha Desportiva,TV,866.59,0,3/12/2020 7:20,10/13/2020 19:13
+1673,431,Conectada Promoção Vintage,Redes Sociais,383.76,0,10/18/2022 1:39,12/15/2022 10:46
+1674,477,Clássica Campanha De Luxo,TV,789.8,0,9/4/2019 19:50,4/19/2020 20:55
+1675,444,Alvo Promoção Cultural,Google Ads,570.99,0,9/25/2015 20:23,2/6/2016 21:31
+1676,87,Direta Promoção Digital,Email Marketing,267.47,0,9/22/2021 4:33,5/24/2022 2:27
+1677,316,Viral Promoção Cultural,Influenciadores,993.45,0,11/7/2022 23:56,3/7/2023 16:31
+1678,585,Viral Impacto Local,Influenciadores,297.49,0,9/5/2021 3:07,5/12/2022 13:06
+1679,523,Viral Impacto De Luxo,Influenciadores,409.99,0,4/13/2017 9:44,1/24/2018 0:14
+1680,322,Alvo Impacto Inovação,Google Ads,548.53,0,1/15/2014 6:10,4/18/2014 8:43
+1681,768,Direta Impacto Retro,Email Marketing,847.09,0,3/31/2019 13:07,6/3/2019 6:49
+1682,504,Direta Impacto Cultural,Email Marketing,911.41,0,10/5/2014 6:18,5/17/2015 10:22
+1683,468,Conectada Impacto Tradicional,Redes Sociais,780.2,0,2/9/2020 9:02,9/28/2020 23:17
+1684,344,Viral Impacto Local,Influenciadores,569.48,0,6/25/2019 19:46,6/5/2020 0:45
+1685,619,Conectada Promoção Fitness,Redes Sociais,587.24,0,11/2/2014 23:22,9/3/2015 21:13
+1686,222,Viral Promoção Contemporânea,Influenciadores,862.63,0,7/25/2021 23:39,1/10/2022 16:11
+1687,233,Conectada Campanha Retro,Redes Sociais,546.2,0,11/2/2016 14:26,10/15/2017 9:59
+1688,655,Conectada Impacto Sustentável,Redes Sociais,839.28,0,7/1/2019 18:21,2/15/2020 14:45
+1689,402,Alvo Impacto Nacional,Google Ads,446.83,0,9/20/2018 10:02,12/7/2018 11:44
+1690,690,Conectada Campanha Tradicional,Redes Sociais,571.77,0,4/22/2019 21:56,8/5/2019 16:03
+1691,195,Clássica Promoção Online,TV,517.57,0,10/16/2016 5:40,2/25/2017 6:46
+1692,389,Alvo Impacto Tecnológica,Google Ads,454.68,0,4/22/2015 3:07,12/19/2015 10:26
+1693,950,Alvo Promoção Vintage,Google Ads,852.42,0,8/4/2024 6:21,5/5/2025 22:28
+1694,356,Clássica Campanha Digital,TV,759.62,0,12/8/2015 7:31,12/5/2016 5:56
+1695,239,Viral Impacto Global,Influenciadores,762.38,0,5/8/2019 10:51,1/8/2020 23:27
+1696,694,Clássica Campanha Digital,TV,312.26,0,2/10/2017 22:57,9/4/2017 21:28
+1697,818,Direta Promoção Fitness,Email Marketing,370.19,0,10/10/2014 22:17,4/11/2015 2:42
+1698,83,Clássica Promoção Local,TV,508.43,0,5/13/2024 12:27,10/25/2024 22:01
+1699,324,Alvo Promoção Artística,Google Ads,991.37,0,9/7/2016 21:57,1/29/2017 21:39
+1700,406,Viral Impacto Familiar,Influenciadores,601.2,0,5/6/2021 17:53,11/19/2021 12:23
+1701,167,Direta Campanha Rural,Email Marketing,619.74,0,7/15/2014 22:58,3/7/2015 17:34
+1702,86,Direta Promoção Tecnológica,Email Marketing,584.06,0,2/19/2024 13:15,8/26/2024 13:23
+1703,51,Viral Campanha De Luxo,Influenciadores,521.6,0,2/11/2023 10:56,9/15/2023 7:26
+1704,446,Viral Promoção Nacional,Influenciadores,584.45,0,9/15/2020 6:27,7/29/2021 13:56
+1705,331,Direta Promoção Desportiva,Email Marketing,471.41,0,12/4/2024 18:09,9/3/2025 19:19
+1706,21,Alvo Promoção Artística,Google Ads,267.36,0,2/3/2024 4:26,11/28/2024 16:34
+1707,780,Clássica Impacto Inovação,TV,632.47,0,1/15/2020 2:56,6/28/2020 10:43
+1708,487,Clássica Campanha Digital,TV,875.46,0,2/27/2023 8:56,12/2/2023 8:54
+1709,380,Viral Impacto Vintage,Influenciadores,859.69,0,2/25/2022 11:04,2/20/2023 0:35
+1710,433,Viral Impacto Vintage,Influenciadores,543.55,0,3/28/2024 3:48,1/10/2025 7:07
+1711,855,Conectada Promoção Contemporânea,Redes Sociais,428.58,0,4/30/2016 21:09,4/5/2017 7:59
+1712,128,Conectada Campanha Local,Redes Sociais,396.53,0,8/3/2024 8:20,11/9/2024 0:21
+1713,532,Conectada Impacto Urbana,Redes Sociais,926.22,0,9/10/2024 19:51,7/11/2025 18:09
+1714,119,Direta Campanha Cultural,Email Marketing,806.94,0,5/29/2014 6:32,12/30/2014 17:33
+1715,784,Clássica Impacto Local,TV,544.21,0,9/15/2016 17:45,8/28/2017 12:01
+1716,151,Viral Campanha Online,Influenciadores,326.63,0,1/14/2021 2:37,11/30/2021 19:05
+1717,761,Viral Campanha Tecnológica,Influenciadores,372.65,0,2/13/2023 4:46,4/19/2023 6:22
+1718,548,Alvo Promoção Retro,Google Ads,472.01,0,2/12/2023 14:37,3/1/2023 18:48
+1719,975,Direta Promoção Sustentável,Email Marketing,632.84,0,5/4/2016 23:26,4/11/2017 13:34
+1720,241,Conectada Promoção Local,Redes Sociais,756.73,0,9/26/2022 13:24,6/29/2023 22:58
+1721,161,Viral Impacto Tecnológica,Influenciadores,700.59,0,2/1/2021 19:27,5/13/2021 10:22
+1722,468,Alvo Impacto Sustentável,Google Ads,437.15,0,3/30/2017 11:29,2/17/2018 8:28
+1723,434,Clássica Campanha Rural,TV,809.8,0,4/7/2020 22:55,5/1/2020 22:00
+1724,809,Clássica Campanha Rural,TV,326.39,0,10/2/2015 15:13,2/26/2016 19:08
+1725,794,Direta Campanha De Luxo,Email Marketing,759.19,0,4/28/2023 8:16,4/11/2024 11:47
+1726,810,Direta Impacto Vintage,Email Marketing,312.96,0,2/25/2024 5:53,1/28/2025 0:02
+1727,941,Viral Impacto Sustentável,Influenciadores,708.54,0,11/3/2017 23:36,12/13/2017 18:04
+1728,833,Alvo Impacto Global,Google Ads,438.05,0,4/22/2016 10:31,8/5/2016 11:54
+1729,432,Direta Impacto Inovação,Email Marketing,485.91,0,3/13/2014 14:54,2/23/2015 3:04
+1730,375,Direta Impacto Global,Email Marketing,250.57,0,8/22/2020 12:30,4/8/2021 8:47
+1731,193,Conectada Campanha Global,Redes Sociais,204.58,0,7/28/2020 11:31,5/3/2021 22:17
+1732,423,Clássica Impacto Urbana,TV,276.08,0,4/6/2014 5:24,6/14/2014 0:16
+1733,835,Viral Campanha Desportiva,Influenciadores,817.96,0,4/4/2019 1:29,8/8/2019 11:09
+1734,770,Alvo Campanha Fitness,Google Ads,576.53,0,11/17/2014 20:44,9/20/2015 0:49
+1735,308,Viral Promoção Digital,Influenciadores,908.82,0,7/4/2016 8:04,10/6/2016 17:43
+1736,346,Viral Impacto Familiar,Influenciadores,297.96,0,3/5/2018 11:39,9/12/2018 23:51
+1737,709,Direta Impacto Clássica,Email Marketing,566.83,0,4/30/2020 15:10,1/2/2021 4:29
+1738,277,Direta Campanha Rural,Email Marketing,913.23,0,5/22/2017 16:15,7/19/2017 9:17
+1739,904,Conectada Impacto Cultural,Redes Sociais,598.87,0,4/14/2014 5:38,6/14/2014 13:02
+1740,14,Direta Promoção Tradicional,Email Marketing,394.33,0,12/30/2020 4:39,10/2/2021 10:32
+1741,841,Conectada Campanha Fitness,Redes Sociais,673.55,0,5/9/2017 19:20,12/18/2017 1:06
+1742,28,Clássica Impacto Global,TV,557.17,0,12/18/2014 10:51,6/20/2015 9:06
+1743,551,Clássica Promoção Sustentável,TV,486.24,0,4/19/2019 20:36,3/26/2020 19:33
+1744,333,Alvo Campanha Tradicional,Google Ads,981.36,0,7/28/2023 17:48,7/21/2024 8:01
+1745,205,Conectada Promoção Rural,Redes Sociais,765.24,0,4/22/2023 1:06,10/21/2023 7:28
+1746,276,Conectada Campanha Clássica,Redes Sociais,323.62,0,7/29/2022 16:55,9/27/2022 0:00
+1747,459,Viral Promoção Artística,Influenciadores,428.27,0,5/16/2014 8:35,10/26/2014 17:45
+1748,184,Alvo Impacto Global,Google Ads,379.83,0,3/1/2016 19:30,8/21/2016 22:04
+1749,376,Conectada Campanha Inovação,Redes Sociais,532.39,0,6/25/2023 2:24,12/7/2023 10:36
+1750,191,Viral Promoção Cultural,Influenciadores,373.21,0,3/31/2019 20:51,3/15/2020 8:07
+1751,855,Clássica Impacto Familiar,TV,925.21,0,4/19/2015 2:44,10/12/2015 22:35
+1752,891,Viral Promoção Familiar,Influenciadores,667.91,0,2/14/2023 19:39,9/25/2023 20:06
+1753,977,Conectada Campanha Contemporânea,Redes Sociais,337.36,0,1/30/2014 17:58,12/15/2014 22:07
+1754,812,Conectada Promoção Contemporânea,Redes Sociais,594.46,0,3/27/2021 20:59,12/11/2021 16:07
+1755,447,Conectada Impacto Clássica,Redes Sociais,376.2,0,5/26/2020 21:34,11/22/2020 16:37
+1756,253,Alvo Impacto Tecnológica,Google Ads,802.45,0,3/3/2021 20:31,12/14/2021 13:58
+1757,671,Conectada Promoção Fitness,Redes Sociais,547.94,0,3/19/2019 13:27,9/7/2019 19:57
+1758,977,Direta Promoção Tecnológica,Email Marketing,903.38,0,1/6/2017 12:22,9/13/2017 11:37
+1759,611,Clássica Promoção Tradicional,TV,638.12,0,3/31/2014 13:17,2/11/2015 10:26
+1760,494,Clássica Impacto Online,TV,392.53,0,8/9/2022 19:57,10/5/2022 9:07
+1761,154,Viral Campanha De Luxo,Influenciadores,826.78,0,3/16/2020 12:26,6/27/2020 17:37
+1762,402,Clássica Campanha Global,TV,864.04,0,9/23/2018 17:17,2/20/2019 0:37
+1763,686,Viral Promoção Online,Influenciadores,289.14,0,1/25/2022 14:01,5/26/2022 12:59
+1764,616,Viral Campanha Inovação,Influenciadores,280.69,0,7/25/2022 3:50,5/12/2023 5:56
+1765,903,Alvo Impacto Tradicional,Google Ads,200.24,0,11/1/2022 8:37,9/1/2023 4:55
+1766,590,Conectada Campanha Cultural,Redes Sociais,626.36,0,11/29/2017 19:20,8/13/2018 9:50
+1767,960,Direta Promoção Contemporânea,Email Marketing,845.5,0,3/9/2020 20:47,11/16/2020 4:46
+1768,194,Direta Promoção Familiar,Email Marketing,924.71,0,7/26/2014 3:52,8/26/2014 22:49
+1769,272,Clássica Impacto Contemporânea,TV,448.94,0,5/11/2015 18:55,4/25/2016 11:22
+1770,624,Alvo Impacto Gourmet,Google Ads,474.38,0,2/10/2024 14:41,2/9/2025 20:39
+1771,773,Clássica Promoção Gourmet,TV,245.03,0,4/15/2024 0:26,3/24/2025 5:15
+1772,380,Alvo Campanha Cultural,Google Ads,289.76,0,4/13/2014 10:53,2/17/2015 21:04
+1773,401,Viral Campanha Tecnológica,Influenciadores,947.21,0,1/2/2023 21:28,10/26/2023 20:46
+1774,617,Viral Impacto Desportiva,Influenciadores,705.29,0,3/1/2017 9:07,7/2/2017 13:03
+1775,795,Clássica Campanha Ecológica,TV,958.5,0,10/17/2021 5:53,3/26/2022 17:20
+1776,228,Direta Impacto Cultural,Email Marketing,545.37,0,12/14/2017 20:04,2/9/2018 6:13
+1777,500,Clássica Campanha De Luxo,TV,347.71,0,2/22/2017 1:44,4/12/2017 3:43
+1778,972,Direta Promoção De Luxo,Email Marketing,918.59,0,5/25/2016 10:22,1/20/2017 18:43
+1779,91,Viral Promoção Global,Influenciadores,586.65,0,10/29/2016 11:34,8/4/2017 19:02
+1780,560,Conectada Campanha Tradicional,Redes Sociais,585.77,0,11/11/2024 15:34,7/25/2025 22:01
+1781,911,Alvo Promoção De Luxo,Google Ads,883.61,0,4/4/2024 23:54,6/29/2024 22:01
+1782,958,Clássica Campanha Global,TV,256.07,0,8/18/2021 3:05,1/11/2022 7:08
+1783,515,Viral Impacto Gourmet,Influenciadores,827.04,0,10/21/2022 15:38,12/14/2022 0:36
+1784,637,Conectada Impacto Online,Redes Sociais,669.39,0,1/24/2016 21:12,1/6/2017 12:19
+1785,205,Viral Promoção Tradicional,Influenciadores,486.55,0,1/11/2019 13:01,5/30/2019 13:30
+1786,949,Viral Campanha Gourmet,Influenciadores,431.72,0,4/5/2014 13:42,8/4/2014 12:00
+1787,422,Direta Impacto Cultural,Email Marketing,621.21,0,10/26/2019 9:54,2/26/2020 21:43
+1788,949,Alvo Promoção Digital,Google Ads,368.49,0,1/7/2019 1:22,9/8/2019 0:54
+1789,629,Viral Campanha Gourmet,Influenciadores,987.43,0,2/19/2024 2:24,4/23/2024 7:51
+1790,13,Conectada Promoção Urbana,Redes Sociais,914.45,0,4/7/2017 9:27,11/30/2017 15:31
+1791,952,Clássica Impacto Sustentável,TV,241.89,0,2/25/2022 3:24,6/1/2022 1:08
+1792,958,Clássica Promoção De Luxo,TV,513.6,0,9/24/2024 12:21,9/20/2025 19:02
+1793,729,Viral Promoção Fitness,Influenciadores,925.5,0,9/13/2014 23:06,2/14/2015 8:30
+1794,953,Conectada Campanha Desportiva,Redes Sociais,227.24,0,3/12/2017 15:15,2/10/2018 14:07
+1795,950,Viral Impacto Gourmet,Influenciadores,433.98,0,7/27/2019 23:50,5/9/2020 18:27
+1796,142,Alvo Impacto Contemporânea,Google Ads,503.25,0,7/24/2020 5:47,5/22/2021 8:27
+1797,978,Direta Promoção Digital,Email Marketing,413.15,0,9/15/2016 21:46,10/16/2016 18:04
+1798,124,Conectada Impacto Nacional,Redes Sociais,719.93,0,12/23/2016 8:50,6/19/2017 3:49
+1799,582,Direta Impacto Digital,Email Marketing,296.06,0,6/11/2018 22:34,5/5/2019 9:54
+1800,222,Clássica Promoção Clássica,TV,883.67,0,4/26/2020 9:43,8/28/2020 6:21
+1801,473,Alvo Impacto Ecológica,Google Ads,415.22,0,12/21/2018 21:56,10/29/2019 14:00
+1802,880,Clássica Campanha Familiar,TV,276.48,0,7/25/2017 6:57,2/27/2018 2:09
+1803,656,Clássica Campanha Desportiva,TV,850.23,0,11/15/2021 15:51,4/13/2022 9:30
+1804,458,Viral Impacto Digital,Influenciadores,261.51,0,6/13/2018 15:10,1/16/2019 13:35
+1805,980,Conectada Promoção Gourmet,Redes Sociais,758.87,0,5/8/2020 15:20,2/12/2021 2:21
+1806,674,Clássica Campanha Vintage,TV,330.49,0,4/20/2023 6:13,10/28/2023 21:44
+1807,670,Viral Campanha Vintage,Influenciadores,559.87,0,6/28/2019 23:21,8/22/2019 13:10
+1808,552,Conectada Campanha Cultural,Redes Sociais,752.03,0,11/22/2021 4:43,10/29/2022 20:36
+1809,864,Conectada Campanha Rural,Redes Sociais,304.02,0,3/19/2021 13:04,5/7/2021 11:43
+1810,944,Viral Campanha Tradicional,Influenciadores,919.78,0,10/15/2016 10:59,3/26/2017 0:44
+1811,978,Conectada Impacto Rural,Redes Sociais,314.14,0,9/2/2020 4:28,11/11/2020 16:36
+1812,440,Conectada Promoção Desportiva,Redes Sociais,970.48,0,5/22/2015 23:42,6/30/2015 21:38
+1813,262,Conectada Impacto Urbana,Redes Sociais,992.11,0,10/3/2022 16:42,8/14/2023 2:46
+1814,591,Alvo Campanha Fitness,Google Ads,385.05,0,8/14/2019 14:27,10/16/2019 22:34
+1815,472,Conectada Campanha Contemporânea,Redes Sociais,349.42,0,10/1/2014 19:52,2/21/2015 0:04
+1816,876,Direta Promoção Sustentável,Email Marketing,812.8,0,6/27/2019 8:17,1/4/2020 2:12
+1817,396,Clássica Campanha Local,TV,756.54,0,12/5/2022 5:59,5/8/2023 5:48
+1818,632,Alvo Campanha Vintage,Google Ads,575.74,0,1/15/2019 2:09,7/21/2019 8:52
+1819,465,Conectada Impacto Global,Redes Sociais,945.2,0,3/31/2016 12:38,3/30/2017 16:04
+1820,602,Viral Campanha Nacional,Influenciadores,395.86,0,3/19/2024 14:54,8/1/2024 19:35
+1821,879,Conectada Campanha Tecnológica,Redes Sociais,477.24,0,6/29/2016 18:25,10/2/2016 15:28
+1822,406,Direta Impacto Tecnológica,Email Marketing,788.6,0,6/5/2014 23:51,4/21/2015 23:00
+1823,721,Alvo Impacto Global,Google Ads,768.6,0,7/21/2015 21:05,3/27/2016 15:54
+1824,493,Direta Campanha Local,Email Marketing,330.92,0,9/20/2014 12:48,9/13/2015 13:36
+1825,144,Direta Impacto Inovação,Email Marketing,545.31,0,10/9/2018 0:05,4/8/2019 9:41
+1826,216,Clássica Impacto Online,TV,576.3,0,11/15/2024 20:09,6/15/2025 18:05
+1827,606,Direta Campanha Sustentável,Email Marketing,212.83,0,1/12/2023 1:36,4/23/2023 5:58
+1828,271,Viral Promoção Desportiva,Influenciadores,492.53,0,12/30/2020 4:24,11/18/2021 23:45
+1829,797,Viral Campanha Tecnológica,Influenciadores,487,0,8/4/2018 5:44,1/18/2019 5:53
+1830,404,Clássica Campanha Artística,TV,846.2,0,2/28/2014 1:36,8/25/2014 18:10
+1831,934,Alvo Promoção De Luxo,Google Ads,426.14,0,1/18/2015 21:56,9/26/2015 6:56
+1832,754,Conectada Impacto Familiar,Redes Sociais,505.54,0,6/7/2024 18:03,11/14/2024 17:59
+1833,480,Alvo Impacto Fitness,Google Ads,991.91,0,5/7/2017 1:08,1/2/2018 1:49
+1834,471,Alvo Campanha Nacional,Google Ads,662.78,0,11/28/2014 4:34,2/3/2015 18:54
+1835,517,Direta Promoção Contemporânea,Email Marketing,821.45,0,4/9/2014 12:17,6/8/2014 19:54
+1836,732,Conectada Campanha Urbana,Redes Sociais,274.77,0,2/27/2015 9:22,2/1/2016 3:49
+1837,775,Alvo Campanha Inovação,Google Ads,249.44,0,11/30/2017 10:47,9/26/2018 0:35
+1838,719,Alvo Campanha Urbana,Google Ads,304.33,0,8/13/2014 13:22,7/31/2015 14:38
+1839,455,Direta Impacto Inovação,Email Marketing,714.01,0,1/3/2016 18:43,8/2/2016 14:42
+1840,614,Clássica Promoção Rural,TV,224.84,0,2/23/2021 17:04,8/2/2021 3:01
+1841,118,Alvo Promoção Vintage,Google Ads,669.56,0,7/3/2014 22:30,2/28/2015 23:20
+1842,939,Alvo Impacto Nacional,Google Ads,222.58,0,9/27/2016 8:53,10/28/2016 14:08
+1843,258,Viral Campanha Rural,Influenciadores,439.99,0,10/3/2022 20:04,7/3/2023 19:54
+1844,479,Conectada Promoção Vintage,Redes Sociais,698.69,0,4/8/2021 13:06,1/24/2022 21:33
+1845,819,Conectada Impacto Ecológica,Redes Sociais,584.37,0,4/24/2020 8:37,3/22/2021 23:33
+1846,208,Conectada Campanha Artística,Redes Sociais,410.1,0,2/17/2023 21:20,5/30/2023 20:32
+1847,930,Alvo Campanha Urbana,Google Ads,715.97,0,10/25/2017 17:43,1/12/2018 22:54
+1848,360,Viral Impacto Tecnológica,Influenciadores,849.28,0,6/21/2021 0:51,5/6/2022 2:21
+1849,129,Viral Promoção Nacional,Influenciadores,688.43,0,10/7/2016 7:59,6/21/2017 5:18
+1850,46,Alvo Impacto Online,Google Ads,475.65,0,11/14/2021 20:03,3/25/2022 14:27
+1851,646,Alvo Campanha Global,Google Ads,402.43,0,7/26/2017 11:16,9/16/2017 9:59
+1852,924,Viral Campanha Cultural,Influenciadores,752.58,0,11/23/2023 14:56,1/16/2024 14:34
+1853,818,Clássica Promoção Tradicional,TV,491,0,6/3/2014 0:59,10/15/2014 7:12
+1854,267,Direta Campanha Vintage,Email Marketing,405.98,0,10/8/2023 22:53,9/7/2024 2:42
+1855,871,Direta Campanha Urbana,Email Marketing,379.06,0,6/26/2014 7:35,10/21/2014 5:25
+1856,388,Alvo Promoção Inovação,Google Ads,731,0,10/3/2020 1:12,10/2/2021 19:05
+1857,262,Viral Promoção Local,Influenciadores,455.42,0,5/17/2015 7:12,6/14/2015 15:42
+1858,868,Alvo Promoção Local,Google Ads,425.11,0,1/26/2024 4:12,4/4/2024 18:13
+1859,852,Direta Campanha Digital,Email Marketing,676.27,0,3/21/2024 10:57,6/9/2024 8:18
+1860,347,Conectada Campanha Sustentável,Redes Sociais,607.81,0,1/4/2015 23:45,10/1/2015 0:47
+1861,835,Viral Campanha Inovação,Influenciadores,899.79,0,5/21/2016 13:48,8/9/2016 10:35
+1862,446,Clássica Promoção De Luxo,TV,500.16,0,9/22/2015 18:44,4/27/2016 0:04
+1863,508,Clássica Campanha Inovação,TV,683.83,0,8/28/2020 9:54,8/10/2021 11:55
+1864,376,Alvo Impacto Tradicional,Google Ads,740.05,0,12/23/2015 8:48,8/2/2016 0:15
+1865,307,Direta Impacto De Luxo,Email Marketing,303.44,0,4/5/2015 16:41,3/7/2016 18:12
+1866,128,Alvo Campanha Retro,Google Ads,401.75,0,12/1/2017 13:19,10/17/2018 19:46
+1867,490,Clássica Impacto Digital,TV,871.74,0,8/25/2022 6:50,9/19/2022 19:15
+1868,446,Viral Impacto Tecnológica,Influenciadores,550.29,0,5/2/2019 13:05,2/29/2020 3:17
+1869,569,Alvo Promoção Tradicional,Google Ads,455.85,0,4/23/2022 15:51,5/13/2022 23:29
+1870,403,Direta Promoção Vintage,Email Marketing,404.65,0,4/20/2022 20:28,3/5/2023 2:21
+1871,350,Viral Promoção Retro,Influenciadores,559.84,0,11/9/2019 16:35,12/10/2019 5:17
+1872,979,Clássica Impacto Familiar,TV,364.95,0,6/18/2022 17:17,8/16/2022 9:43
+1873,959,Viral Promoção Vintage,Influenciadores,283.19,0,6/7/2020 5:03,12/18/2020 19:20
+1874,126,Clássica Campanha Familiar,TV,853.89,0,6/15/2021 3:44,12/28/2021 10:34
+1875,102,Viral Promoção Digital,Influenciadores,452.32,0,7/14/2023 3:08,4/28/2024 23:19
+1876,137,Conectada Campanha Sustentável,Redes Sociais,496.17,0,8/17/2017 0:34,6/28/2018 5:26
+1877,927,Clássica Promoção De Luxo,TV,343.22,0,12/1/2020 4:24,8/20/2021 19:42
+1878,475,Alvo Campanha Desportiva,Google Ads,792.13,0,7/26/2021 10:32,9/18/2021 2:42
+1879,429,Conectada Campanha Contemporânea,Redes Sociais,223.93,0,6/12/2024 18:27,3/21/2025 16:37
+1880,135,Clássica Impacto Nacional,TV,478.79,0,6/19/2016 1:17,7/6/2016 22:49
+1881,875,Alvo Impacto Contemporânea,Google Ads,597.92,0,2/12/2016 1:32,11/28/2016 11:07
+1882,689,Alvo Impacto Online,Google Ads,901.09,0,2/1/2020 18:47,1/10/2021 22:15
+1883,521,Viral Impacto Artística,Influenciadores,647.29,0,2/27/2017 4:07,11/8/2017 10:00
+1884,835,Clássica Campanha Cultural,TV,240.45,0,12/19/2020 8:49,2/9/2021 20:30
+1885,239,Viral Campanha Urbana,Influenciadores,474.74,0,11/7/2024 20:27,4/6/2025 4:02
+1886,385,Conectada Impacto Tecnológica,Redes Sociais,222.55,0,1/31/2022 15:47,7/3/2022 7:43
+1887,789,Clássica Impacto Local,TV,460.04,0,11/23/2022 7:31,12/26/2022 14:21
+1888,128,Clássica Impacto Tradicional,TV,376.78,0,7/13/2017 10:50,6/24/2018 10:22
+1889,795,Viral Impacto Inovação,Influenciadores,796.6,0,2/16/2020 20:13,8/22/2020 20:31
+1890,43,Clássica Impacto Ecológica,TV,651.68,0,10/26/2023 17:20,4/23/2024 16:06
+1891,910,Viral Campanha Familiar,Influenciadores,337.03,0,3/8/2023 16:34,12/21/2023 10:32
+1892,55,Conectada Impacto Inovação,Redes Sociais,715.16,0,3/19/2022 3:39,4/7/2022 1:27
+1893,952,Viral Promoção Gourmet,Influenciadores,925.24,0,2/7/2015 12:47,6/20/2015 7:38
+1894,441,Clássica Campanha Fitness,TV,499.2,0,5/24/2023 6:35,6/27/2023 1:54
+1895,574,Conectada Promoção Inovação,Redes Sociais,504.37,0,2/1/2016 20:55,10/28/2016 0:22
+1896,786,Viral Promoção Fitness,Influenciadores,802.11,0,7/5/2016 12:22,11/26/2016 7:20
+1897,462,Conectada Promoção Ecológica,Redes Sociais,245.58,0,4/12/2016 22:52,5/12/2016 12:02
+1898,78,Alvo Campanha Global,Google Ads,875.02,0,8/23/2017 22:21,8/11/2018 20:04
+1899,966,Clássica Campanha Tradicional,TV,965.16,0,5/14/2021 20:34,5/29/2021 23:03
+1900,455,Clássica Campanha Sustentável,TV,893.19,0,12/4/2014 21:10,7/8/2015 14:27
+1901,856,Direta Campanha Tradicional,Email Marketing,754.51,0,2/23/2019 12:10,3/17/2019 5:45
+1902,498,Alvo Campanha Local,Google Ads,948.28,0,1/7/2019 18:36,10/16/2019 14:09
+1903,648,Clássica Promoção Retro,TV,887.07,0,12/5/2014 19:04,12/22/2014 13:19
+1904,526,Alvo Impacto Contemporânea,Google Ads,244.83,0,8/10/2020 16:08,11/1/2020 14:56
+1905,522,Alvo Promoção Gourmet,Google Ads,693.75,0,7/17/2023 12:33,12/1/2023 21:53
+1906,830,Alvo Campanha Clássica,Google Ads,357.5,0,7/20/2014 17:21,3/7/2015 12:50
+1907,815,Alvo Impacto Local,Google Ads,225.08,0,12/18/2016 12:48,12/8/2017 14:20
+1908,307,Clássica Impacto Retro,TV,612.55,0,7/26/2017 23:26,11/20/2017 16:05
+1909,598,Viral Promoção Tecnológica,Influenciadores,524.44,0,8/2/2017 16:14,12/23/2017 14:47
+1910,604,Direta Campanha Clássica,Email Marketing,977.23,0,6/25/2018 16:56,3/13/2019 20:30
+1911,250,Conectada Impacto Ecológica,Redes Sociais,342.54,0,6/18/2018 6:16,2/26/2019 16:05
+1912,764,Alvo Impacto Artística,Google Ads,812.04,0,2/21/2019 19:17,11/21/2019 7:48
+1913,841,Clássica Impacto Sustentável,TV,879.74,0,9/17/2023 10:26,8/29/2024 16:58
+1914,895,Clássica Impacto Rural,TV,478.04,0,7/10/2015 12:23,6/22/2016 1:50
+1915,668,Clássica Promoção Local,TV,290.13,0,6/27/2015 0:49,3/11/2016 19:35
+1916,49,Alvo Campanha Gourmet,Google Ads,716.93,0,10/6/2022 6:49,4/19/2023 8:17
+1917,744,Clássica Impacto Gourmet,TV,226.13,0,9/3/2017 3:24,11/14/2017 16:11
+1918,341,Conectada Campanha Gourmet,Redes Sociais,729.25,0,5/21/2023 15:39,7/21/2023 8:38
+1919,76,Alvo Impacto Fitness,Google Ads,400.88,0,1/14/2014 9:22,5/23/2014 22:44
+1920,895,Direta Impacto Online,Email Marketing,230.33,0,9/29/2017 2:31,10/27/2017 0:29
+1921,944,Alvo Promoção Fitness,Google Ads,801.83,0,6/3/2022 16:38,4/20/2023 8:00
+1922,379,Viral Campanha Online,Influenciadores,334.34,0,3/11/2014 8:51,2/4/2015 2:59
+1923,716,Conectada Impacto Rural,Redes Sociais,698.06,0,1/24/2023 19:42,1/24/2024 3:13
+1924,877,Conectada Campanha Digital,Redes Sociais,219.61,0,5/22/2019 6:34,10/19/2019 10:52
+1925,449,Clássica Impacto Familiar,TV,415.93,0,3/25/2017 14:41,10/2/2017 22:02
+1926,243,Conectada Promoção Urbana,Redes Sociais,855.75,0,11/6/2014 17:25,12/9/2014 5:15
+1927,262,Viral Promoção Contemporânea,Influenciadores,807.18,0,11/19/2024 0:02,4/7/2025 15:55
+1928,262,Conectada Promoção Digital,Redes Sociais,301.85,0,9/5/2017 14:43,9/27/2017 10:20
+1929,291,Viral Impacto Online,Influenciadores,619.83,0,9/27/2014 9:38,1/30/2015 12:47
+1930,577,Clássica Impacto Online,TV,495.55,0,8/21/2020 4:13,11/1/2020 9:36
+1931,234,Alvo Campanha Fitness,Google Ads,472.76,0,1/4/2015 18:28,7/29/2015 1:04
+1932,334,Conectada Promoção Inovação,Redes Sociais,915.65,0,11/1/2015 9:56,5/20/2016 0:24
+1933,630,Viral Impacto Vintage,Influenciadores,933.32,0,3/27/2016 20:01,10/24/2016 7:00
+1934,243,Clássica Promoção Online,TV,289.47,0,3/27/2019 15:57,7/27/2019 18:25
+1935,805,Viral Promoção Clássica,Influenciadores,677.36,0,11/28/2018 15:30,4/4/2019 0:08
+1936,190,Alvo Impacto Vintage,Google Ads,202.06,0,1/5/2023 15:46,3/16/2023 10:23
+1937,940,Viral Impacto Urbana,Influenciadores,730.55,0,3/27/2022 16:46,7/25/2022 13:35
+1938,831,Direta Campanha Desportiva,Email Marketing,417.41,0,2/25/2022 3:34,2/17/2023 14:09
+1939,61,Clássica Campanha De Luxo,TV,496.21,0,10/13/2016 21:30,6/9/2017 8:08
+1940,809,Viral Impacto Global,Influenciadores,288.91,0,3/22/2022 23:24,5/24/2022 16:57
+1941,372,Clássica Promoção Cultural,TV,733.89,0,8/8/2022 7:15,1/15/2023 11:48
+1942,380,Alvo Impacto Desportiva,Google Ads,885.26,0,2/8/2021 18:43,3/11/2021 2:15
+1943,773,Clássica Promoção Inovação,TV,759.81,0,7/27/2019 19:43,3/16/2020 10:04
+1944,271,Conectada Impacto Tradicional,Redes Sociais,716.45,0,9/29/2017 16:13,9/12/2018 8:36
+1945,26,Direta Promoção Online,Email Marketing,615.85,0,10/21/2023 1:58,11/16/2023 18:33
+1946,922,Alvo Promoção Local,Google Ads,275.56,0,5/31/2022 23:14,11/16/2022 10:56
+1947,387,Alvo Campanha Digital,Google Ads,829.73,0,6/14/2022 7:43,1/25/2023 12:22
+1948,505,Alvo Impacto De Luxo,Google Ads,348.87,0,10/30/2024 9:25,12/2/2024 20:59
+1949,667,Viral Promoção Global,Influenciadores,233.42,0,4/13/2017 14:59,5/24/2017 13:10
+1950,284,Direta Impacto Digital,Email Marketing,280.92,0,5/12/2022 2:33,3/13/2023 5:54
+1951,403,Direta Impacto Rural,Email Marketing,214.91,0,1/4/2022 7:34,3/29/2022 12:23
+1952,107,Conectada Impacto Tecnológica,Redes Sociais,745.99,0,12/6/2023 8:08,10/16/2024 2:26
+1953,489,Alvo Impacto Sustentável,Google Ads,793.96,0,1/22/2017 2:24,12/11/2017 11:15
+1954,940,Direta Campanha Local,Email Marketing,679.73,0,12/23/2015 7:53,6/11/2016 20:38
+1955,859,Viral Impacto Cultural,Influenciadores,660.17,0,6/9/2017 5:09,4/30/2018 18:28
+1956,893,Alvo Impacto Ecológica,Google Ads,965.19,0,12/18/2019 19:57,8/12/2020 21:24
+1957,937,Conectada Impacto Rural,Redes Sociais,998.06,0,10/29/2024 8:04,8/3/2025 5:01
+1958,856,Conectada Campanha Gourmet,Redes Sociais,292.12,0,2/7/2016 23:12,12/16/2016 17:12
+1959,499,Conectada Promoção De Luxo,Redes Sociais,602.66,0,7/30/2017 15:24,9/22/2017 16:18
+1960,904,Viral Campanha Tecnológica,Influenciadores,239.1,0,5/31/2021 21:40,7/21/2021 4:27
+1961,965,Viral Impacto Contemporânea,Influenciadores,256.31,0,11/3/2020 19:50,4/20/2021 19:10
+1962,482,Direta Promoção Ecológica,Email Marketing,343.37,0,7/8/2023 5:43,4/29/2024 5:07
+1963,831,Conectada Promoção Artística,Redes Sociais,597.36,0,1/13/2014 8:12,2/6/2014 10:10
+1964,71,Clássica Impacto Vintage,TV,554.65,0,4/2/2021 10:25,5/22/2021 15:58
+1965,635,Alvo Campanha Sustentável,Google Ads,289.48,0,7/31/2022 18:14,3/4/2023 6:52
+1966,332,Alvo Promoção Artística,Google Ads,500.42,0,10/8/2023 2:23,8/17/2024 20:01
+1967,54,Conectada Promoção Cultural,Redes Sociais,221.65,0,12/18/2017 6:12,7/31/2018 15:00
+1968,760,Clássica Impacto Rural,TV,683.96,0,9/24/2020 6:39,4/10/2021 10:18
+1969,356,Conectada Campanha Gourmet,Redes Sociais,532.15,0,3/5/2020 22:13,5/22/2020 1:30
+1970,945,Clássica Impacto Local,TV,977.28,0,12/16/2014 15:58,10/29/2015 6:28
+1971,582,Direta Promoção Global,Email Marketing,742.46,0,12/10/2020 12:48,5/24/2021 23:57
+1972,491,Conectada Impacto Cultural,Redes Sociais,539.53,0,6/14/2020 6:25,8/4/2020 6:58
+1973,532,Conectada Impacto Nacional,Redes Sociais,977.74,0,6/25/2015 18:45,11/3/2015 5:25
+1974,658,Direta Campanha Urbana,Email Marketing,744.75,0,8/11/2023 5:23,2/17/2024 19:35
+1975,516,Direta Campanha Familiar,Email Marketing,827.55,0,6/11/2023 8:38,5/8/2024 18:25
+1976,415,Direta Campanha Artística,Email Marketing,545.02,0,11/20/2020 16:18,4/18/2021 1:54
+1977,994,Clássica Campanha Retro,TV,693.74,0,8/10/2021 13:57,9/7/2021 3:52
+1978,323,Direta Impacto Global,Email Marketing,350.89,0,7/24/2019 5:15,10/14/2019 23:48
+1979,84,Alvo Campanha Artística,Google Ads,523.08,0,2/17/2018 21:17,1/16/2019 8:57
+1980,991,Direta Promoção Online,Email Marketing,253.18,0,8/17/2014 18:19,1/10/2015 10:14
+1981,132,Direta Impacto Sustentável,Email Marketing,712.77,0,3/27/2016 8:15,6/5/2016 8:36
+1982,134,Conectada Promoção Fitness,Redes Sociais,824.38,0,8/30/2016 20:24,8/15/2017 2:36
+1983,457,Alvo Impacto Vintage,Google Ads,386.07,0,5/25/2023 0:30,9/28/2023 23:38
+1984,467,Clássica Impacto Nacional,TV,312.81,0,8/12/2014 16:20,4/28/2015 7:09
+1985,857,Direta Promoção Contemporânea,Email Marketing,905.11,0,9/15/2014 9:05,6/30/2015 14:37
+1986,432,Direta Campanha Rural,Email Marketing,588.69,0,11/18/2021 2:07,4/12/2022 14:04
+1987,831,Clássica Campanha Sustentável,TV,476.1,0,5/23/2020 9:33,1/27/2021 4:29
+1988,959,Viral Promoção Online,Influenciadores,221.04,0,2/13/2017 0:36,10/8/2017 22:40
+1989,611,Direta Promoção Sustentável,Email Marketing,277.23,0,2/4/2023 8:11,10/27/2023 12:13
+1990,122,Direta Impacto Sustentável,Email Marketing,347.13,0,6/1/2022 6:56,11/19/2022 19:16
+1991,804,Direta Campanha Urbana,Email Marketing,671.77,0,8/3/2021 10:56,4/7/2022 19:07
+1992,801,Clássica Campanha Vintage,TV,757.51,0,1/24/2016 6:25,10/11/2016 12:35
+1993,909,Alvo Campanha Cultural,Google Ads,361.08,0,11/13/2017 5:33,7/11/2018 5:28
+1994,982,Direta Campanha Rural,Email Marketing,569.39,0,5/6/2023 8:11,6/29/2023 21:29
+1995,158,Direta Impacto Fitness,Email Marketing,237.65,0,3/2/2017 6:19,10/31/2017 21:08
+1996,448,Clássica Impacto Tecnológica,TV,399.19,0,7/22/2022 3:29,1/15/2023 23:25
+1997,897,Clássica Campanha Clássica,TV,910.3,0,1/29/2024 14:54,5/30/2024 22:20
+1998,145,Clássica Campanha Contemporânea,TV,760.45,0,8/4/2021 1:40,5/23/2022 3:20
+1999,868,Viral Impacto De Luxo,Influenciadores,788.45,0,4/2/2019 21:18,11/27/2019 18:59
